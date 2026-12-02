@@ -1,0 +1,2195 @@
+import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
+import {
+  ChevronRight,
+  ChevronLeft,
+  ChevronDown,
+  Bookmark,
+  BookmarkCheck,
+  ArrowRight,
+  Search,
+  Check,
+  RotateCcw,
+  CheckCircle2,
+  XCircle,
+  SlidersHorizontal,
+  Loader2,
+} from 'lucide-react';
+import { CHAPTERS, QUESTIONS } from '../../data/ipLawData';
+import { IMK_CHAPTERS, IMK_QUESTIONS } from '../../data/imkData';
+import { TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
+import { GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
+import { Question, QuestionType, ChapterId, GeminiEvaluation, SubjectId } from '../../types';
+import { UserStudyData, SavedQuestionState } from '../../utils/storage';
+import { randomizeQuestions, isContentDuplicatedInTitle } from '../../utils/questionUtils';
+import { AppSettings, DEFAULT_APP_SETTINGS } from '../../utils/settingsStorage';
+import {
+  DEFAULT_SHORTCUT_CONFIG,
+  ShortcutConfig,
+  formatComboLabel,
+  getEffectiveCombo,
+  resolveActionForEvent,
+} from '../../utils/shortcutManager';
+
+interface StudyWorkspaceProps {
+  studyData: UserStudyData;
+  onUpdateStudyData: (newData: UserStudyData) => void;
+  activeSubject?: SubjectId;
+  settings?: AppSettings;
+  onUpdateSettings?: (newSettings: AppSettings) => void;
+  shortcutConfig?: ShortcutConfig;
+  isModalOpen?: boolean;
+}
+
+export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
+  studyData,
+  onUpdateStudyData,
+  activeSubject = 'shtt',
+  settings = DEFAULT_APP_SETTINGS,
+  onUpdateSettings,
+  shortcutConfig = DEFAULT_SHORTCUT_CONFIG,
+  isModalOpen = false,
+}) => {
+  const currentChapters =
+    activeSubject === 'gdtmqt'
+      ? GDTMQT_CHAPTERS
+      : activeSubject === 'tma301'
+      ? TMA301_CHAPTERS
+      : activeSubject === 'imk'
+      ? IMK_CHAPTERS
+      : CHAPTERS;
+  const currentQuestions =
+    activeSubject === 'gdtmqt'
+      ? GDTMQT_QUESTIONS
+      : activeSubject === 'tma301'
+      ? TMA301_QUESTIONS
+      : activeSubject === 'imk'
+      ? IMK_QUESTIONS
+      : QUESTIONS;
+
+  const [selectedChapter, setSelectedChapter] = useState<ChapterId | 'all'>('all');
+  const [datasetFilter, setDatasetFilter] = useState<'all' | 'google-docs' | 'bank_b' | 'core'>('all');
+  const [difficultyFilter, setDifficultyFilter] = useState<'all' | 'easy' | 'medium' | 'hard'>('all');
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchInputRef = useRef<HTMLInputElement>(null);
+  const [loadedChunkCount, setLoadedChunkCount] = useState<number>(1);
+  const chunkSentinelRef = useRef<HTMLDivElement>(null);
+  const [expandedChapters, setExpandedChapters] = useState<Record<string, boolean>>(() => {
+    const map: Record<string, boolean> = {};
+    currentChapters.forEach((c) => {
+      map[c.id] = true;
+    });
+    return map;
+  });
+
+  const [selectedTypes, setSelectedTypes] = useState<QuestionType[]>([
+    'multiple_choice',
+    'essay',
+    'true_false',
+    'cloze',
+  ]);
+  const [perTypeCounts, setPerTypeCounts] = useState<Record<QuestionType, number>>({
+    multiple_choice: 10,
+    essay: 2,
+    true_false: 3,
+    cloze: 2,
+  });
+  const [selectedChapters, setSelectedChapters] = useState<ChapterId[]>(() =>
+    currentChapters.map((c) => c.id)
+  );
+  const [limitByCount, setLimitByCount] = useState<boolean>(false);
+  const [isCustomizerOpen, setIsCustomizerOpen] = useState<boolean>(false);
+
+  const toggleType = (t: QuestionType) => {
+    if (selectedTypes.includes(t)) {
+      if (selectedTypes.length > 1) {
+        setSelectedTypes(selectedTypes.filter((item) => item !== t));
+      }
+    } else {
+      setSelectedTypes([...selectedTypes, t]);
+    }
+  };
+
+  const toggleChapter = (c: ChapterId) => {
+    if (selectedChapters.includes(c)) {
+      if (selectedChapters.length > 1) {
+        setSelectedChapters(selectedChapters.filter((item) => item !== c));
+      }
+    } else {
+      setSelectedChapters([...selectedChapters, c]);
+    }
+  };
+
+  const resetCustomization = () => {
+    setSelectedTypes(['multiple_choice', 'essay', 'true_false', 'cloze']);
+    setPerTypeCounts({
+      multiple_choice: 10,
+      essay: 2,
+      true_false: 3,
+      cloze: 2,
+    });
+    setSelectedChapters(currentChapters.map((c) => c.id));
+    setSelectedChapter('all');
+    setDatasetFilter('all');
+    setDifficultyFilter('all');
+    setSearchQuery('');
+    setLimitByCount(false);
+  };
+
+  const [randomizedQuestionsMap, setRandomizedQuestionsMap] = useState<Record<string, Question>>(() => {
+    const map: Record<string, Question> = {};
+    const shuffledList = randomizeQuestions(currentQuestions);
+    shuffledList.forEach((q) => {
+      map[q.id] = q;
+    });
+    return map;
+  });
+
+  useEffect(() => {
+    const chaptersList =
+      activeSubject === 'gdtmqt'
+        ? GDTMQT_CHAPTERS
+        : activeSubject === 'tma301'
+        ? TMA301_CHAPTERS
+        : activeSubject === 'imk'
+        ? IMK_CHAPTERS
+        : CHAPTERS;
+    const questionsList =
+      activeSubject === 'gdtmqt'
+        ? GDTMQT_QUESTIONS
+        : activeSubject === 'tma301'
+        ? TMA301_QUESTIONS
+        : activeSubject === 'imk'
+        ? IMK_QUESTIONS
+        : QUESTIONS;
+
+    setSelectedChapters(chaptersList.map((c) => c.id));
+    const exp: Record<string, boolean> = {};
+    chaptersList.forEach((c) => {
+      exp[c.id] = true;
+    });
+    setExpandedChapters(exp);
+    setSelectedChapter('all');
+    setDatasetFilter('all');
+    setDifficultyFilter('all');
+
+    const map: Record<string, Question> = {};
+    const shuffledList = randomizeQuestions(questionsList);
+    shuffledList.forEach((q) => {
+      map[q.id] = q;
+    });
+    setRandomizedQuestionsMap(map);
+
+    const firstSubmitted = questionsList.find((q) => {
+      const isCompleted = studyData.completedQuestions[q.id]?.lastAttemptAt !== undefined;
+      const hasSavedState = studyData.questionStates?.[q.id]?.showResult;
+      return isCompleted || hasSavedState;
+    });
+
+    if (firstSubmitted) {
+      setActiveQuestionId(firstSubmitted.id);
+    } else if (questionsList.length > 0) {
+      setActiveQuestionId(questionsList[0].id);
+    }
+    setLoadedChunkCount(1);
+  }, [activeSubject]);
+
+  const filteredQuestions = useMemo(() => {
+    let list = currentQuestions.map((q) => randomizedQuestionsMap[q.id] || q).filter((q) => {
+      const matchChapter =
+        (selectedChapter === 'all' ? selectedChapters.includes(q.chapterId) : q.chapterId === selectedChapter) &&
+        selectedChapters.includes(q.chapterId);
+      const matchType = selectedTypes.includes(q.type);
+      const matchDataset =
+        activeSubject === 'gdtmqt'
+          ? datasetFilter === 'all'
+            ? true
+            : datasetFilter === 'bank_b'
+            ? q.type === 'multiple_choice'
+            : datasetFilter === 'google-docs'
+            ? q.type === 'essay'
+            : q.type === 'true_false' || q.type === 'cloze'
+          : activeSubject === 'tma301'
+          ? datasetFilter === 'all'
+            ? true
+            : datasetFilter === 'bank_b'
+            ? q.type === 'multiple_choice'
+            : datasetFilter === 'google-docs'
+            ? q.type === 'essay'
+            : q.difficulty === 'hard'
+          : activeSubject === 'imk'
+          ? datasetFilter === 'all'
+            ? true
+            : datasetFilter === 'bank_b'
+            ? q.type === 'multiple_choice'
+            : datasetFilter === 'google-docs'
+            ? q.type === 'essay'
+            : q.type === 'true_false' || q.type === 'cloze'
+          : datasetFilter === 'all'
+          ? true
+          : datasetFilter === 'google-docs'
+          ? q.id.startsWith('q-bode-')
+          : datasetFilter === 'bank_b'
+          ? q.id.startsWith('q-tnb-')
+          : q.id.startsWith('q-ch');
+      const matchDifficulty = difficultyFilter === 'all' || q.difficulty === difficultyFilter;
+      const matchSearch =
+        searchQuery.trim() === '' ||
+        q.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        q.lawReference.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        q.content.toLowerCase().includes(searchQuery.toLowerCase());
+      return matchChapter && matchType && matchDataset && matchDifficulty && matchSearch;
+    });
+
+    if (limitByCount) {
+      const result: Question[] = [];
+      selectedTypes.forEach((t) => {
+        const desired = perTypeCounts[t] ?? 0;
+        if (desired > 0) {
+          const typeList = list.filter((q) => q.type === t);
+          result.push(...typeList.slice(0, desired));
+        }
+      });
+      return result;
+    }
+
+    return list;
+  }, [
+    currentQuestions,
+    activeSubject,
+    selectedChapter,
+    selectedChapters,
+    selectedTypes,
+    datasetFilter,
+    difficultyFilter,
+    searchQuery,
+    limitByCount,
+    perTypeCounts,
+    randomizedQuestionsMap,
+  ]);
+
+  const chunkSize = settings.chunkSize || 15;
+  const visibleQuestions = useMemo(
+    () => filteredQuestions.slice(0, loadedChunkCount * chunkSize),
+    [filteredQuestions, loadedChunkCount, chunkSize]
+  );
+
+  const [activeQuestionId, setActiveQuestionId] = useState<string>(() => {
+    const firstSubmitted = currentQuestions.find((q) => {
+      const isCompleted = studyData.completedQuestions[q.id]?.lastAttemptAt !== undefined;
+      const hasSavedState = studyData.questionStates?.[q.id]?.showResult;
+      return isCompleted || hasSavedState;
+    });
+    return firstSubmitted?.id || filteredQuestions[0]?.id || currentQuestions[0].id;
+  });
+
+  const activeQuestion =
+    randomizedQuestionsMap[activeQuestionId] ||
+    currentQuestions.find((q) => q.id === activeQuestionId) ||
+    filteredQuestions[0] ||
+    currentQuestions[0];
+
+  const currentIndex = filteredQuestions.findIndex((q) => q.id === activeQuestionId);
+
+  const savedState = studyData.questionStates?.[activeQuestionId];
+
+  const resolveInitialSelectedOption = (
+    saved: SavedQuestionState | undefined,
+    q: Question | undefined
+  ): number | null => {
+    if (!saved || !q?.options) return null;
+    if (saved.selectedOptionText) {
+      const foundIdx = q.options.indexOf(saved.selectedOptionText);
+      if (foundIdx >= 0) return foundIdx;
+    }
+    if (saved.selectedOption !== undefined && saved.selectedOption !== null) {
+      if (saved.selectedOption >= 0 && saved.selectedOption < q.options.length) {
+        return saved.selectedOption;
+      }
+    }
+    return null;
+  };
+
+  const [clozeInputs, setClozeInputs] = useState<Record<number, string>>(
+    () => savedState?.clozeInputs || {}
+  );
+  const [selectedOption, setSelectedOption] = useState<number | null>(
+    () => resolveInitialSelectedOption(savedState, activeQuestion)
+  );
+  const [selectedBool, setSelectedBool] = useState<boolean | null>(
+    () => (savedState?.selectedBool !== undefined ? savedState.selectedBool : null)
+  );
+  const [legalReasoningText, setLegalReasoningText] = useState(
+    () => savedState?.legalReasoningText || ''
+  );
+  const [essayText, setEssayText] = useState(
+    () => savedState?.essayText || ''
+  );
+  const [showResult, setShowResult] = useState(
+    () => !!savedState?.showResult
+  );
+
+  const [isGrading, setIsGrading] = useState(false);
+  const [geminiResult, setGeminiResult] = useState<GeminiEvaluation | null>(
+    () => savedState?.geminiResult || null
+  );
+
+  const sidebarContainerRef = useRef<HTMLDivElement>(null);
+
+  const handleSelectQuestion = (id: string) => {
+    setActiveQuestionId(id);
+    const targetQ = randomizedQuestionsMap[id] || currentQuestions.find((q) => q.id === id) || currentQuestions[0];
+    const existing = studyData.questionStates?.[id];
+    if (existing) {
+      setClozeInputs(existing.clozeInputs || {});
+      const resolvedOptIdx = resolveInitialSelectedOption(existing, targetQ);
+      setSelectedOption(resolvedOptIdx);
+      setSelectedBool(existing.selectedBool !== undefined ? existing.selectedBool : null);
+      setLegalReasoningText(existing.legalReasoningText || '');
+      setEssayText(existing.essayText || '');
+      setShowResult(!!existing.showResult);
+      setGeminiResult(existing.geminiResult || null);
+    } else {
+      setClozeInputs({});
+      setSelectedOption(null);
+      setSelectedBool(null);
+      setLegalReasoningText('');
+      setEssayText('');
+      setShowResult(false);
+      setGeminiResult(null);
+    }
+
+    if (settings.displayMode === 'continuous') {
+      const targetIdx = filteredQuestions.findIndex((q) => q.id === id);
+      if (targetIdx !== -1) {
+        const requiredChunk = Math.ceil((targetIdx + 1) / chunkSize);
+        if (loadedChunkCount < requiredChunk) {
+          setLoadedChunkCount(requiredChunk);
+        }
+      }
+      setTimeout(() => {
+        const el = document.getElementById(`question-${id}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 80);
+    }
+  };
+
+  useEffect(() => {
+    if (!activeQuestionId) return;
+
+    const activeQ = currentQuestions.find((q) => q.id === activeQuestionId);
+    if (activeQ && !expandedChapters[activeQ.chapterId]) {
+      setExpandedChapters((prev) => ({ ...prev, [activeQ.chapterId]: true }));
+    }
+
+    const timer = setTimeout(() => {
+      const container = sidebarContainerRef.current;
+      const activeEl = document.getElementById(`left-q-${activeQuestionId}`);
+      if (container && activeEl) {
+        const containerRect = container.getBoundingClientRect();
+        const activeRect = activeEl.getBoundingClientRect();
+        const relativeTop = activeRect.top - containerRect.top + container.scrollTop;
+        const targetScrollTop = relativeTop - container.clientHeight / 2 + activeRect.height / 2;
+
+        container.scrollTo({
+          top: Math.max(0, targetScrollTop),
+          behavior: 'smooth',
+        });
+      }
+    }, 60);
+
+    return () => clearTimeout(timer);
+  }, [activeQuestionId, expandedChapters, currentQuestions]);
+
+  useEffect(() => {
+    if (filteredQuestions.length > 0) {
+      const exists = filteredQuestions.some((q) => q.id === activeQuestionId);
+      if (!exists) {
+        handleSelectQuestion(filteredQuestions[0].id);
+      }
+    }
+  }, [filteredQuestions, activeQuestionId]);
+
+  useEffect(() => {
+    const existing = studyData.questionStates?.[activeQuestion.id];
+    if (existing) {
+      const resolved = resolveInitialSelectedOption(existing, activeQuestion);
+      setSelectedOption(resolved);
+      setShowResult(!!existing.showResult);
+      if (existing.clozeInputs) setClozeInputs(existing.clozeInputs);
+      if (existing.selectedBool !== undefined) setSelectedBool(existing.selectedBool);
+      if (existing.legalReasoningText) setLegalReasoningText(existing.legalReasoningText);
+      if (existing.essayText) setEssayText(existing.essayText);
+      if (existing.geminiResult) setGeminiResult(existing.geminiResult);
+    }
+  }, [activeQuestion.id, randomizedQuestionsMap]);
+
+  const saveProgress = (partial: Partial<SavedQuestionState>) => {
+    const existing = studyData.questionStates?.[activeQuestion.id] || { updatedAt: Date.now() };
+    const currentOptIdx = partial.selectedOption !== undefined ? partial.selectedOption : selectedOption;
+    const currentOptText =
+      currentOptIdx !== null && currentOptIdx !== undefined && activeQuestion.options
+        ? activeQuestion.options[currentOptIdx]
+        : partial.selectedOptionText !== undefined
+        ? partial.selectedOptionText
+        : existing.selectedOptionText;
+
+    const updatedState: SavedQuestionState = {
+      ...existing,
+      clozeInputs,
+      selectedOption: currentOptIdx,
+      selectedOptionText: currentOptText,
+      selectedBool,
+      legalReasoningText,
+      essayText,
+      showResult,
+      geminiResult,
+      ...partial,
+      updatedAt: Date.now(),
+    };
+
+    onUpdateStudyData({
+      ...studyData,
+      questionStates: {
+        ...(studyData.questionStates || {}),
+        [activeQuestion.id]: updatedState,
+      },
+    });
+  };
+
+  const handleRedoQuestion = () => {
+    setClozeInputs({});
+    setSelectedOption(null);
+    setSelectedBool(null);
+    setLegalReasoningText('');
+    setEssayText('');
+    setShowResult(false);
+    setGeminiResult(null);
+
+    const updatedQuestionStates = { ...(studyData.questionStates || {}) };
+    delete updatedQuestionStates[activeQuestion.id];
+
+    const updatedCompleted = { ...studyData.completedQuestions };
+    delete updatedCompleted[activeQuestion.id];
+
+    const updatedWrongs = studyData.wrongQuestionIds.filter((qid) => qid !== activeQuestion.id);
+
+    onUpdateStudyData({
+      ...studyData,
+      questionStates: updatedQuestionStates,
+      completedQuestions: updatedCompleted,
+      wrongQuestionIds: updatedWrongs,
+    });
+  };
+
+  const isBookmarked = studyData.bookmarks.includes(activeQuestion.id);
+
+  const toggleBookmark = (id: string) => {
+    const exists = studyData.bookmarks.includes(id);
+    const nextBookmarks = exists
+      ? studyData.bookmarks.filter((b) => b !== id)
+      : [...studyData.bookmarks, id];
+
+    onUpdateStudyData({
+      ...studyData,
+      bookmarks: nextBookmarks,
+    });
+  };
+
+  const handleCheckAnswer = async () => {
+    setShowResult(true);
+
+    let isCorrect = false;
+    let score = 0;
+
+    if (activeQuestion.type === 'multiple_choice') {
+      const chosenText =
+        selectedOption !== null && selectedOption !== undefined && activeQuestion.options
+          ? activeQuestion.options[selectedOption]
+          : savedState?.selectedOptionText || null;
+      const correctText =
+        activeQuestion.correctOptionIndex !== undefined && activeQuestion.options
+          ? activeQuestion.options[activeQuestion.correctOptionIndex]
+          : undefined;
+      isCorrect = chosenText !== null && chosenText !== undefined && chosenText === correctText;
+      score = isCorrect ? 10 : 0;
+    } else if (activeQuestion.type === 'true_false') {
+      isCorrect = selectedBool === activeQuestion.correctBool;
+      score = isCorrect ? 10 : 0;
+    } else if (activeQuestion.type === 'cloze') {
+      const blanks = activeQuestion.clozeBlanks || [];
+      let correctCount = 0;
+      blanks.forEach((b) => {
+        const val = (clozeInputs[b.id] || '').trim().toLowerCase();
+        const valid = [b.answer, ...(b.acceptableAnswers || [])].map((s) => s.trim().toLowerCase());
+        if (valid.includes(val)) correctCount++;
+      });
+      score = blanks.length > 0 ? (correctCount / blanks.length) * 10 : 0;
+      isCorrect = score >= 8;
+    } else if (activeQuestion.type === 'essay') {
+      await handleGradeWithGemini();
+      return;
+    }
+
+    const nextCompleted = {
+      ...studyData.completedQuestions,
+      [activeQuestion.id]: {
+        score,
+        lastAttemptAt: Date.now(),
+        isCorrect,
+      },
+    };
+
+    let nextWrongs = studyData.wrongQuestionIds;
+    if (!isCorrect && !nextWrongs.includes(activeQuestion.id)) {
+      nextWrongs = [...nextWrongs, activeQuestion.id];
+    } else if (isCorrect) {
+      nextWrongs = nextWrongs.filter((qid) => qid !== activeQuestion.id);
+    }
+
+    const selectedOptText =
+      selectedOption !== null && selectedOption !== undefined && activeQuestion.options
+        ? activeQuestion.options[selectedOption]
+        : null;
+
+    const nextStates = {
+      ...(studyData.questionStates || {}),
+      [activeQuestion.id]: {
+        clozeInputs,
+        selectedOption,
+        selectedOptionText: selectedOptText,
+        selectedBool,
+        legalReasoningText,
+        essayText,
+        showResult: true,
+        score,
+        isCorrect,
+        geminiResult,
+        updatedAt: Date.now(),
+      },
+    };
+
+    onUpdateStudyData({
+      ...studyData,
+      completedQuestions: nextCompleted,
+      wrongQuestionIds: nextWrongs,
+      questionStates: nextStates,
+    });
+
+    if (
+      settings.autoAdvanceOnSubmit &&
+      activeQuestion.type === 'multiple_choice' &&
+      currentIndex < filteredQuestions.length - 1
+    ) {
+      setTimeout(() => {
+        handleSelectQuestion(filteredQuestions[currentIndex + 1].id);
+      }, settings.autoAdvanceDelayMs || 1500);
+    }
+  };
+
+  const handleGradeWithGemini = async () => {
+    if (!essayText.trim()) return;
+    setIsGrading(true);
+    try {
+      const res = await fetch('/api/grade-essay', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          questionTitle: activeQuestion.title,
+          questionPrompt: activeQuestion.content,
+          modelAnswer: activeQuestion.modelAnswer || '',
+          legalGround: activeQuestion.legalGround || '',
+          studentAnswer: essayText,
+        }),
+      });
+      const data = await res.json();
+      if (data.success && data.evaluation) {
+        setGeminiResult(data.evaluation);
+        setShowResult(true);
+
+        const isCorrect = data.evaluation.score >= 6.5;
+        const nextCompleted = {
+          ...studyData.completedQuestions,
+          [activeQuestion.id]: {
+            score: data.evaluation.score,
+            lastAttemptAt: Date.now(),
+            isCorrect,
+          },
+        };
+
+        const nextStates = {
+          ...(studyData.questionStates || {}),
+          [activeQuestion.id]: {
+            clozeInputs,
+            selectedOption,
+            selectedBool,
+            legalReasoningText,
+            essayText,
+            showResult: true,
+            score: data.evaluation.score,
+            isCorrect,
+            geminiResult: data.evaluation,
+            updatedAt: Date.now(),
+          },
+        };
+
+        onUpdateStudyData({
+          ...studyData,
+          completedQuestions: nextCompleted,
+          questionStates: nextStates,
+        });
+      }
+    } catch (err) {
+      console.error('Error grading essay:', err);
+    } finally {
+      setIsGrading(false);
+    }
+  };
+
+  useEffect(() => {
+    const handleStudyKeyDown = (e: KeyboardEvent) => {
+      const action = resolveActionForEvent(e, shortcutConfig, {
+        page: 'study',
+        url: window.location.href,
+        isModalOpen,
+      });
+      if (!action) return;
+
+      if (action === 'focus_search') {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+        searchInputRef.current?.select();
+        return;
+      }
+
+      if (action === 'prev_question') {
+        e.preventDefault();
+        if (currentIndex > 0) {
+          handleSelectQuestion(filteredQuestions[currentIndex - 1].id);
+        }
+        return;
+      }
+
+      if (action === 'next_question') {
+        e.preventDefault();
+        if (currentIndex < filteredQuestions.length - 1) {
+          handleSelectQuestion(filteredQuestions[currentIndex + 1].id);
+        }
+        return;
+      }
+
+      if (action === 'redo_question') {
+        e.preventDefault();
+        handleRedoQuestion();
+        return;
+      }
+
+      if (action === 'toggle_bookmark') {
+        e.preventDefault();
+        toggleBookmark(activeQuestion.id);
+        return;
+      }
+
+      if (
+        action === 'option_a' ||
+        action === 'option_b' ||
+        action === 'option_c' ||
+        action === 'option_d'
+      ) {
+        if (activeQuestion.type === 'multiple_choice' && activeQuestion.options) {
+          const qState = studyData.questionStates?.[activeQuestion.id];
+          const isDone =
+            settings.displayMode === 'continuous'
+              ? !!qState?.showResult || !!studyData.completedQuestions[activeQuestion.id]
+              : showResult;
+
+          if (!isDone) {
+            const optionIndexMap = {
+              option_a: 0,
+              option_b: 1,
+              option_c: 2,
+              option_d: 3,
+            } as const;
+            const optIdx = optionIndexMap[action];
+            if (optIdx < activeQuestion.options.length) {
+              e.preventDefault();
+              setSelectedOption(optIdx);
+              saveProgress({
+                selectedOption: optIdx,
+                selectedOptionText: activeQuestion.options[optIdx],
+              });
+              if (settings.displayMode === 'continuous') {
+                handleContinuousOptionSelect(activeQuestion, optIdx);
+              }
+            }
+          }
+        }
+        return;
+      }
+
+      if (action === 'submit_or_next') {
+        e.preventDefault();
+        if (settings.displayMode === 'continuous') {
+          const qState = studyData.questionStates?.[activeQuestion.id];
+          const isDone = !!qState?.showResult || !!studyData.completedQuestions[activeQuestion.id];
+          if (!isDone) {
+            handleContinuousSubmit(activeQuestion);
+          } else {
+            const nextIdx = filteredQuestions.findIndex((q) => q.id === activeQuestion.id) + 1;
+            if (nextIdx < filteredQuestions.length) {
+              const nextId = filteredQuestions[nextIdx].id;
+              activeQuestionIdRef.current = nextId;
+              setActiveQuestionId(nextId);
+              document.getElementById(`question-${nextId}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          }
+          return;
+        }
+
+        if (!showResult) {
+          if (activeQuestion.type === 'multiple_choice' && selectedOption !== null) {
+            handleCheckAnswer();
+          } else if (activeQuestion.type === 'true_false' && selectedBool !== null) {
+            handleCheckAnswer();
+          } else if (activeQuestion.type === 'cloze') {
+            handleCheckAnswer();
+          } else if (activeQuestion.type === 'essay') {
+            handleGradeWithGemini();
+          }
+        } else {
+          if (currentIndex < filteredQuestions.length - 1) {
+            handleSelectQuestion(filteredQuestions[currentIndex + 1].id);
+          }
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleStudyKeyDown);
+    return () => window.removeEventListener('keydown', handleStudyKeyDown);
+  }, [
+    shortcutConfig,
+    isModalOpen,
+    currentIndex,
+    filteredQuestions,
+    activeQuestion,
+    showResult,
+    selectedOption,
+    selectedBool,
+    clozeInputs,
+    essayText,
+    settings.displayMode,
+    studyData,
+  ]);
+
+  const activeQuestionIdRef = useRef<string>(activeQuestionId);
+  const lastMousePosRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
+  const isUserScrollingRef = useRef<boolean>(false);
+  const scrollTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    activeQuestionIdRef.current = activeQuestionId;
+  }, [activeQuestionId]);
+
+  useEffect(() => {
+    if (settings.displayMode !== 'continuous') return;
+    const sentinel = chunkSentinelRef.current;
+    if (!sentinel) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          setLoadedChunkCount((prev) => prev + 1);
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [settings.displayMode, loadedChunkCount]);
+
+  const calculateDominantQuestionInViewport = useCallback(() => {
+    if (settings.displayMode !== 'continuous') return null;
+
+    const cardElements = document.querySelectorAll<HTMLElement>('[data-continuous-card-id]');
+    if (!cardElements || cardElements.length === 0) return null;
+
+    const vpHeight = window.innerHeight;
+    const vpWidth = window.innerWidth;
+    let maxArea = 0;
+    let dominantId: string | null = null;
+
+    cardElements.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      const visibleTop = Math.max(0, rect.top);
+      const visibleBottom = Math.min(vpHeight, rect.bottom);
+      const visibleLeft = Math.max(0, rect.left);
+      const visibleRight = Math.min(vpWidth, rect.right);
+
+      const visibleHeight = Math.max(0, visibleBottom - visibleTop);
+      const visibleWidth = Math.max(0, visibleRight - visibleLeft);
+      const visibleArea = visibleHeight * visibleWidth;
+
+      if (visibleArea > maxArea) {
+        maxArea = visibleArea;
+        dominantId = el.getAttribute('data-continuous-card-id');
+      }
+    });
+
+    return dominantId;
+  }, [settings.displayMode]);
+
+  useEffect(() => {
+    if (settings.displayMode !== 'continuous') return;
+
+    let rafId: number | null = null;
+
+    const handleWindowScroll = () => {
+      isUserScrollingRef.current = true;
+      if (scrollTimeoutRef.current) {
+        clearTimeout(scrollTimeoutRef.current);
+      }
+      scrollTimeoutRef.current = setTimeout(() => {
+        isUserScrollingRef.current = false;
+      }, 150);
+
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        const dominantId = calculateDominantQuestionInViewport();
+        if (dominantId && dominantId !== activeQuestionIdRef.current) {
+          activeQuestionIdRef.current = dominantId;
+          setActiveQuestionId(dominantId);
+        }
+      });
+    };
+
+    window.addEventListener('scroll', handleWindowScroll, { passive: true, capture: true });
+
+    const initialTimer = setTimeout(() => {
+      const initialDominant = calculateDominantQuestionInViewport();
+      if (initialDominant && initialDominant !== activeQuestionIdRef.current) {
+        activeQuestionIdRef.current = initialDominant;
+        setActiveQuestionId(initialDominant);
+      }
+    }, 120);
+
+    return () => {
+      window.removeEventListener('scroll', handleWindowScroll, { capture: true });
+      clearTimeout(initialTimer);
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      if (scrollTimeoutRef.current) clearTimeout(scrollTimeoutRef.current);
+    };
+  }, [settings.displayMode, calculateDominantQuestionInViewport, visibleQuestions.length]);
+
+  const handleContinuousCardMouseMove = (qId: string, e: React.MouseEvent) => {
+    if (settings.displayMode !== 'continuous') return;
+    const dx = Math.abs(e.clientX - lastMousePosRef.current.x);
+    const dy = Math.abs(e.clientY - lastMousePosRef.current.y);
+    lastMousePosRef.current = { x: e.clientX, y: e.clientY };
+
+    if (dx > 2 || dy > 2) {
+      isUserScrollingRef.current = false;
+      if (activeQuestionIdRef.current !== qId) {
+        activeQuestionIdRef.current = qId;
+        setActiveQuestionId(qId);
+      }
+    }
+  };
+
+  const handleContinuousCardMouseEnter = (qId: string, e: React.MouseEvent) => {
+    if (settings.displayMode !== 'continuous') return;
+    lastMousePosRef.current = { x: e.clientX, y: e.clientY };
+    if (!isUserScrollingRef.current) {
+      if (activeQuestionIdRef.current !== qId) {
+        activeQuestionIdRef.current = qId;
+        setActiveQuestionId(qId);
+      }
+    }
+  };
+
+  const handleContinuousOptionSelect = (q: Question, optIdx: number) => {
+    setActiveQuestionId(q.id);
+    const existing = studyData.questionStates?.[q.id] || { updatedAt: Date.now() };
+    const optText = q.options ? q.options[optIdx] : null;
+    const updatedState: SavedQuestionState = {
+      ...existing,
+      selectedOption: optIdx,
+      selectedOptionText: optText,
+      updatedAt: Date.now(),
+    };
+    onUpdateStudyData({
+      ...studyData,
+      questionStates: {
+        ...(studyData.questionStates || {}),
+        [q.id]: updatedState,
+      },
+    });
+  };
+
+  const handleContinuousSubmit = (q: Question) => {
+    setActiveQuestionId(q.id);
+    const state = studyData.questionStates?.[q.id];
+    let isCorrect = false;
+    let score = 0;
+
+    if (q.type === 'multiple_choice') {
+      const chosenText =
+        state?.selectedOptionText ||
+        (q.options && state?.selectedOption !== undefined && state?.selectedOption !== null
+          ? q.options[state.selectedOption]
+          : q.id === activeQuestion.id && selectedOption !== null && q.options
+          ? q.options[selectedOption]
+          : null);
+      const correctText =
+        q.options && q.correctOptionIndex !== undefined ? q.options[q.correctOptionIndex] : null;
+      isCorrect = chosenText !== null && chosenText === correctText;
+      score = isCorrect ? 10 : 0;
+    } else if (q.type === 'true_false') {
+      const b = state?.selectedBool ?? (q.id === activeQuestion.id ? selectedBool : null);
+      isCorrect = b === q.correctBool;
+      score = isCorrect ? 10 : 0;
+    }
+
+    const nextCompleted = {
+      ...studyData.completedQuestions,
+      [q.id]: {
+        score,
+        lastAttemptAt: Date.now(),
+        isCorrect,
+      },
+    };
+
+    let nextWrongs = studyData.wrongQuestionIds;
+    if (!isCorrect && !nextWrongs.includes(q.id)) {
+      nextWrongs = [...nextWrongs, q.id];
+    } else if (isCorrect) {
+      nextWrongs = nextWrongs.filter((qid) => qid !== q.id);
+    }
+
+    const nextStates = {
+      ...(studyData.questionStates || {}),
+      [q.id]: {
+        ...(state || {}),
+        showResult: true,
+        score,
+        isCorrect,
+        updatedAt: Date.now(),
+      },
+    };
+
+    onUpdateStudyData({
+      ...studyData,
+      completedQuestions: nextCompleted,
+      wrongQuestionIds: nextWrongs,
+      questionStates: nextStates,
+    });
+  };
+
+  const handleContinuousRedo = (qId: string) => {
+    const updatedQuestionStates = { ...(studyData.questionStates || {}) };
+    delete updatedQuestionStates[qId];
+
+    const updatedCompleted = { ...studyData.completedQuestions };
+    delete updatedCompleted[qId];
+
+    const updatedWrongs = studyData.wrongQuestionIds.filter((id) => id !== qId);
+
+    onUpdateStudyData({
+      ...studyData,
+      questionStates: updatedQuestionStates,
+      completedQuestions: updatedCompleted,
+      wrongQuestionIds: updatedWrongs,
+    });
+
+    if (qId === activeQuestionId) {
+      setSelectedOption(null);
+      setSelectedBool(null);
+      setClozeInputs({});
+      setLegalReasoningText('');
+      setEssayText('');
+      setShowResult(false);
+      setGeminiResult(null);
+    }
+  };
+
+  const totalBlanks = activeQuestion.type === 'cloze' ? activeQuestion.clozeBlanks?.length || 1 : 1;
+  const filledBlanks =
+    activeQuestion.type === 'cloze'
+      ? Object.values(clozeInputs).filter((v) => v.trim().length > 0).length
+      : selectedOption !== null || selectedBool !== null || essayText.trim().length > 0
+      ? 1
+      : 0;
+
+  const chapterQuestions = currentQuestions.filter((q) => q.chapterId === activeQuestion.chapterId);
+  const currentChapterQuestionIndex = chapterQuestions.findIndex((q) => q.id === activeQuestion.id) + 1;
+
+  const typeLabels: Record<QuestionType, string> = {
+    cloze: 'Điền khuyết',
+    multiple_choice: 'Trắc nghiệm',
+    true_false: 'Đúng / Sai',
+    essay: 'Tự luận tình huống',
+  };
+
+  const getDifficultyLabel = (diff?: string) => {
+    if (diff === 'hard') return 'Vận dụng nâng cao';
+    if (diff === 'medium') return 'Thông hiểu';
+    return 'Nhận biết';
+  };
+
+  const datasetOptions =
+    activeSubject === 'gdtmqt'
+      ? [
+          { value: 'all', label: `Tất cả (${currentQuestions.length})` },
+          { value: 'bank_b', label: `Trắc nghiệm (${currentQuestions.filter((q) => q.type === 'multiple_choice').length})` },
+          { value: 'google-docs', label: `Tự luận (${currentQuestions.filter((q) => q.type === 'essay').length})` },
+          { value: 'core', label: `Đ/S & Điền (${currentQuestions.filter((q) => q.type === 'true_false' || q.type === 'cloze').length})` },
+        ]
+      : activeSubject === 'tma301'
+      ? [
+          { value: 'all', label: `Tất cả (${currentQuestions.length})` },
+          { value: 'bank_b', label: `Trắc nghiệm (${currentQuestions.filter((q) => q.type === 'multiple_choice').length})` },
+          { value: 'google-docs', label: `Tự luận (${currentQuestions.filter((q) => q.type === 'essay').length})` },
+          { value: 'core', label: `Vận dụng (${currentQuestions.filter((q) => q.difficulty === 'hard').length})` },
+        ]
+      : activeSubject === 'imk'
+      ? [
+          { value: 'all', label: `Tất cả (${currentQuestions.length})` },
+          { value: 'bank_b', label: `Trắc nghiệm (${currentQuestions.filter((q) => q.type === 'multiple_choice').length})` },
+          { value: 'google-docs', label: `Tự luận (${currentQuestions.filter((q) => q.type === 'essay').length})` },
+          { value: 'core', label: `Đ/S & Điền (${currentQuestions.filter((q) => q.type === 'true_false' || q.type === 'cloze').length})` },
+        ]
+      : [
+          { value: 'all', label: `Tất cả (${currentQuestions.length})` },
+          { value: 'bank_b', label: 'Trắc nghiệm B (107)' },
+          { value: 'google-docs', label: 'Đề thi A (113)' },
+          { value: 'core', label: 'Trọng tâm (57)' },
+        ];
+
+  const isCustomFilterActive =
+    selectedTypes.length < 4 || selectedChapters.length < currentChapters.length || limitByCount;
+
+  const sidebarTitle =
+    activeSubject === 'gdtmqt'
+      ? 'Chương và bài tập GDTMQT'
+      : activeSubject === 'tma301'
+      ? 'Chương và bài tập TMA301'
+      : activeSubject === 'imk'
+      ? 'Chương và bài tập IMK'
+      : 'Chương và bài tập SHTT';
+
+  const activeIsCorrect = studyData.completedQuestions[activeQuestion.id]?.isCorrect;
+
+  return (
+    <div className="min-h-[calc(100vh-4rem)] bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div className="flex flex-col lg:flex-row gap-6 items-start">
+          {/* ================= LEFT SIDEBAR (CHAPTER & QUESTION INDEX) ================= */}
+          <aside className="w-full lg:w-80 xl:w-[340px] shrink-0">
+            <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl overflow-hidden lg:sticky lg:top-20">
+              {/* Sidebar Header & Filters */}
+              <div className="p-4 sm:p-5 border-b border-[var(--border-hairline)] space-y-3.5">
+                <div className="flex items-baseline justify-between gap-2">
+                  <h2 className="type-heading text-[var(--ink-primary)]">{sidebarTitle}</h2>
+                  <span className="type-sm text-[var(--ink-muted)] tabular-nums shrink-0">
+                    {filteredQuestions.length} câu
+                  </span>
+                </div>
+
+                {/* Search Input */}
+                <div className="relative">
+                  <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)] pointer-events-none" />
+                  <input
+                    ref={searchInputRef}
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape') {
+                        searchInputRef.current?.blur();
+                      }
+                    }}
+                    placeholder="Tìm câu hỏi hoặc điều luật..."
+                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl pl-9 pr-10 py-2 type-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                  />
+                  <kbd className="absolute right-2.5 top-1/2 -translate-y-1/2 px-1.5 py-0.5 type-sm font-semibold text-[var(--ink-muted)] bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded select-none pointer-events-none leading-none">
+                    K
+                  </kbd>
+                </div>
+
+                {/* Clean 2-Select Filter Row (No cramped 10px button walls) */}
+                <div className="grid grid-cols-2 gap-2">
+                  <select
+                    aria-label="Lọc theo bộ đề"
+                    value={datasetFilter}
+                    onChange={(e) => setDatasetFilter(e.target.value as typeof datasetFilter)}
+                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-2.5 py-2 type-sm font-medium text-[var(--ink-primary)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                  >
+                    {datasetOptions.map((opt) => (
+                      <option key={opt.value} value={opt.value}>
+                        {opt.label}
+                      </option>
+                    ))}
+                  </select>
+
+                  <select
+                    aria-label="Lọc theo mức độ"
+                    value={difficultyFilter}
+                    onChange={(e) => setDifficultyFilter(e.target.value as typeof difficultyFilter)}
+                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-2.5 py-2 type-sm font-medium text-[var(--ink-primary)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                  >
+                    <option value="all">Mọi mức độ</option>
+                    <option value="easy">Nhận biết</option>
+                    <option value="medium">Thông hiểu</option>
+                    <option value="hard">Vận dụng cao</option>
+                  </select>
+                </div>
+
+                {/* Collapsible Personalization Trigger */}
+                <div>
+                  <button
+                    type="button"
+                    onClick={() => setIsCustomizerOpen((prev) => !prev)}
+                    aria-expanded={isCustomizerOpen}
+                    className={`w-full px-3 py-2 rounded-xl border text-left flex items-center justify-between gap-2 type-sm transition-colors duration-150 ease-out ${
+                      isCustomizerOpen || isCustomFilterActive
+                        ? 'bg-[var(--accent-soft)] border-[var(--accent-border)] text-[var(--accent-primary)] font-semibold'
+                        : 'bg-[var(--surface-primary)] border-[var(--border-hairline)] text-[var(--ink-secondary)] hover:bg-[var(--surface-subtle)] font-medium'
+                    }`}
+                  >
+                    <span className="flex items-center gap-2 min-w-0 truncate">
+                      <SlidersHorizontal className="w-3.5 h-3.5 shrink-0" />
+                      <span className="truncate">
+                        Tùy chỉnh ({selectedTypes.length}/4 dạng · {selectedChapters.length}/{currentChapters.length} chương)
+                      </span>
+                    </span>
+                    <ChevronDown
+                      className={`w-4 h-4 shrink-0 transition-transform duration-150 ease-out ${
+                        isCustomizerOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isCustomizerOpen && (
+                    <div className="mt-3 pt-3 border-t border-[var(--border-hairline)] space-y-4 max-h-[360px] overflow-y-auto pr-1">
+                      <div className="flex items-center justify-between">
+                        <span className="type-sm font-semibold text-[var(--ink-primary)]">
+                          Dạng câu hỏi và số lượng
+                        </span>
+                        <button
+                          type="button"
+                          onClick={resetCustomization}
+                          className="type-sm font-medium text-[var(--accent-primary)] hover:underline"
+                        >
+                          Đặt lại
+                        </button>
+                      </div>
+
+                      <div className="space-y-2">
+                        {[
+                          { id: 'multiple_choice' as QuestionType, label: 'Trắc nghiệm', max: 50 },
+                          { id: 'essay' as QuestionType, label: 'Tự luận tình huống', max: 10 },
+                          { id: 'true_false' as QuestionType, label: 'Đúng / Sai', max: 7 },
+                          { id: 'cloze' as QuestionType, label: 'Điền khuyết', max: 5 },
+                        ].map((item) => {
+                          const isEnabled = selectedTypes.includes(item.id);
+                          const count = perTypeCounts[item.id] ?? 0;
+                          return (
+                            <div
+                              key={item.id}
+                              className={`flex items-center justify-between gap-2 py-1 ${
+                                isEnabled ? 'opacity-100' : 'opacity-55'
+                              }`}
+                            >
+                              <label className="flex items-center gap-2 cursor-pointer select-none min-w-0">
+                                <input
+                                  type="checkbox"
+                                  checked={isEnabled}
+                                  onChange={() => toggleType(item.id)}
+                                  className="w-4 h-4 rounded border-[var(--border-strong)] text-[var(--accent-primary)] focus:ring-[var(--accent-primary)] shrink-0"
+                                />
+                                <span className="type-sm text-[var(--ink-primary)] truncate">
+                                  {item.label}
+                                </span>
+                              </label>
+
+                              <div className="flex items-center gap-1 shrink-0">
+                                <button
+                                  type="button"
+                                  disabled={!isEnabled || count <= 0}
+                                  onClick={() =>
+                                    setPerTypeCounts((prev) => ({
+                                      ...prev,
+                                      [item.id]: Math.max(0, count - 1),
+                                    }))
+                                  }
+                                  className="w-6 h-6 rounded border border-[var(--border-hairline)] bg-[var(--surface-subtle)] hover:bg-[var(--surface-hover)] disabled:opacity-40 text-[var(--ink-primary)] type-sm flex items-center justify-center"
+                                >
+                                  -
+                                </button>
+                                <input
+                                  type="number"
+                                  min="0"
+                                  max={item.max}
+                                  disabled={!isEnabled}
+                                  value={count}
+                                  onChange={(e) => {
+                                    const val = Math.max(0, Math.min(item.max, parseInt(e.target.value, 10) || 0));
+                                    setPerTypeCounts((prev) => ({
+                                      ...prev,
+                                      [item.id]: val,
+                                    }));
+                                  }}
+                                  className="w-10 h-6 text-center type-sm font-semibold tabular-nums rounded border border-[var(--border-hairline)] bg-[var(--surface-primary)]"
+                                />
+                                <button
+                                  type="button"
+                                  disabled={!isEnabled || count >= item.max}
+                                  onClick={() =>
+                                    setPerTypeCounts((prev) => ({
+                                      ...prev,
+                                      [item.id]: Math.min(item.max, count + 1),
+                                    }))
+                                  }
+                                  className="w-6 h-6 rounded border border-[var(--border-hairline)] bg-[var(--surface-subtle)] hover:bg-[var(--surface-hover)] disabled:opacity-40 text-[var(--ink-primary)] type-sm flex items-center justify-center"
+                                >
+                                  +
+                                </button>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      <label className="flex items-center gap-2 pt-3 border-t border-[var(--border-hairline)] cursor-pointer select-none">
+                        <input
+                          type="checkbox"
+                          checked={limitByCount}
+                          onChange={(e) => setLimitByCount(e.target.checked)}
+                          className="w-4 h-4 rounded border-[var(--border-strong)] text-[var(--accent-primary)] focus:ring-[var(--accent-primary)] shrink-0"
+                        />
+                        <span className="type-sm text-[var(--ink-secondary)] tabular-nums">
+                          Giới hạn đúng {selectedTypes.reduce((acc, t) => acc + (perTypeCounts[t] || 0), 0)} câu đã đặt
+                        </span>
+                      </label>
+
+                      <div className="pt-3 border-t border-[var(--border-hairline)] space-y-2">
+                        <span className="block type-sm font-semibold text-[var(--ink-primary)]">
+                          Phạm vi chương
+                        </span>
+                        <div className="space-y-1.5">
+                          {currentChapters.map((chap) => {
+                            const isChecked = selectedChapters.includes(chap.id);
+                            return (
+                              <label
+                                key={chap.id}
+                                className="flex items-center gap-2 cursor-pointer py-0.5"
+                              >
+                                <input
+                                  type="checkbox"
+                                  checked={isChecked}
+                                  onChange={() => toggleChapter(chap.id)}
+                                  className="w-4 h-4 rounded border-[var(--border-strong)] text-[var(--accent-primary)] focus:ring-[var(--accent-primary)] shrink-0"
+                                />
+                                <span className="type-sm text-[var(--ink-secondary)] truncate">
+                                  {chap.title}
+                                </span>
+                              </label>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              {/* Scrollable Chapter & Question Tree */}
+              <div
+                ref={sidebarContainerRef}
+                className="p-2.5 space-y-1.5 max-h-[420px] lg:max-h-[calc(100vh-19.5rem)] overflow-y-auto"
+              >
+                {filteredQuestions.length === 0 && (
+                  <div className="p-5 text-center space-y-2">
+                    <p className="type-sm text-[var(--ink-muted)]">
+                      Không có câu hỏi nào phù hợp với bộ lọc hiện tại.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={resetCustomization}
+                      className="type-sm font-semibold text-[var(--accent-primary)] hover:underline"
+                    >
+                      Đặt lại bộ lọc
+                    </button>
+                  </div>
+                )}
+
+                {currentChapters.map((chap) => {
+                  const chapQuestions = filteredQuestions.filter((q) => q.chapterId === chap.id);
+                  const isExpanded = expandedChapters[chap.id];
+
+                  return (
+                    <div key={chap.id}>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setExpandedChapters((prev) => ({
+                            ...prev,
+                            [chap.id]: !prev[chap.id],
+                          }))
+                        }
+                        className="w-full flex items-center justify-between gap-2 py-2 px-2.5 text-left rounded-lg hover:bg-[var(--surface-subtle)] transition-colors duration-150 ease-out"
+                      >
+                        <span className="flex items-center gap-2 min-w-0">
+                          {isExpanded ? (
+                            <ChevronDown className="w-4 h-4 text-[var(--ink-muted)] shrink-0" />
+                          ) : (
+                            <ChevronRight className="w-4 h-4 text-[var(--ink-muted)] shrink-0" />
+                          )}
+                          <span className="type-sm font-semibold text-[var(--ink-primary)] truncate">
+                            {chap.title}
+                          </span>
+                        </span>
+                        <span className="type-sm text-[var(--ink-muted)] tabular-nums shrink-0">
+                          {chapQuestions.length}
+                        </span>
+                      </button>
+
+                      {isExpanded && chapQuestions.length > 0 && (
+                        <div className="mt-0.5 pl-4 space-y-0.5">
+                          {chapQuestions.map((q) => {
+                            const isDone = studyData.completedQuestions[q.id]?.isCorrect;
+                            const isActive = q.id === activeQuestionId;
+
+                            return (
+                              <button
+                                key={q.id}
+                                type="button"
+                                id={`left-q-${q.id}`}
+                                onClick={() => handleSelectQuestion(q.id)}
+                                className={`w-full text-left px-3 py-2 rounded-lg transition-colors duration-150 ease-out flex items-center justify-between gap-2 ${
+                                  isActive
+                                    ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)] font-semibold'
+                                    : 'text-[var(--ink-secondary)] hover:bg-[var(--surface-subtle)]/70 hover:text-[var(--ink-primary)]'
+                                }`}
+                              >
+                                <div className="min-w-0">
+                                  <div className="type-sm truncate leading-snug">{q.title}</div>
+                                  <div className="type-sm text-[var(--ink-muted)] font-normal truncate opacity-85">
+                                    {typeLabels[q.type]}
+                                  </div>
+                                </div>
+
+                                {isDone && (
+                                  <Check
+                                    className="w-4 h-4 text-[var(--semantic-success)] shrink-0"
+                                    aria-label="Đã hoàn thành"
+                                  />
+                                )}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </aside>
+
+          {/* ================= RIGHT MAIN STUDY WORKSPACE ================= */}
+          <main className="flex-1 min-w-0 space-y-4">
+            {/* Top Workspace Utility Strip */}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              {/* Connected Segmented Display Mode Switch */}
+              <div
+                role="radiogroup"
+                aria-label="Chế độ xem bài học"
+                className="inline-flex items-center p-1 rounded-xl bg-[var(--surface-subtle)] border border-[var(--border-hairline)]"
+              >
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={settings.displayMode === 'single'}
+                  onClick={() => onUpdateSettings?.({ ...settings, displayMode: 'single' })}
+                  className={`px-3 py-1.5 rounded-lg type-sm font-semibold whitespace-nowrap transition-colors duration-150 ease-out ${
+                    settings.displayMode === 'single'
+                      ? 'bg-[var(--surface-primary)] text-[var(--ink-primary)] shadow-[0_1px_2px_rgba(15,23,42,0.06)]'
+                      : 'text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
+                  }`}
+                >
+                  Từng câu
+                </button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={settings.displayMode === 'continuous'}
+                  onClick={() => onUpdateSettings?.({ ...settings, displayMode: 'continuous' })}
+                  className={`px-3 py-1.5 rounded-lg type-sm font-semibold whitespace-nowrap transition-colors duration-150 ease-out ${
+                    settings.displayMode === 'continuous'
+                      ? 'bg-[var(--surface-primary)] text-[var(--ink-primary)] shadow-[0_1px_2px_rgba(15,23,42,0.06)]'
+                      : 'text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
+                  }`}
+                >
+                  Cuộn liên tục
+                </button>
+              </div>
+
+              {/* Center Pagination or Loaded Count */}
+              {settings.displayMode === 'single' ? (
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (currentIndex > 0) {
+                        handleSelectQuestion(filteredQuestions[currentIndex - 1].id);
+                      }
+                    }}
+                    disabled={currentIndex <= 0}
+                    aria-label="Câu trước"
+                    className="w-9 h-9 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-primary)] hover:bg-[var(--surface-subtle)] flex items-center justify-center text-[var(--ink-primary)] disabled:opacity-40 transition-colors duration-150 ease-out"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+
+                  <span className="type-sm font-semibold text-[var(--ink-primary)] px-2 tabular-nums">
+                    {filteredQuestions.length > 0 ? `${currentIndex + 1} / ${filteredQuestions.length}` : '0 / 0'}
+                  </span>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (currentIndex < filteredQuestions.length - 1) {
+                        handleSelectQuestion(filteredQuestions[currentIndex + 1].id);
+                      }
+                    }}
+                    disabled={currentIndex >= filteredQuestions.length - 1}
+                    aria-label="Câu tiếp theo"
+                    className="w-9 h-9 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-primary)] hover:bg-[var(--surface-subtle)] flex items-center justify-center text-[var(--ink-primary)] disabled:opacity-40 transition-colors duration-150 ease-out"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                </div>
+              ) : (
+                <div className="type-sm text-[var(--ink-muted)] tabular-nums">
+                  Đang hiển thị {Math.min(filteredQuestions.length, visibleQuestions.length)} / {filteredQuestions.length} câu
+                </div>
+              )}
+
+              {/* Unboxed Plain Metadata (Zero Pill Clutter) */}
+              <div className="type-sm text-[var(--ink-muted)] tabular-nums">
+                {typeLabels[activeQuestion.type]} · {getDifficultyLabel(activeQuestion.difficulty)} · Bài{' '}
+                {currentChapterQuestionIndex}/{chapterQuestions.length}
+              </div>
+            </div>
+
+            {/* ================= SINGLE QUESTION MODE ================= */}
+            {settings.displayMode === 'single' ? (
+              <>
+                <article className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-6 sm:p-9 space-y-6">
+                  {/* Question Header: Direct H1 + Unboxed Metadata + Subtle Actions */}
+                  <header className="flex items-start justify-between gap-4 pb-5 border-b border-[var(--border-hairline)]">
+                    <div className="space-y-2 min-w-0 max-w-[65ch]">
+                      <h1 className="type-page-title text-[var(--ink-primary)] whitespace-pre-line">
+                        {activeQuestion.title}
+                      </h1>
+                      <p className="type-sm text-[var(--ink-muted)]">
+                        {activeQuestion.lawReference}
+                        {activeQuestion.topic ? ` · ${activeQuestion.topic}` : ''}
+                      </p>
+                    </div>
+
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={handleRedoQuestion}
+                        className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-[var(--ink-muted)] hover:text-[var(--semantic-danger)] hover:bg-[var(--semantic-danger-bg)] type-sm font-medium transition-colors duration-150 ease-out"
+                        title="Làm lại câu hỏi này (nhấn R)"
+                      >
+                        <RotateCcw className="w-4 h-4" />
+                        <span className="hidden sm:inline">Làm lại</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => toggleBookmark(activeQuestion.id)}
+                        className={`inline-flex items-center justify-center w-9 h-9 rounded-xl border transition-colors duration-150 ease-out ${
+                          isBookmarked
+                            ? 'bg-[var(--semantic-warn-bg)] text-[var(--semantic-warn)] border-[var(--semantic-warn-border)]'
+                            : 'border-[var(--border-hairline)] text-[var(--ink-muted)] hover:text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)]'
+                        }`}
+                        title={isBookmarked ? 'Bỏ lưu câu hỏi (nhấn S)' : 'Lưu câu hỏi để ôn tập (nhấn S)'}
+                        aria-label={isBookmarked ? 'Bỏ lưu câu hỏi' : 'Lưu câu hỏi'}
+                      >
+                        {isBookmarked ? (
+                          <BookmarkCheck className="w-4 h-4" />
+                        ) : (
+                          <Bookmark className="w-4 h-4" />
+                        )}
+                      </button>
+                    </div>
+                  </header>
+
+                  {/* Concise Task Instruction */}
+                  <p className="type-sm text-[var(--ink-muted)]">
+                    {activeQuestion.type === 'cloze'
+                      ? 'Điền từ hoặc cụm từ chính xác vào từng ô trống theo quy định hiện hành.'
+                      : activeQuestion.type === 'multiple_choice'
+                      ? `Chọn một phương án chính xác nhất. Phím nhanh: ${formatComboLabel(getEffectiveCombo('option_a', shortcutConfig))}, ${formatComboLabel(getEffectiveCombo('option_b', shortcutConfig))}, ${formatComboLabel(getEffectiveCombo('option_c', shortcutConfig))}, ${formatComboLabel(getEffectiveCombo('option_d', shortcutConfig))} và ${formatComboLabel(getEffectiveCombo('submit_or_next', shortcutConfig))}.`
+                      : activeQuestion.type === 'true_false'
+                      ? 'Xác định nhận định dưới đây là Đúng hay Sai và ghi chú căn cứ pháp lý nếu cần.'
+                      : 'Phân tích tình huống theo cấu trúc: căn cứ pháp lý, lập luận và kết luận.'}
+                  </p>
+
+                  {/* TYPE 1: CLOZE */}
+                  {activeQuestion.type === 'cloze' && (
+                    <div className="type-body text-[var(--ink-primary)] leading-[2.3] max-w-[65ch]">
+                      {activeQuestion.clozeTemplate?.split(/(\{\{\d+\}\})/g).map((part, index) => {
+                        const match = part.match(/\{\{(\d+)\}\}/);
+                        if (match) {
+                          const blankId = parseInt(match[1], 10);
+                          const blankConfig = activeQuestion.clozeBlanks?.find((b) => b.id === blankId);
+                          const userVal = clozeInputs[blankId] || '';
+                          const isCorrectBlank =
+                            showResult &&
+                            [blankConfig?.answer, ...(blankConfig?.acceptableAnswers || [])]
+                              .map((s) => s?.trim().toLowerCase())
+                              .includes(userVal.trim().toLowerCase());
+
+                          return (
+                            <span key={index} className="inline-block align-middle mx-1.5 my-1">
+                              <span
+                                className={`inline-flex items-center rounded-lg border px-2.5 py-1 transition-colors duration-150 ease-out ${
+                                  showResult
+                                    ? isCorrectBlank
+                                      ? 'bg-[var(--semantic-success-bg)] border-[var(--semantic-success-border)] text-[var(--semantic-success)] font-semibold'
+                                      : 'bg-[var(--semantic-danger-bg)] border-[var(--semantic-danger-border)] text-[var(--semantic-danger)] font-semibold'
+                                    : 'bg-[var(--surface-subtle)] border-[var(--border-strong)] focus-within:bg-[var(--surface-primary)] focus-within:border-[var(--accent-primary)]'
+                                }`}
+                              >
+                                <span className="type-sm text-[var(--ink-muted)] mr-2 select-none tabular-nums">
+                                  {blankId}
+                                </span>
+                                <input
+                                  type="text"
+                                  value={userVal}
+                                  onChange={(e) =>
+                                    setClozeInputs({
+                                      ...clozeInputs,
+                                      [blankId]: e.target.value,
+                                    })
+                                  }
+                                  placeholder="Điền từ..."
+                                  disabled={showResult}
+                                  className="bg-transparent type-body text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-hidden min-w-[120px] max-w-[200px]"
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => toggleBookmark(`${activeQuestion.id}_b${blankId}`)}
+                                  className="text-[var(--ink-muted)] hover:text-[var(--semantic-warn)] ml-1.5 transition-colors"
+                                  title={`Lưu ô trống ${blankId}`}
+                                  aria-label={`Lưu ô trống ${blankId}`}
+                                >
+                                  <Bookmark className="w-3.5 h-3.5" />
+                                </button>
+                              </span>
+
+                              {showResult && !isCorrectBlank && (
+                                <span className="block type-sm text-[var(--semantic-success)] font-semibold mt-0.5 text-center">
+                                  Đáp án: {blankConfig?.answer}
+                                </span>
+                              )}
+                            </span>
+                          );
+                        }
+                        return <span key={index}>{part}</span>;
+                      })}
+                    </div>
+                  )}
+
+                  {/* TYPE 2: MULTIPLE CHOICE */}
+                  {activeQuestion.type === 'multiple_choice' && (
+                    <div className="space-y-4">
+                      {activeQuestion.content && !isContentDuplicatedInTitle(activeQuestion.title, activeQuestion.content) && (
+                        <p className="type-body text-[var(--ink-secondary)] max-w-[65ch]">
+                          {activeQuestion.content}
+                        </p>
+                      )}
+
+                      <div className="space-y-2.5">
+                        {activeQuestion.options?.map((opt, idx) => {
+                          const isSelected = selectedOption === idx;
+                          const isCorrect = idx === activeQuestion.correctOptionIndex;
+                          const letter = ['A', 'B', 'C', 'D'][idx] || `${idx + 1}`;
+
+                          let itemStyle =
+                            'border-[var(--border-hairline)] bg-[var(--surface-primary)] hover:bg-[var(--surface-subtle)]/65 text-[var(--ink-primary)]';
+
+                          if (showResult) {
+                            if (isCorrect) {
+                              itemStyle =
+                                'border-[var(--semantic-success-border)] bg-[var(--semantic-success-bg)] text-[var(--ink-primary)] font-medium';
+                            } else if (isSelected && !isCorrect) {
+                              itemStyle =
+                                'border-[var(--semantic-danger-border)] bg-[var(--semantic-danger-bg)] text-[var(--ink-primary)]';
+                            }
+                          } else if (isSelected) {
+                            itemStyle =
+                              'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--ink-primary)] font-medium';
+                          }
+
+                          return (
+                            <label
+                              key={idx}
+                              className={`flex items-start gap-3.5 p-4 rounded-xl border cursor-pointer transition-colors duration-150 ease-out ${itemStyle}`}
+                            >
+                              <input
+                                type="radio"
+                                name="study-mcq"
+                                checked={isSelected}
+                                onChange={() => {
+                                  setSelectedOption(idx);
+                                  saveProgress({ selectedOption: idx, selectedOptionText: opt });
+                                }}
+                                disabled={showResult}
+                                className="sr-only"
+                              />
+                              <span
+                                className={`w-7 h-7 rounded-lg flex items-center justify-center type-sm font-semibold shrink-0 mt-0.5 border transition-colors duration-150 ${
+                                  showResult && isCorrect
+                                    ? 'bg-[var(--semantic-success)] text-white border-[var(--semantic-success)]'
+                                    : showResult && isSelected && !isCorrect
+                                    ? 'bg-[var(--semantic-danger)] text-white border-[var(--semantic-danger)]'
+                                    : isSelected
+                                    ? 'bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]'
+                                    : 'bg-[var(--surface-subtle)] text-[var(--ink-secondary)] border-[var(--border-hairline)]'
+                                }`}
+                              >
+                                {letter}
+                              </span>
+                              <span className="type-body flex-1">{opt}</span>
+                              {showResult && isCorrect && (
+                                <CheckCircle2
+                                  className="w-5 h-5 text-[var(--semantic-success)] shrink-0 mt-0.5"
+                                  aria-label="Đáp án đúng"
+                                />
+                              )}
+                              {showResult && isSelected && !isCorrect && (
+                                <XCircle
+                                  className="w-5 h-5 text-[var(--semantic-danger)] shrink-0 mt-0.5"
+                                  aria-label="Lựa chọn chưa đúng"
+                                />
+                              )}
+                            </label>
+                          );
+                        })}
+                      </div>
+
+                      {/* Optional Legal Ground Note */}
+                      <div className="pt-4 border-t border-[var(--border-hairline)] space-y-1.5">
+                        <label
+                          htmlFor="legal-note-input"
+                          className="block type-sm font-medium text-[var(--ink-muted)]"
+                        >
+                          Ghi chú căn cứ pháp lý (tùy chọn)
+                        </label>
+                        <input
+                          id="legal-note-input"
+                          type="text"
+                          value={legalReasoningText}
+                          onChange={(e) => setLegalReasoningText(e.target.value)}
+                          placeholder="Ví dụ: Khoản 2 Điều 74 Luật Sở hữu trí tuệ..."
+                          disabled={showResult}
+                          className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-3.5 py-2.5 type-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                        />
+                      </div>
+                    </div>
+                  )}
+
+                  {/* TYPE 3: TRUE / FALSE */}
+                  {activeQuestion.type === 'true_false' && (
+                    <div className="space-y-4">
+                      {activeQuestion.content && !isContentDuplicatedInTitle(activeQuestion.title, activeQuestion.content) && (
+                        <p className="type-body text-[var(--ink-secondary)] max-w-[65ch]">
+                          {activeQuestion.content}
+                        </p>
+                      )}
+
+                      <div
+                        role="radiogroup"
+                        aria-label="Chọn nhận định Đúng hoặc Sai"
+                        className="grid grid-cols-2 gap-3 max-w-md"
+                      >
+                        {[
+                          { val: true, label: 'Đúng' },
+                          { val: false, label: 'Sai' },
+                        ].map((opt) => {
+                          const isSelected = selectedBool === opt.val;
+                          const isCorrectOption = activeQuestion.correctBool === opt.val;
+
+                          let btnStyle =
+                            'border-[var(--border-hairline)] bg-[var(--surface-primary)] text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)]';
+                          if (showResult) {
+                            if (isCorrectOption) {
+                              btnStyle =
+                                'border-[var(--semantic-success-border)] bg-[var(--semantic-success-bg)] text-[var(--semantic-success)]';
+                            } else if (isSelected && !isCorrectOption) {
+                              btnStyle =
+                                'border-[var(--semantic-danger-border)] bg-[var(--semantic-danger-bg)] text-[var(--semantic-danger)]';
+                            }
+                          } else if (isSelected) {
+                            btnStyle =
+                              'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]';
+                          }
+
+                          return (
+                            <button
+                              key={String(opt.val)}
+                              type="button"
+                              role="radio"
+                              aria-checked={isSelected}
+                              onClick={() => setSelectedBool(opt.val)}
+                              disabled={showResult}
+                              className={`py-3 px-4 rounded-xl border type-body font-semibold flex items-center justify-center gap-2 transition-colors duration-150 ease-out ${btnStyle}`}
+                            >
+                              {opt.val ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
+                              <span>{opt.label}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      <div className="space-y-1.5">
+                        <label
+                          htmlFor="tf-reasoning"
+                          className="block type-sm font-medium text-[var(--ink-muted)]"
+                        >
+                          Lập luận và viện dẫn điều luật
+                        </label>
+                        <textarea
+                          id="tf-reasoning"
+                          rows={3}
+                          value={legalReasoningText}
+                          onChange={(e) => setLegalReasoningText(e.target.value)}
+                          placeholder="Viện dẫn điều luật và giải thích ngắn gọn vì sao nhận định trên Đúng hoặc Sai..."
+                          disabled={showResult}
+                          className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl p-3.5 type-body text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                        />
+                      </div>
+                    </div>
+                  )}
+
+                  {/* TYPE 4: ESSAY / CASE STUDY */}
+                  {activeQuestion.type === 'essay' && (
+                    <div className="space-y-4">
+                      {!isContentDuplicatedInTitle(activeQuestion.title, activeQuestion.content) && (
+                        <div className="pb-4 border-b border-[var(--border-hairline)] space-y-1 max-w-[65ch]">
+                          <p className="type-sm font-semibold text-[var(--accent-primary)]">
+                            Yêu cầu tình huống
+                          </p>
+                          <p className="type-body text-[var(--ink-secondary)]">
+                            {activeQuestion.content}
+                          </p>
+                        </div>
+                      )}
+
+                      <div className="space-y-2">
+                        <textarea
+                          rows={8}
+                          value={essayText}
+                          onChange={(e) => setEssayText(e.target.value)}
+                          placeholder="Trình bày căn cứ pháp lý, phân tích lập luận và kết luận giải quyết tình huống..."
+                          disabled={showResult || isGrading}
+                          className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl p-4 type-body text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                        />
+                        <div className="flex items-center justify-between type-sm text-[var(--ink-muted)] tabular-nums">
+                          <span>{essayText.trim().split(/\s+/).filter(Boolean).length} từ</span>
+                          <span>Chấm điểm tự động theo 3 tiêu chí pháp lý</span>
+                        </div>
+                      </div>
+
+                      <div className="flex justify-end">
+                        <button
+                          type="button"
+                          onClick={handleGradeWithGemini}
+                          disabled={isGrading || !essayText.trim()}
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white font-semibold type-sm transition-colors duration-150 ease-out disabled:opacity-45"
+                        >
+                          {isGrading && <Loader2 className="w-4 h-4 animate-spin" />}
+                          <span>{isGrading ? 'Đang chấm bài tự luận...' : 'Chấm bài tự luận'}</span>
+                        </button>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Explanation & Results Section (Hairline Separated, Zero Nested Cards) */}
+                  {showResult && (
+                    <section className="pt-6 border-t border-[var(--border-hairline)] space-y-5 max-w-[65ch]">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <h2 className="type-heading text-[var(--ink-primary)]">
+                          Căn cứ pháp lý và đáp án
+                        </h2>
+                        {activeQuestion.type !== 'essay' && activeIsCorrect !== undefined && (
+                          <span
+                            className={`inline-flex items-center gap-1.5 type-sm font-semibold ${
+                              activeIsCorrect
+                                ? 'text-[var(--semantic-success)]'
+                                : 'text-[var(--semantic-danger)]'
+                            }`}
+                          >
+                            {activeIsCorrect ? (
+                              <>
+                                <CheckCircle2 className="w-4 h-4" />
+                                <span>Chính xác</span>
+                              </>
+                            ) : (
+                              <>
+                                <XCircle className="w-4 h-4" />
+                                <span>Chưa chính xác</span>
+                              </>
+                            )}
+                          </span>
+                        )}
+                      </div>
+
+                      <div className="space-y-3">
+                        <p className="type-body text-[var(--ink-secondary)]">
+                          <strong className="font-semibold text-[var(--ink-primary)]">Điều luật áp dụng: </strong>
+                          {activeQuestion.legalGround}
+                        </p>
+                        <p className="type-body text-[var(--ink-secondary)]">
+                          <strong className="font-semibold text-[var(--ink-primary)]">Giải thích: </strong>
+                          {activeQuestion.explanation}
+                        </p>
+                      </div>
+
+                      {activeQuestion.modelAnswer && (
+                        <div className="pt-4 border-t border-[var(--border-hairline)] space-y-1.5">
+                          <h3 className="type-body font-semibold text-[var(--semantic-success)] font-body">
+                            Đáp án tham khảo
+                          </h3>
+                          <p className="type-body text-[var(--ink-secondary)] whitespace-pre-line">
+                            {activeQuestion.modelAnswer}
+                          </p>
+                        </div>
+                      )}
+
+                      {geminiResult && (
+                        <div className="pt-4 border-t border-[var(--border-hairline)] space-y-2.5">
+                          <div className="flex items-baseline justify-between gap-4">
+                            <h3 className="type-body font-semibold text-[var(--accent-primary)] font-body">
+                              Nhận xét chấm tự luận
+                            </h3>
+                            <span className="type-heading text-[var(--accent-primary)] tabular-nums">
+                              {geminiResult.score} / 10 điểm
+                            </span>
+                          </div>
+                          <p className="type-body text-[var(--ink-secondary)]">
+                            <strong className="font-semibold text-[var(--ink-primary)]">Căn cứ pháp lý: </strong>
+                            {geminiResult.legal_basis_evaluation}
+                          </p>
+                          <p className="type-body text-[var(--ink-secondary)]">
+                            <strong className="font-semibold text-[var(--ink-primary)]">Lập luận: </strong>
+                            {geminiResult.argument_evaluation}
+                          </p>
+                          <p className="type-body text-[var(--ink-secondary)]">
+                            <strong className="font-semibold text-[var(--ink-primary)]">Góp ý cải thiện: </strong>
+                            {geminiResult.feedback}
+                          </p>
+                        </div>
+                      )}
+                    </section>
+                  )}
+                </article>
+
+                {/* Bottom Action Footer Bar */}
+                <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="w-full sm:w-72 space-y-1.5">
+                    <div className="flex justify-between type-sm font-medium text-[var(--ink-secondary)] tabular-nums">
+                      <span>
+                        {filledBlanks} / {totalBlanks} {activeQuestion.type === 'cloze' ? 'ô đã điền' : 'câu đã trả lời'}
+                      </span>
+                      <span>{Math.round((filledBlanks / (totalBlanks || 1)) * 100)}%</span>
+                    </div>
+                    <div className="h-1.5 w-full bg-[var(--surface-subtle)] rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-[var(--accent-primary)] transition-[width] duration-200 ease-out"
+                        style={{
+                          width: `${Math.round((filledBlanks / (totalBlanks || 1)) * 100)}%`,
+                        }}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-3 self-end sm:self-auto">
+                    {showResult && (
+                      <button
+                        type="button"
+                        onClick={handleRedoQuestion}
+                        className="px-4 py-2.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-primary)] hover:bg-[var(--surface-subtle)] text-[var(--ink-primary)] font-semibold type-sm transition-colors duration-150 ease-out"
+                      >
+                        Làm lại câu này
+                      </button>
+                    )}
+
+                    {!showResult && activeQuestion.type !== 'essay' ? (
+                      <button
+                        type="button"
+                        onClick={handleCheckAnswer}
+                        className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white font-semibold type-sm transition-colors duration-150 ease-out"
+                      >
+                        <span>Kiểm tra đáp án</span>
+                        <Check className="w-4 h-4" />
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (currentIndex < filteredQuestions.length - 1) {
+                            handleSelectQuestion(filteredQuestions[currentIndex + 1].id);
+                          }
+                        }}
+                        disabled={currentIndex >= filteredQuestions.length - 1}
+                        className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[var(--ink-primary)] hover:bg-slate-800 disabled:opacity-40 text-white font-semibold type-sm transition-colors duration-150 ease-out"
+                      >
+                        <span>Câu tiếp theo</span>
+                        <ArrowRight className="w-4 h-4" />
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </>
+            ) : (
+              /* ================= CONTINUOUS SCROLLING VIEW ================= */
+              <div className="space-y-4">
+                {visibleQuestions.map((q, vIdx) => {
+                  const qState = studyData.questionStates?.[q.id];
+                  const isSubmitted = !!qState?.showResult || !!studyData.completedQuestions[q.id];
+                  const currentOpt = resolveInitialSelectedOption(qState, q);
+                  const isBookmarkedQ = studyData.bookmarks.includes(q.id);
+                  const isFocused = q.id === activeQuestionId;
+
+                  return (
+                    <article
+                      key={q.id}
+                      id={`question-${q.id}`}
+                      data-continuous-card-id={q.id}
+                      onClick={() => {
+                        activeQuestionIdRef.current = q.id;
+                        setActiveQuestionId(q.id);
+                      }}
+                      onMouseMove={(e) => handleContinuousCardMouseMove(q.id, e)}
+                      onMouseEnter={(e) => handleContinuousCardMouseEnter(q.id, e)}
+                      className={`bg-[var(--surface-primary)] rounded-2xl border p-6 sm:p-8 space-y-5 transition-colors duration-200 ease-out ${
+                        isFocused
+                          ? 'border-[var(--accent-primary)]'
+                          : 'border-[var(--border-hairline)] hover:border-[var(--border-strong)]'
+                      }`}
+                    >
+                      <header className="flex items-start justify-between gap-4">
+                        <div className="space-y-1 min-w-0 max-w-[65ch]">
+                          <h2 className="type-heading text-[var(--ink-primary)] whitespace-pre-line">
+                            <span className="text-[var(--ink-muted)] tabular-nums mr-2">{vIdx + 1}.</span>
+                            {q.title}
+                          </h2>
+                          <p className="type-sm text-[var(--ink-muted)]">
+                            {typeLabels[q.type]} · {q.lawReference}
+                            {isFocused ? ' · Đang tập trung' : ''}
+                          </p>
+                        </div>
+
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          {isSubmitted && (
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleContinuousRedo(q.id);
+                              }}
+                              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[var(--ink-muted)] hover:text-[var(--semantic-danger)] hover:bg-[var(--semantic-danger-bg)] type-sm font-medium transition-colors duration-150 ease-out"
+                            >
+                              <RotateCcw className="w-3.5 h-3.5" />
+                              <span>Làm lại</span>
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              toggleBookmark(q.id);
+                            }}
+                            className={`w-9 h-9 rounded-lg border flex items-center justify-center transition-colors duration-150 ease-out ${
+                              isBookmarkedQ
+                                ? 'bg-[var(--semantic-warn-bg)] text-[var(--semantic-warn)] border-[var(--semantic-warn-border)]'
+                                : 'border-[var(--border-hairline)] text-[var(--ink-muted)] hover:bg-[var(--surface-subtle)]'
+                            }`}
+                            aria-label="Lưu câu hỏi"
+                          >
+                            {isBookmarkedQ ? (
+                              <BookmarkCheck className="w-4 h-4" />
+                            ) : (
+                              <Bookmark className="w-4 h-4" />
+                            )}
+                          </button>
+                        </div>
+                      </header>
+
+                      {q.content && !isContentDuplicatedInTitle(q.title, q.content) && (
+                        <p className="type-body text-[var(--ink-secondary)] max-w-[65ch]">
+                          {q.content}
+                        </p>
+                      )}
+
+                      {q.type === 'multiple_choice' && q.options && (
+                        <div className="space-y-2">
+                          {q.options.map((opt, oIdx) => {
+                            const isSelected = currentOpt === oIdx;
+                            const isCorrect = oIdx === q.correctOptionIndex;
+                            const keyLabel = ['A', 'B', 'C', 'D'][oIdx] || `${oIdx + 1}`;
+
+                            let optClass =
+                              'border-[var(--border-hairline)] bg-[var(--surface-primary)] text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)]/65';
+                            if (isSubmitted) {
+                              if (isCorrect) {
+                                optClass =
+                                  'border-[var(--semantic-success-border)] bg-[var(--semantic-success-bg)] text-[var(--ink-primary)] font-medium';
+                              } else if (isSelected && !isCorrect) {
+                                optClass =
+                                  'border-[var(--semantic-danger-border)] bg-[var(--semantic-danger-bg)] text-[var(--ink-primary)]';
+                              }
+                            } else if (isSelected) {
+                              optClass =
+                                'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--ink-primary)] font-medium';
+                            }
+
+                            return (
+                              <label
+                                key={oIdx}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  if (!isSubmitted) handleContinuousOptionSelect(q, oIdx);
+                                }}
+                                className={`flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition-colors duration-150 ease-out ${optClass}`}
+                              >
+                                <span
+                                  className={`w-6 h-6 rounded-md border type-sm font-semibold flex items-center justify-center shrink-0 mt-0.5 ${
+                                    isSelected
+                                      ? 'bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]'
+                                      : 'bg-[var(--surface-subtle)] text-[var(--ink-secondary)] border-[var(--border-hairline)]'
+                                  }`}
+                                >
+                                  {keyLabel}
+                                </span>
+                                <span className="type-body flex-1">{opt}</span>
+                              </label>
+                            );
+                          })}
+                        </div>
+                      )}
+
+                      {q.type === 'true_false' && (
+                        <div className="grid grid-cols-2 gap-3 max-w-md">
+                          {[true, false].map((bVal) => {
+                            const currentBool =
+                              qState?.selectedBool ?? (q.id === activeQuestion.id ? selectedBool : null);
+                            const isSelected = currentBool === bVal;
+                            const isCorrect = q.correctBool === bVal;
+
+                            let btnClass =
+                              'border-[var(--border-hairline)] bg-[var(--surface-primary)] text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)]';
+                            if (isSubmitted) {
+                              if (isCorrect) {
+                                btnClass =
+                                  'border-[var(--semantic-success-border)] bg-[var(--semantic-success-bg)] text-[var(--semantic-success)]';
+                              } else if (isSelected && !isCorrect) {
+                                btnClass =
+                                  'border-[var(--semantic-danger-border)] bg-[var(--semantic-danger-bg)] text-[var(--semantic-danger)]';
+                              }
+                            } else if (isSelected) {
+                              btnClass =
+                                'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]';
+                            }
+
+                            return (
+                              <button
+                                key={String(bVal)}
+                                type="button"
+                                disabled={isSubmitted}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setActiveQuestionId(q.id);
+                                  setSelectedBool(bVal);
+                                  saveProgress({ selectedBool: bVal });
+                                }}
+                                className={`py-2.5 rounded-xl border type-body font-semibold flex items-center justify-center gap-2 transition-colors duration-150 ease-out ${btnClass}`}
+                              >
+                                {bVal ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
+                                <span>{bVal ? 'Đúng' : 'Sai'}</span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+
+                      {(isSubmitted || settings.showExplanationsImmediately) &&
+                        (q.explanation || q.legalGround) && (
+                          <div className="pt-4 border-t border-[var(--border-hairline)] space-y-1.5 max-w-[65ch]">
+                            {q.legalGround && (
+                              <p className="type-sm text-[var(--ink-secondary)]">
+                                <strong className="font-semibold text-[var(--ink-primary)]">Căn cứ: </strong>
+                                {q.legalGround}
+                              </p>
+                            )}
+                            {q.explanation && (
+                              <p className="type-body text-[var(--ink-secondary)]">
+                                <strong className="font-semibold text-[var(--ink-primary)]">Giải thích: </strong>
+                                {q.explanation}
+                              </p>
+                            )}
+                          </div>
+                        )}
+
+                      {!isSubmitted && (
+                        <div className="pt-2 flex justify-end">
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleContinuousSubmit(q);
+                            }}
+                            className="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white type-sm font-semibold transition-colors duration-150 ease-out"
+                          >
+                            <span>Kiểm tra câu này</span>
+                            <Check className="w-4 h-4" />
+                          </button>
+                        </div>
+                      )}
+                    </article>
+                  );
+                })}
+
+                {visibleQuestions.length < filteredQuestions.length ? (
+                  <div className="py-6 text-center space-y-3">
+                    <div ref={chunkSentinelRef} className="h-4" />
+                    <button
+                      type="button"
+                      onClick={() => setLoadedChunkCount((prev) => prev + 1)}
+                      className="px-6 py-2.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-primary)] hover:bg-[var(--surface-subtle)] text-[var(--ink-primary)] font-semibold type-sm tabular-nums transition-colors duration-150 ease-out"
+                    >
+                      Tải thêm 15 câu tiếp theo ({visibleQuestions.length} / {filteredQuestions.length})
+                    </button>
+                  </div>
+                ) : (
+                  <div className="py-8 text-center type-sm text-[var(--ink-muted)] tabular-nums">
+                    Đã hiển thị toàn bộ {filteredQuestions.length} câu hỏi.
+                  </div>
+                )}
+              </div>
+            )}
+          </main>
+        </div>
+      </div>
+    </div>
+  );
+};
