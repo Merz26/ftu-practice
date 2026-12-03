@@ -783,9 +783,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   ]);
 
   const activeQuestionIdRef = useRef<string>(activeQuestionId);
-  const lastMousePosRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
-  const isUserScrollingRef = useRef<boolean>(false);
-  const scrollTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const pointerPosRef = useRef<{ x: number; y: number; active: boolean }>({
+    x: -1,
+    y: -1,
+    active: false,
+  });
 
   useEffect(() => {
     activeQuestionIdRef.current = activeQuestionId;
@@ -808,6 +810,48 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
     observer.observe(sentinel);
     return () => observer.disconnect();
   }, [settings.displayMode, loadedChunkCount]);
+
+  const findQuestionUnderCursor = useCallback((): string | null => {
+    if (settings.displayMode !== 'continuous') return null;
+    const { x, y, active } = pointerPosRef.current;
+    if (!active || x < 0 || y < 0) return null;
+
+    // Direct hit test for element currently underneath the cursor
+    const elUnderCursor = document.elementFromPoint(x, y);
+    if (elUnderCursor) {
+      // Do not hijack question focus when cursor is interacting with the floating sidebar or header
+      if (elUnderCursor.closest('[data-study-sidebar="true"]') || elUnderCursor.closest('header')) {
+        return null;
+      }
+      const directCard = elUnderCursor.closest<HTMLElement>('[data-continuous-card-id]');
+      if (directCard) {
+        return directCard.getAttribute('data-continuous-card-id');
+      }
+    }
+
+    // Smooth gap tolerance: if cursor sits in the narrow vertical gap between two cards in the main column,
+    // pick the card closest vertically to the cursor so focus never flickers across card margins.
+    const cardElements = document.querySelectorAll<HTMLElement>('[data-continuous-card-id]');
+    let nearestId: string | null = null;
+    let nearestDist = 28;
+
+    cardElements.forEach((card) => {
+      const rect = card.getBoundingClientRect();
+      if (x < rect.left || x > rect.right) return;
+      if (y >= rect.top && y <= rect.bottom) {
+        nearestDist = 0;
+        nearestId = card.getAttribute('data-continuous-card-id');
+        return;
+      }
+      const verticalDist = y < rect.top ? rect.top - y : y - rect.bottom;
+      if (verticalDist < nearestDist) {
+        nearestDist = verticalDist;
+        nearestId = card.getAttribute('data-continuous-card-id');
+      }
+    });
+
+    return nearestId;
+  }, [settings.displayMode]);
 
   const calculateDominantQuestionInViewport = useCallback(() => {
     if (settings.displayMode !== 'continuous') return null;
@@ -845,66 +889,79 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
     let rafId: number | null = null;
 
-    const handleWindowScroll = () => {
-      isUserScrollingRef.current = true;
-      if (scrollTimeoutRef.current) {
-        clearTimeout(scrollTimeoutRef.current);
-      }
-      scrollTimeoutRef.current = setTimeout(() => {
-        isUserScrollingRef.current = false;
-      }, 150);
-
-      if (rafId !== null) cancelAnimationFrame(rafId);
-      rafId = requestAnimationFrame(() => {
-        const dominantId = calculateDominantQuestionInViewport();
-        if (dominantId && dominantId !== activeQuestionIdRef.current) {
-          activeQuestionIdRef.current = dominantId;
-          setActiveQuestionId(dominantId);
+    const updateFocusedQuestion = (preferFallback: boolean) => {
+      // Priority 1: Focus follows cursor whenever a question card is underneath the pointer
+      const cursorQuestionId = findQuestionUnderCursor();
+      if (cursorQuestionId) {
+        if (cursorQuestionId !== activeQuestionIdRef.current) {
+          activeQuestionIdRef.current = cursorQuestionId;
+          setActiveQuestionId(cursorQuestionId);
         }
-      });
+        return;
+      }
+
+      // Priority 2: Only fall back to dominant visible card on page scroll when cursor is not over a card
+      if (!preferFallback) return;
+      const dominantId = calculateDominantQuestionInViewport();
+      if (dominantId && dominantId !== activeQuestionIdRef.current) {
+        activeQuestionIdRef.current = dominantId;
+        setActiveQuestionId(dominantId);
+      }
     };
 
-    window.addEventListener('scroll', handleWindowScroll, { passive: true, capture: true });
+    const handlePointerMove = (e: MouseEvent) => {
+      pointerPosRef.current = { x: e.clientX, y: e.clientY, active: true };
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => updateFocusedQuestion(false));
+    };
+
+    const handlePointerLeaveWindow = () => {
+      pointerPosRef.current = { ...pointerPosRef.current, active: false };
+    };
+
+    // Listen only to window scroll (no capture) so internal sidebar scrolling never shifts question focus
+    const handleWindowScroll = () => {
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => updateFocusedQuestion(true));
+    };
+
+    window.addEventListener('mousemove', handlePointerMove, { passive: true });
+    document.documentElement.addEventListener('mouseleave', handlePointerLeaveWindow);
+    window.addEventListener('scroll', handleWindowScroll, { passive: true });
 
     const initialTimer = setTimeout(() => {
-      const initialDominant = calculateDominantQuestionInViewport();
-      if (initialDominant && initialDominant !== activeQuestionIdRef.current) {
-        activeQuestionIdRef.current = initialDominant;
-        setActiveQuestionId(initialDominant);
-      }
+      updateFocusedQuestion(true);
     }, 120);
 
     return () => {
-      window.removeEventListener('scroll', handleWindowScroll, { capture: true });
+      window.removeEventListener('mousemove', handlePointerMove);
+      document.documentElement.removeEventListener('mouseleave', handlePointerLeaveWindow);
+      window.removeEventListener('scroll', handleWindowScroll);
       clearTimeout(initialTimer);
       if (rafId !== null) cancelAnimationFrame(rafId);
-      if (scrollTimeoutRef.current) clearTimeout(scrollTimeoutRef.current);
     };
-  }, [settings.displayMode, calculateDominantQuestionInViewport, visibleQuestions.length]);
+  }, [
+    settings.displayMode,
+    findQuestionUnderCursor,
+    calculateDominantQuestionInViewport,
+    visibleQuestions.length,
+  ]);
 
   const handleContinuousCardMouseMove = (qId: string, e: React.MouseEvent) => {
     if (settings.displayMode !== 'continuous') return;
-    const dx = Math.abs(e.clientX - lastMousePosRef.current.x);
-    const dy = Math.abs(e.clientY - lastMousePosRef.current.y);
-    lastMousePosRef.current = { x: e.clientX, y: e.clientY };
-
-    if (dx > 2 || dy > 2) {
-      isUserScrollingRef.current = false;
-      if (activeQuestionIdRef.current !== qId) {
-        activeQuestionIdRef.current = qId;
-        setActiveQuestionId(qId);
-      }
+    pointerPosRef.current = { x: e.clientX, y: e.clientY, active: true };
+    if (activeQuestionIdRef.current !== qId) {
+      activeQuestionIdRef.current = qId;
+      setActiveQuestionId(qId);
     }
   };
 
   const handleContinuousCardMouseEnter = (qId: string, e: React.MouseEvent) => {
     if (settings.displayMode !== 'continuous') return;
-    lastMousePosRef.current = { x: e.clientX, y: e.clientY };
-    if (!isUserScrollingRef.current) {
-      if (activeQuestionIdRef.current !== qId) {
-        activeQuestionIdRef.current = qId;
-        setActiveQuestionId(qId);
-      }
+    pointerPosRef.current = { x: e.clientX, y: e.clientY, active: true };
+    if (activeQuestionIdRef.current !== qId) {
+      activeQuestionIdRef.current = qId;
+      setActiveQuestionId(qId);
     }
   };
 
@@ -1081,41 +1138,45 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   const activeIsCorrect = studyData.completedQuestions[activeQuestion.id]?.isCorrect;
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="flex flex-col lg:flex-row gap-6 items-start">
-          {/* ================= LEFT SIDEBAR (CHAPTER & QUESTION INDEX) ================= */}
-          <aside className="w-full lg:w-80 xl:w-[340px] shrink-0">
-            <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl overflow-hidden lg:sticky lg:top-20">
-              {/* Sidebar Header & Filters */}
-              <div className="p-4 sm:p-5 border-b border-[var(--border-hairline)] space-y-3.5">
-                <div className="flex items-baseline justify-between gap-2">
-                  <h2 className="type-heading text-[var(--ink-primary)]">{sidebarTitle}</h2>
-                  <span className="type-sm text-[var(--ink-muted)] tabular-nums shrink-0">
-                    {filteredQuestions.length} câu
-                  </span>
-                </div>
+    <div className="min-h-[calc(100dvh-4rem)] bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col lg:flex-row gap-6 lg:items-stretch min-h-[calc(100dvh-4rem)]">
+          {/* ================= LEFT FLOATING SIDEBAR (VERTICALLY CENTERED IN VIEWPORT) ================= */}
+          <aside
+            data-study-sidebar="true"
+            className="w-full lg:w-80 xl:w-[340px] shrink-0 pt-6 lg:pt-0 lg:self-stretch"
+          >
+            <div className="lg:sticky lg:top-16 lg:h-[calc(100dvh-4rem)] lg:flex lg:flex-col lg:justify-center lg:py-6">
+              <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl shadow-[0_12px_32px_rgba(15,23,42,0.07)] overflow-hidden flex flex-col lg:max-h-full">
+                {/* Sidebar Header & Filters */}
+                <div className="p-4 sm:p-5 border-b border-[var(--border-hairline)] space-y-3.5 shrink-0 max-h-[60%] overflow-y-auto overscroll-contain">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h2 className="type-heading text-[var(--ink-primary)]">{sidebarTitle}</h2>
+                    <span className="type-sm text-[var(--ink-muted)] tabular-nums shrink-0">
+                      {filteredQuestions.length} câu
+                    </span>
+                  </div>
 
-                {/* Search Input */}
-                <div className="relative">
-                  <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)] pointer-events-none" />
-                  <input
-                    ref={searchInputRef}
-                    type="text"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Escape') {
-                        searchInputRef.current?.blur();
-                      }
-                    }}
-                    placeholder="Tìm câu hỏi hoặc điều luật..."
-                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl pl-9 pr-10 py-2 type-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
-                  />
-                  <kbd className="absolute right-2.5 top-1/2 -translate-y-1/2 px-1.5 py-0.5 type-sm font-semibold text-[var(--ink-muted)] bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded select-none pointer-events-none leading-none">
-                    K
-                  </kbd>
-                </div>
+                  {/* Search Input */}
+                  <div className="relative">
+                    <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)] pointer-events-none" />
+                    <input
+                      ref={searchInputRef}
+                      type="text"
+                      value={searchQuery}
+                      onChange={(e) => setSearchQuery(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Escape') {
+                          searchInputRef.current?.blur();
+                        }
+                      }}
+                      placeholder="Tìm câu hỏi hoặc điều luật..."
+                      className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl pl-9 pr-12 py-2 type-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:bg-[var(--surface-primary)] focus:border-[var(--accent-primary)] transition-colors duration-150 ease-out"
+                    />
+                    <kbd className="absolute right-2.5 top-1/2 -translate-y-1/2 px-1.5 py-0.5 type-sm font-semibold text-[var(--ink-muted)] bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded select-none pointer-events-none leading-none tabular-nums">
+                      {formatComboLabel(getEffectiveCombo('focus_search', shortcutConfig))}
+                    </kbd>
+                  </div>
 
                 {/* Clean 2-Select Filter Row (No cramped 10px button walls) */}
                 <div className="grid grid-cols-2 gap-2">
@@ -1304,11 +1365,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 </div>
               </div>
 
-              {/* Scrollable Chapter & Question Tree */}
-              <div
-                ref={sidebarContainerRef}
-                className="p-2.5 space-y-1.5 max-h-[420px] lg:max-h-[calc(100vh-19.5rem)] overflow-y-auto"
-              >
+                {/* Scrollable Chapter & Question Tree */}
+                <div
+                  ref={sidebarContainerRef}
+                  className="p-2.5 space-y-1.5 max-h-[420px] lg:max-h-none lg:flex-1 lg:min-h-0 overflow-y-auto overscroll-contain"
+                >
                 {filteredQuestions.length === 0 && (
                   <div className="p-5 text-center space-y-2">
                     <p className="type-sm text-[var(--ink-muted)]">
@@ -1394,12 +1455,13 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     </div>
                   );
                 })}
+                </div>
               </div>
             </div>
           </aside>
 
           {/* ================= RIGHT MAIN STUDY WORKSPACE ================= */}
-          <main className="flex-1 min-w-0 space-y-4">
+          <main className="flex-1 min-w-0 py-6 space-y-4">
             {/* Top Workspace Utility Strip */}
             <div className="flex flex-wrap items-center justify-between gap-3">
               {/* Connected Segmented Display Mode Switch */}
@@ -1981,9 +2043,9 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       }}
                       onMouseMove={(e) => handleContinuousCardMouseMove(q.id, e)}
                       onMouseEnter={(e) => handleContinuousCardMouseEnter(q.id, e)}
-                      className={`bg-[var(--surface-primary)] rounded-2xl border p-6 sm:p-8 space-y-5 transition-colors duration-200 ease-out ${
+                      className={`bg-[var(--surface-primary)] rounded-2xl border p-6 sm:p-8 space-y-5 transition-[border-color,box-shadow] duration-150 ease-out ${
                         isFocused
-                          ? 'border-[var(--accent-primary)]'
+                          ? 'border-[var(--accent-primary)] ring-1 ring-[var(--accent-primary)]/20 shadow-[0_8px_24px_rgba(29,78,216,0.06)]'
                           : 'border-[var(--border-hairline)] hover:border-[var(--border-strong)]'
                       }`}
                     >

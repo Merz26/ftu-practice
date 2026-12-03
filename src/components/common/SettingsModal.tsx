@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { X, Keyboard } from 'lucide-react';
 import { AppSettings } from '../../utils/settingsStorage';
 
@@ -8,6 +9,7 @@ interface SettingsModalProps {
   settings: AppSettings;
   onUpdateSettings: (newSettings: AppSettings) => void;
   onOpenShortcuts: () => void;
+  shortcutsKeyLabel?: string;
 }
 
 export const SettingsModal: React.FC<SettingsModalProps> = ({
@@ -16,14 +18,21 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   settings,
   onUpdateSettings,
   onOpenShortcuts,
+  shortcutsKeyLabel = '/',
 }) => {
   useEffect(() => {
     if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', handleEscape);
-    return () => window.removeEventListener('keydown', handleEscape);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleEscape);
+    };
   }, [isOpen, onClose]);
 
   if (!isOpen) return null;
@@ -49,16 +58,16 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     });
   };
 
-  return (
+  const modalContent = (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4 overscroll-contain"
       onClick={onClose}
     >
       <div
         role="dialog"
         aria-modal="true"
         aria-labelledby="settings-modal-title"
-        className="relative bg-[var(--surface-primary)] rounded-2xl border border-[var(--border-hairline)] max-w-md w-full p-6 text-[var(--ink-primary)] shadow-[0_20px_48px_rgba(15,23,42,0.16)] space-y-6"
+        className="relative bg-[var(--surface-primary)] rounded-2xl border border-[var(--border-hairline)] max-w-md w-full max-h-[90dvh] overflow-y-auto p-6 text-[var(--ink-primary)] shadow-[0_20px_48px_rgba(15,23,42,0.16)] space-y-6"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
@@ -197,7 +206,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               <span>Xem bảng phím tắt học tập</span>
             </span>
             <kbd className="px-2 py-0.5 type-sm font-semibold text-[var(--ink-secondary)] bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-md tabular-nums">
-              /
+              {shortcutsKeyLabel}
             </kbd>
           </button>
         </div>
@@ -215,4 +224,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined' ? createPortal(modalContent, document.body) : modalContent;
 };

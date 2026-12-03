@@ -9,6 +9,7 @@ import { getInitialStudyData, saveStudyData, UserStudyData, getActiveSubject, sa
 import { AppSettings, getAppSettings, saveAppSettings } from './utils/settingsStorage';
 import {
   ExamPhase,
+  PAGE_LABELS,
   ShortcutConfig,
   loadShortcutConfig,
   resolveActionForEvent,
@@ -94,6 +95,10 @@ export default function App() {
   useEffect(() => {
     saveStudyData(studyData, activeSubject);
   }, [studyData, activeSubject]);
+
+  useEffect(() => {
+    document.title = `${PAGE_LABELS[activeTab]} - tôi là con bò, sáng phải rống; bạn là sv ftu, sống phải ráng`;
+  }, [activeTab]);
 
   // Sync navigation on browser back/forward or URL state changes
   useEffect(() => {

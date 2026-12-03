@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import {
   Clock,
   Play,
@@ -173,6 +174,15 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
       if (timerRef.current) clearInterval(timerRef.current);
     };
   }, [examStatus, timeLimitMinutes]);
+
+  useEffect(() => {
+    if (!showSubmitWarning) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [showSubmitWarning]);
 
   // Apply remapped keyboard shortcuts during active exam taking; suppress on config/submitting/result
   useEffect(() => {
@@ -1414,47 +1424,49 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
         )}
 
         {/* Confirm Submit Modal */}
-        {showSubmitWarning && (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4"
-            onClick={() => setShowSubmitWarning(false)}
-          >
+        {showSubmitWarning &&
+          (typeof document !== 'undefined' ? createPortal : (node: React.ReactNode) => node)(
             <div
-              role="dialog"
-              aria-modal="true"
-              className="bg-[var(--surface-primary)] rounded-2xl max-w-sm w-full p-6 text-[var(--ink-primary)] space-y-5 shadow-[0_20px_48px_rgba(15,23,42,0.16)] border border-[var(--border-hairline)]"
-              onClick={(e) => e.stopPropagation()}
+              className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4 overscroll-contain"
+              onClick={() => setShowSubmitWarning(false)}
             >
-              <div className="space-y-1.5">
-                <h3 className="type-heading text-[var(--ink-primary)]">Xác nhận nộp bài thi</h3>
-                <p className="type-body text-[var(--ink-secondary)]">
-                  {unansweredCount > 0
-                    ? `Bạn còn ${unansweredCount} câu chưa trả lời. Bạn vẫn muốn nộp bài ngay?`
-                    : 'Bạn đã hoàn thành toàn bộ câu hỏi trong đề thi.'}
-                </p>
+              <div
+                role="dialog"
+                aria-modal="true"
+                className="bg-[var(--surface-primary)] rounded-2xl max-w-sm w-full p-6 text-[var(--ink-primary)] space-y-5 shadow-[0_20px_48px_rgba(15,23,42,0.16)] border border-[var(--border-hairline)]"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="space-y-1.5">
+                  <h3 className="type-heading text-[var(--ink-primary)]">Xác nhận nộp bài thi</h3>
+                  <p className="type-body text-[var(--ink-secondary)]">
+                    {unansweredCount > 0
+                      ? `Bạn còn ${unansweredCount} câu chưa trả lời. Bạn vẫn muốn nộp bài ngay?`
+                      : 'Bạn đã hoàn thành toàn bộ câu hỏi trong đề thi.'}
+                  </p>
+                </div>
+                <div className="flex justify-end gap-2.5 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowSubmitWarning(false)}
+                    className="px-4 py-2 rounded-xl type-sm font-medium text-[var(--ink-muted)] hover:text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)] transition-colors duration-150 ease-out"
+                  >
+                    Làm tiếp
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setShowSubmitWarning(false);
+                      handleForceSubmit();
+                    }}
+                    className="px-5 py-2 rounded-xl type-sm font-semibold bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white transition-colors duration-150 ease-out"
+                  >
+                    Đồng ý nộp bài
+                  </button>
+                </div>
               </div>
-              <div className="flex justify-end gap-2.5 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setShowSubmitWarning(false)}
-                  className="px-4 py-2 rounded-xl type-sm font-medium text-[var(--ink-muted)] hover:text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)] transition-colors duration-150 ease-out"
-                >
-                  Làm tiếp
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setShowSubmitWarning(false);
-                    handleForceSubmit();
-                  }}
-                  className="px-5 py-2 rounded-xl type-sm font-semibold bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white transition-colors duration-150 ease-out"
-                >
-                  Đồng ý nộp bài
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
+            </div>,
+            document.body
+          )}
 
         {/* ================= 4. EXAM RESULT ================= */}
         {examStatus === 'result' && (

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { X, RotateCcw, AlertTriangle, Keyboard } from 'lucide-react';
 import {
   ExamPhase,
@@ -57,7 +58,13 @@ export const ShortcutsModal: React.FC<ShortcutsModalProps> = ({
     if (!isOpen) {
       setRecordingActionId(null);
       setFeedback(null);
+      return;
     }
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
   }, [isOpen]);
 
   useEffect(() => {
@@ -173,9 +180,9 @@ export const ShortcutsModal: React.FC<ShortcutsModalProps> = ({
     getEffectiveCombo('toggle_shortcuts', shortcutConfig)
   );
 
-  return (
+  const modalContent = (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4 overscroll-contain"
       onClick={() => {
         if (!recordingActionId) onClose();
       }}
@@ -184,7 +191,7 @@ export const ShortcutsModal: React.FC<ShortcutsModalProps> = ({
         role="dialog"
         aria-modal="true"
         aria-labelledby="shortcuts-modal-title"
-        className="relative bg-[var(--surface-primary)] rounded-2xl border border-[var(--border-hairline)] max-w-2xl w-full max-h-[88vh] flex flex-col text-[var(--ink-primary)] shadow-[0_20px_48px_rgba(15,23,42,0.16)]"
+        className="relative bg-[var(--surface-primary)] rounded-2xl border border-[var(--border-hairline)] max-w-2xl w-full max-h-[88dvh] flex flex-col text-[var(--ink-primary)] shadow-[0_20px_48px_rgba(15,23,42,0.16)]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
@@ -441,4 +448,6 @@ export const ShortcutsModal: React.FC<ShortcutsModalProps> = ({
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined' ? createPortal(modalContent, document.body) : modalContent;
 };

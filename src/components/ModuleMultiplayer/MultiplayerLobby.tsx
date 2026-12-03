@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import {
   Plus,
   Play,
@@ -1656,75 +1657,78 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
         )}
 
         {/* Rematch Config Modal */}
-        {showRematchConfigModal && currentRoom && (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4"
-            onClick={() => setShowRematchConfigModal(false)}
-          >
+        {showRematchConfigModal &&
+          currentRoom &&
+          (typeof document !== 'undefined' ? createPortal : (node: React.ReactNode) => node)(
             <div
-              role="dialog"
-              aria-modal="true"
-              className="bg-[var(--surface-primary)] rounded-2xl max-w-sm w-full p-6 space-y-5 shadow-[0_20px_48px_rgba(15,23,42,0.16)] border border-[var(--border-hairline)]"
-              onClick={(e) => e.stopPropagation()}
+              className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4 overscroll-contain"
+              onClick={() => setShowRematchConfigModal(false)}
             >
-              <h3 className="type-heading text-[var(--ink-primary)]">Cấu hình lượt thi mới</h3>
-              <div className="space-y-4">
-                <div className="space-y-1.5">
-                  <label htmlFor="rematch-count" className="block type-sm font-semibold text-[var(--ink-primary)]">
-                    Số câu hỏi
-                  </label>
-                  <select
-                    defaultValue={currentRoom.config.questionCount}
-                    id="rematch-count"
-                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-3.5 py-2.5 type-body text-[var(--ink-primary)]"
-                  >
-                    <option value={5}>5 câu</option>
-                    <option value={10}>10 câu</option>
-                    <option value={15}>15 câu</option>
-                  </select>
+              <div
+                role="dialog"
+                aria-modal="true"
+                className="bg-[var(--surface-primary)] rounded-2xl max-w-sm w-full p-6 space-y-5 shadow-[0_20px_48px_rgba(15,23,42,0.16)] border border-[var(--border-hairline)]"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <h3 className="type-heading text-[var(--ink-primary)]">Cấu hình lượt thi mới</h3>
+                <div className="space-y-4">
+                  <div className="space-y-1.5">
+                    <label htmlFor="rematch-count" className="block type-sm font-semibold text-[var(--ink-primary)]">
+                      Số câu hỏi
+                    </label>
+                    <select
+                      defaultValue={currentRoom.config.questionCount}
+                      id="rematch-count"
+                      className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-3.5 py-2.5 type-body text-[var(--ink-primary)]"
+                    >
+                      <option value={5}>5 câu</option>
+                      <option value={10}>10 câu</option>
+                      <option value={15}>15 câu</option>
+                    </select>
+                  </div>
+                  <div className="space-y-1.5">
+                    <label htmlFor="rematch-time" className="block type-sm font-semibold text-[var(--ink-primary)]">
+                      Thời gian làm bài
+                    </label>
+                    <select
+                      defaultValue={currentRoom.config.timeLimitMinutes || 15}
+                      id="rematch-time"
+                      className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-3.5 py-2.5 type-body text-[var(--ink-primary)]"
+                    >
+                      <option value={15}>15 phút</option>
+                      <option value={30}>30 phút</option>
+                      <option value={60}>60 phút</option>
+                      <option value={0}>Không giới hạn</option>
+                    </select>
+                  </div>
                 </div>
-                <div className="space-y-1.5">
-                  <label htmlFor="rematch-time" className="block type-sm font-semibold text-[var(--ink-primary)]">
-                    Thời gian làm bài
-                  </label>
-                  <select
-                    defaultValue={currentRoom.config.timeLimitMinutes || 15}
-                    id="rematch-time"
-                    className="w-full bg-[var(--surface-subtle)] border border-[var(--border-hairline)] rounded-xl px-3.5 py-2.5 type-body text-[var(--ink-primary)]"
+                <div className="flex justify-end gap-2.5 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowRematchConfigModal(false)}
+                    className="px-4 py-2 rounded-xl type-sm font-medium text-[var(--ink-muted)] hover:bg-[var(--surface-subtle)] transition-colors duration-150 ease-out"
                   >
-                    <option value={15}>15 phút</option>
-                    <option value={30}>30 phút</option>
-                    <option value={60}>60 phút</option>
-                    <option value={0}>Không giới hạn</option>
-                  </select>
+                    Hủy
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const elCount = document.getElementById('rematch-count') as HTMLSelectElement;
+                      const elTime = document.getElementById('rematch-time') as HTMLSelectElement;
+                      handleInitiateRematch(
+                        parseInt(elCount?.value || '5', 10),
+                        parseInt(elTime?.value || '15', 10)
+                      );
+                    }}
+                    className="px-5 py-2 rounded-xl type-sm font-semibold bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white transition-colors duration-150 ease-out"
+                  >
+                    Xác nhận tái đấu
+                  </button>
                 </div>
               </div>
-              <div className="flex justify-end gap-2.5 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setShowRematchConfigModal(false)}
-                  className="px-4 py-2 rounded-xl type-sm font-medium text-[var(--ink-muted)] hover:bg-[var(--surface-subtle)] transition-colors duration-150 ease-out"
-                >
-                  Hủy
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const elCount = document.getElementById('rematch-count') as HTMLSelectElement;
-                    const elTime = document.getElementById('rematch-time') as HTMLSelectElement;
-                    handleInitiateRematch(
-                      parseInt(elCount?.value || '5', 10),
-                      parseInt(elTime?.value || '15', 10)
-                    );
-                  }}
-                  className="px-5 py-2 rounded-xl type-sm font-semibold bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white transition-colors duration-150 ease-out"
-                >
-                  Xác nhận tái đấu
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
+            </div>,
+            document.body
+          )}
       </div>
     </div>
   );

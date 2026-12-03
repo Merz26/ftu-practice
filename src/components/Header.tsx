@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ChevronDown,
   X,
@@ -125,6 +126,16 @@ export const Header: React.FC<HeaderProps> = ({
     };
   }, [setShowProfileModal]);
 
+  // Lock background scroll while Profile modal is open
+  useEffect(() => {
+    if (!showProfileModal) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [showProfileModal]);
+
   const handleOpenReviewSub = (sub: 'duration' | 'cases' | 'flashcards' | 'progress') => {
     setReviewSubTab(sub);
     setActiveTab('review');
@@ -178,13 +189,14 @@ export const Header: React.FC<HeaderProps> = ({
   ];
 
   return (
-    <header
-      className={`sticky top-0 z-40 transition-[background-color,border-color,box-shadow] duration-200 ease-out border-b ${
-        isScrolled
-          ? 'bg-white/95 backdrop-blur-md border-[var(--border-hairline)] shadow-[0_1px_2px_rgba(15,23,42,0.04)]'
-          : 'bg-[var(--bg-canvas)]/95 border-[var(--border-hairline)]/80'
-      }`}
-    >
+    <>
+      <header
+        className={`sticky top-0 z-40 transition-[background-color,border-color,box-shadow] duration-200 ease-out border-b ${
+          isScrolled
+            ? 'bg-white/95 backdrop-blur-md border-[var(--border-hairline)] shadow-[0_1px_2px_rgba(15,23,42,0.04)]'
+            : 'bg-[var(--bg-canvas)]/95 border-[var(--border-hairline)]/80'
+        }`}
+      >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Desktop & Mobile Primary Row */}
         <div className="flex items-center justify-between gap-6 h-14 sm:h-16">
@@ -418,20 +430,22 @@ export const Header: React.FC<HeaderProps> = ({
           })}
         </nav>
       </div>
+      </header>
 
-      {/* User Profile Modal */}
-      {showProfileModal && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4"
-          onClick={() => setShowProfileModal(false)}
-        >
+      {/* User Profile Modal (portaled to body so scrolling/header blur never affects it) */}
+      {showProfileModal &&
+        (typeof document !== 'undefined' ? createPortal : (node: React.ReactNode) => node)(
           <div
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="profile-modal-title"
-            className="bg-[var(--surface-primary)] rounded-2xl max-w-md w-full p-6 border border-[var(--border-hairline)] shadow-[0_20px_48px_rgba(15,23,42,0.16)] space-y-6"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/35 backdrop-blur-xs p-4 overscroll-contain"
+            onClick={() => setShowProfileModal(false)}
           >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="profile-modal-title"
+              className="bg-[var(--surface-primary)] rounded-2xl max-w-md w-full max-h-[90dvh] overflow-y-auto p-6 border border-[var(--border-hairline)] shadow-[0_20px_48px_rgba(15,23,42,0.16)] space-y-6"
+              onClick={(e) => e.stopPropagation()}
+            >
             <div className="flex items-start justify-between gap-4 pb-4 border-b border-[var(--border-hairline)]">
               <div>
                 <h2 id="profile-modal-title" className="type-heading text-[var(--ink-primary)]">
@@ -510,9 +524,10 @@ export const Header: React.FC<HeaderProps> = ({
                 Lưu thay đổi
               </button>
             </div>
-          </div>
-        </div>
-      )}
+            </div>
+          </div>,
+          document.body
+        )}
 
       {/* Persistent Settings Modal */}
       <SettingsModal
@@ -521,6 +536,7 @@ export const Header: React.FC<HeaderProps> = ({
         settings={settings}
         onUpdateSettings={onUpdateSettings}
         onOpenShortcuts={() => setShortcutsOpen(true)}
+        shortcutsKeyLabel={formatComboLabel(getEffectiveCombo('toggle_shortcuts', shortcutConfig))}
       />
 
       {/* Shortcut Guide & Remapping Modal */}
@@ -532,6 +548,6 @@ export const Header: React.FC<HeaderProps> = ({
         activePage={activeTab}
         examStatus={examStatus}
       />
-    </header>
+    </>
   );
 };
