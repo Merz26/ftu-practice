@@ -103,10 +103,16 @@ export function randomizeQuestions(questions: Question[]): Question[] {
 }
 
 /**
- * Strip leading "Câu X:" prefix from a question title.
+ * Strip leading question numbering prefixes from a question title
+ * (e.g., "Câu 1:", "Phần 1 - Câu 1:", "Tình huống 1:", "Tự luận Chuyên đề 1:", "1.").
  */
 export function stripQuestionNumberPrefix(title?: string): string {
-  return (title || '').replace(/^Câu\s+\d+\s*:\s*/i, '').trim();
+  return (title || '')
+    .replace(
+      /^(?:(?:Phần|Part)\s+\d+\s*[-–—:]\s*)?(?:Câu(?:\s+hỏi)?\s*\d+|Bài(?:\s+tập)?\s*\d+|Tình huống\s*\d+|Tự luận(?:\s+Chuyên đề)?\s*\d+|Question\s*\d+|Q\d+|#\d+|\d{1,3})\s*[:.)]\s*/i,
+      ''
+    )
+    .trim();
 }
 
 /**

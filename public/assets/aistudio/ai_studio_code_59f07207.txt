@@ -1,0 +1,50 @@
+# Tổng hợp câu hỏi ôn tập
+
+## Phần 1
+
+1. Em hãy trình bày các hình thức tham gia thị trường nước ngoài? Ưu nhược điểm của từng phương thức.
+2. Hỏi hàng nhằm mục đích gì?
+3. Có mấy loại chào hàng? Giá trị pháp lý của chào hàng cố định? Giá trị pháp lý của đặt hàng?
+4. Chấp nhận là gì? Điều kiện hiệu lực của chấp nhận là như thế nào?
+5. Đấu thầu? Đấu giá? So sánh 2 phương thức tìm ra những lợi và bất lợi đối với người bán và người mua?
+6. Tại sao người ta lại gọi đấu thầu là phương thức mua hàng có hiệu quả nhất?
+7. Mua bán đối lưu? Vai trò của buôn bán đối lưu trong điều kiện toàn cầu hóa?
+8. Các yêu cầu cân bằng của phương thức mua bán đối lưu là gì?
+9. Tái xuất khẩu là gì? Hãy trình bày trình tự ký kết hợp đồng tái xuất khẩu?
+10. Gia công quốc tế có những hạn chế gì?
+11. Sở giao dịch hàng hóa là gì? Các loại giao dịch tại SGD hàng hóa?
+12. Trình bày trình tự giao dịch tại sở giao dịch hàng hóa?
+13. Du lịch quốc tế là gì? Những lợi thế của hoạt động du lịch quốc tế trong điều kiện toàn cầu hóa?
+14. Khi nào thì đặt văn phòng đại diện ở nước ngoài? Mục đích để làm gì?
+15. Công ty liên doanh ở nước ngoài nhằm mục đích gì?
+16. Công ty đa quốc gia là gì? Sự khác nhau với công ty toàn cầu?
+17. Công ty toàn cầu có đặc điểm gì? Cơ cấu tổ chức của công ty toàn cầu?
+
+---
+
+## Phần 2: Incoterms
+
+1. Incoterms là gì? Quá trình hình thành và phát triển của Incoterms?
+2. Nội dung của Incoterms đề cập đến những vấn đề gì?
+3. Những lưu ý khi sử dụng Incoterms?
+4. Trình bày trách nhiệm người bán trong điều kiện EXW.
+5. Trình bày trách nhiệm người mua trong điều kiện EXW.
+6. Trình bày trách nhiệm người bán trong điều kiện FAS.
+7. Trình bày trách nhiệm người bán trong điều kiện FOB.
+8. Trình bày trách nhiệm người bán trong điều kiện FCA.
+9. So sánh trách nhiệm người bán theo điều kiện FOB và FCA.
+10. Trình bày trách nhiệm người bán trong điều kiện CFR.
+11. Trình bày trách nhiệm người bán trong điều kiện CIF.
+12. So sánh trách nhiệm người bán theo điều kiện FOB và CIF.
+13. Trình bày trách nhiệm người bán trong điều kiện CPT.
+14. Trình bày trách nhiệm người bán trong điều kiện CIP.
+15. So sánh trách nhiệm người bán theo điều kiện CIF và CIP.
+16. Trình bày trách nhiệm người bán trong điều kiện DAT.
+17. Trình bày trách nhiệm người bán trong điều kiện DAP.
+18. Trình bày trách nhiệm người bán trong điều kiện DDP.
+19. Tiêu chí lựa chọn điều kiện FOB hay CIF khi xuất hoặc nhập khẩu hàng hóa?
+20. Tiêu chí lựa chọn điều kiện FOB hay FCA khi xuất hoặc nhập khẩu hàng hóa.
+21. Tiêu chí lựa chọn điều kiện CIF hay CIP khi xuất hoặc nhập khẩu hàng hóa?
+22. So sánh trách nhiệm người bán theo điều kiện DAP và DDP.
+23. So sánh trách nhiệm người bán theo điều kiện DAT và DDP.
+24. So sánh trách nhiệm người bán theo điều kiện DAT và DAP.

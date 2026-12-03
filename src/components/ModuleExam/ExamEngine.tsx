@@ -421,7 +421,7 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-              questionTitle: eq.title,
+              questionTitle: stripQuestionNumberPrefix(eq.title),
               questionPrompt: eq.content,
               modelAnswer: eq.modelAnswer || '',
               legalGround: eq.legalGround || '',
@@ -1120,8 +1120,8 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
                   onClick={() =>
                     handleToggleSpeak(
                       isContentDuplicatedInTitle(currentQ.title, currentQ.content)
-                        ? currentQ.title
-                        : `${currentQ.title}. ${currentQ.content}`
+                        ? stripQuestionNumberPrefix(currentQ.title)
+                        : `${stripQuestionNumberPrefix(currentQ.title)}. ${currentQ.content}`
                     )
                   }
                   className={`w-9 h-9 rounded-lg border flex items-center justify-center transition-colors duration-150 ease-out ${
@@ -1200,7 +1200,7 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
                       largeFont ? 'text-[1.4rem]' : 'type-heading'
                     }`}
                   >
-                    {currentQ.title}
+                    {stripQuestionNumberPrefix(currentQ.title)}
                   </h2>
                   <p className="type-sm text-[var(--ink-muted)]">
                     {QUESTION_TYPE_LABELS[currentQ.type]}

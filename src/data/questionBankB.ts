@@ -14,7 +14,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Giải pháp kỹ thuật",
     "type": "multiple_choice",
     "lawReference": "Điều 58 & Điều 84 Luật SHTT",
-    "title": "Phần 1 - Câu 1: Bảo vệ giải pháp kỹ thuật",
+    "title": "Bảo vệ giải pháp kỹ thuật",
     "content": "Một giải pháp kỹ thuật có thể được bảo vệ bởi",
     "options": [
       "Bằng độc quyền sáng chế, quyền SHCN đối với nhãn hiệu, quyền SHCN đối với kiểu dáng công nghiệp",
@@ -32,7 +32,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thỏa ước Madrid",
     "type": "multiple_choice",
     "lawReference": "Thỏa ước Madrid & Nghị định thư Madrid",
-    "title": "Phần 1 - Câu 2: Mục đích cơ bản của Thỏa ước Madrid",
+    "title": "Mục đích cơ bản của Thỏa ước Madrid",
     "content": "Mục đích cơ bản của Thỏa ước Madrid là",
     "options": [
       "Đơn giản hóa và tăng hiệu quả của quá trình đăng ký bảo hộ nhãn hiệu tại nhiều quốc gia",
@@ -51,7 +51,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Mục đích bảo hộ SHTT",
     "type": "multiple_choice",
     "lawReference": "Lý luận pháp luật Sở hữu trí tuệ",
-    "title": "Phần 1 - Câu 3: Mục đích cơ bản của cơ chế bảo hộ pháp lý SHTT",
+    "title": "Mục đích cơ bản của cơ chế bảo hộ pháp lý SHTT",
     "content": "Mục đích cơ bản của việc đưa ra cơ chế bảo hộ pháp lý đối với quyền SHTT là",
     "options": [
       "Khuyến khích việc tiếp cận với tri thức và thông tin",
@@ -70,7 +70,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hiệp ước PCT",
     "type": "multiple_choice",
     "lawReference": "Hiệp ước Hợp tác Sáng chế (PCT)",
-    "title": "Phần 1 - Câu 4: Nhận định về Hiệp ước PCT",
+    "title": "Nhận định về Hiệp ước PCT",
     "content": "Tìm nhận định ĐÚNG trong các nhận định sau:",
     "options": [
       "Hiệp ước hợp tác về bằng độc quyền sáng chế (PCT) không cấp bằng độc quyền sáng chế.",
@@ -88,7 +88,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Cạn quyền phân phối",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 20 & Điều 28 Luật SHTT",
-    "title": "Phần 1 - Câu 5: Cạn quyền phân phối của tác giả",
+    "title": "Cạn quyền phân phối của tác giả",
     "content": "Một tác giả tìm thấy một quyển sách mà ông viết trong một cửa hàng sách cũ. Cuốn sách này hiện nay không còn được in nữa. Trong trường hợp nào trong số các trường hợp sau đây, tác giả này sẽ KHÔNG có cơ hội buộc tội chủ cửa hàng đã xâm phạm quyền phân phối của ông",
     "options": [
       "Đây là một cuốn sách mà ông đã ký tặng cho một người hâm mộ tại buổi giới thiệu khi cuốn sách vừa xuất bản",
@@ -107,7 +107,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn bảo hộ Nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Khoản 6 Điều 93 Luật SHTT",
-    "title": "Phần 1 - Câu 6: Thời hạn bảo vệ nhãn hiệu đã đăng ký",
+    "title": "Thời hạn bảo vệ nhãn hiệu đã đăng ký",
     "content": "Một nhãn hiệu đã đăng ký có thể được bảo vệ trong",
     "options": [
       "75 năm kể từ khi cấp giấy chứng nhận đăng ký nhãn hiệu",
@@ -126,7 +126,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nhãn hiệu nổi tiếng",
     "type": "multiple_choice",
     "lawReference": "Điểm a Khoản 3 Điều 6 & Điều 75 Luật SHTT",
-    "title": "Phần 1 - Câu 7: Điều kiện bảo vệ nhãn hiệu chưa đăng ký",
+    "title": "Điều kiện bảo vệ nhãn hiệu chưa đăng ký",
     "content": "Một nhãn hiệu chưa được đăng ký sẽ chỉ được bảo vệ theo luật về nhãn hiệu nếu:",
     "options": [
       "Một tòa án quốc gia công nhận nhãn hiệu này có tính nguyên gốc",
@@ -145,7 +145,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ngoại lệ quyền tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 25 & Điều 28 Luật SHTT",
-    "title": "Phần 1 - Câu 8: Trường hợp không phải ngoại lệ quyền tác giả",
+    "title": "Trường hợp không phải ngoại lệ quyền tác giả",
     "content": "Tất cả các hành vi sau đây đều được coi là ngoại lệ đối với quyền tác giả, ngoại trừ:",
     "options": [
       "Trích dẫn một số đoạn văn ngắn từ một cuốn sách để viết một bài đánh giá cho mục điểm sách của một tạp chí văn học",
@@ -164,7 +164,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Đối tượng trừu tượng",
     "type": "multiple_choice",
     "lawReference": "Điều 6, 14, 58 Luật SHTT",
-    "title": "Phần 1 - Câu 9: Đối tượng bảo hộ đối tượng trừu tượng",
+    "title": "Đối tượng bảo hộ đối tượng trừu tượng",
     "content": "Một đối tượng trừu tượng có thể là đối tượng bảo hộ của:",
     "options": [
       "Quyền tác giả",
@@ -183,7 +183,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nhãn hiệu lừa dối",
     "type": "multiple_choice",
     "lawReference": "Điểm b Khoản 2 Điều 74 Luật SHTT",
-    "title": "Phần 1 - Câu 10: Ví dụ về nhãn hiệu lừa dối",
+    "title": "Ví dụ về nhãn hiệu lừa dối",
     "content": "Ví dụ về một nhãn hiệu mang tính lừa dối là:",
     "options": [
       "Một nhãn hàng hóa có chứa một tên vùng gắn lên hàng hóa không thực sự từ vùng đó",
@@ -201,7 +201,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hết hạn bằng độc quyền sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 93 & Khoản 2 Điều 125 Luật SHTT",
-    "title": "Phần 1 - Câu 11: Hậu quả khi bằng độc quyền sáng chế hết hạn",
+    "title": "Hậu quả khi bằng độc quyền sáng chế hết hạn",
     "content": "Chọn trong danh sách dưới đây 2 câu trả lời đúng cho câu hỏi sau: Khi một bằng độc quyền sáng chế hết hạn nó sẽ:\n1. Tự động được bảo hộ thêm 20 năm nữa\n2. Được chuyển thành thông tin thuộc về công chúng\n3. Trở thành bí mật kinh doanh\n4. Có thể được khai thác mà không cần được chủ sở hữu bằng độc quyền sáng chế chuyển giao quyền sử dụng sáng chế\nTrả lời:",
     "options": [
       "1 và 2",
@@ -220,7 +220,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thỏa ước Hague",
     "type": "multiple_choice",
     "lawReference": "Thỏa ước Hague về Kiểu dáng công nghiệp",
-    "title": "Phần 1 - Câu 12: Thỏa ước đăng ký quốc tế kiểu dáng công nghiệp",
+    "title": "Thỏa ước đăng ký quốc tế kiểu dáng công nghiệp",
     "content": "Chọn trong danh sách sau thỏa ước liên quan đến đăng ký quốc tế kiểu dáng công nghiệp",
     "options": [
       "Thỏa ước Hague",
@@ -239,7 +239,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chỉ dẫn địa lý",
     "type": "multiple_choice",
     "lawReference": "Điều 79 Luật SHTT",
-    "title": "Phần 1 - Câu 13: Xác định chỉ dẫn địa lý",
+    "title": "Xác định chỉ dẫn địa lý",
     "content": "Trong số các từ/cụm từ sau, từ/cụm từ nào là một chỉ dẫn địa lý:",
     "options": [
       "Vinashin",
@@ -258,7 +258,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hành vi không xâm phạm nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Điều 74 & Điều 129 Luật SHTT",
-    "title": "Phần 1 - Câu 14: Hành vi KHÔNG xâm phạm quyền đối với nhãn hiệu",
+    "title": "Hành vi KHÔNG xâm phạm quyền đối với nhãn hiệu",
     "content": "Trong số các hành vi sau đây, hành vi nào KHÔNG xâm phạm quyền SHCN đối với nhãn hiệu\n1. Sử dụng nhãn hiệu tương tự với nhãn hiệu đã đăng ký của người khác trên website thương mại của mình\n2. Gắn nhãn hiệu đã đăng ký của người khác lên sản phẩm của mình nhưng ở vị trí khuất\n3. Giới thiệu bao bì của các đối thủ cạnh tranh, trong đó có nhãn hiệu trên một chương trình quảng cáo nhằm so sánh sản phẩm của một công ty thương mại với sản phẩm của một đối thủ cạnh tranh\n4. Sử dụng phần có chứa tên gọi chung trong nhãn hiệu đã đăng ký của người khác để đưa vào nhãn hiệu của mình",
     "options": [
       "1 và 3",
@@ -277,7 +277,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Đối tượng bảo hộ quyền tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 6 & Điều 14 Luật SHTT",
-    "title": "Phần 1 - Câu 15: Quyền tác giả bảo hộ đối tượng nào",
+    "title": "Quyền tác giả bảo hộ đối tượng nào",
     "content": "Quyền tác giả bảo hộ:",
     "options": [
       "Những ý tưởng độc đáo",
@@ -296,7 +296,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chức năng nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Điều 72 & Lý luận nhãn hiệu",
-    "title": "Phần 1 - Câu 16: Ba chức năng chính của nhãn hiệu",
+    "title": "Ba chức năng chính của nhãn hiệu",
     "content": "Ba chức năng chính của nhãn hiệu là",
     "options": [
       "Chỉ dẫn nguồn gốc, đảm bảo chất lượng, quảng bá và xúc tiến sản phẩm",
@@ -315,7 +315,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Khái niệm quyền liên quan",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 4 & Điều 16 Luật SHTT",
-    "title": "Phần 1 - Câu 17: Mối liên hệ của quyền liên quan",
+    "title": "Mối liên hệ của quyền liên quan",
     "content": "Các quyền liên quan là các quyền liên quan đến:",
     "options": [
       "Bằng độc quyền sáng chế",
@@ -334,7 +334,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Điều kiện bảo hộ sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 58 & 60 Luật SHTT",
-    "title": "Phần 1 - Câu 18: Động cơ vĩnh cửu không được cấp bằng sáng chế",
+    "title": "Động cơ vĩnh cửu không được cấp bằng sáng chế",
     "content": "Lý do nào khiến cho động cơ vĩnh cửu không thể được bảo hộ bởi bằng độc quyền sáng chế",
     "options": [
       "Vì bằng độc quyền sáng chế không bảo hộ đối với các sáng chế không liên quan đến máy móc",
@@ -353,7 +353,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Phân biệt Sáng chế và Kiểu dáng",
     "type": "multiple_choice",
     "lawReference": "Điều 58 & Điều 63 Luật SHTT",
-    "title": "Phần 1 - Câu 19: Khác biệt giữa Sáng chế và Kiểu dáng công nghiệp",
+    "title": "Khác biệt giữa Sáng chế và Kiểu dáng công nghiệp",
     "content": "Sự khác biệt cơ bản giữa một bằng độc quyền sáng chế và quyền SHCN đối với kiểu dáng công nghiệp là:",
     "options": [
       "Bằng độc quyền sáng chế bảo vệ các giải pháp kỹ thuật liên quan đến chức năng của đối tượng, quyền SHCN với kiểu dáng công nghiệp bảo hộ các giải pháp thẩm mỹ liên quan vẻ bề ngoài của một đối tượng",
@@ -372,7 +372,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn bảo hộ quyền liên quan",
     "type": "multiple_choice",
     "lawReference": "Điều 34 Luật SHTT",
-    "title": "Phần 1 - Câu 20: Thời hạn bảo hộ quyền liên quan theo Luật SHTT",
+    "title": "Thời hạn bảo hộ quyền liên quan theo Luật SHTT",
     "content": "Thời hạn bảo hộ các quyền liên quan theo Luật SHTT năm 2015 của VN là",
     "options": [
       "50 năm kể từ cuối năm mà người biểu diễn qua đời",
@@ -391,7 +391,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Kinh tế học bảo hộ nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Lý thuyết kinh tế về Sở hữu trí tuệ",
-    "title": "Phần 1 - Câu 21: Nhận định KHÔNG chính xác về bảo hộ nhãn hiệu",
+    "title": "Nhận định KHÔNG chính xác về bảo hộ nhãn hiệu",
     "content": "Tìm nhận định KHÔNG chính xác về việc bảo hộ SHCN đối với nhãn hiệu trong các nhận định sau đây",
     "options": [
       "Giống như cơ chế độc quyền đối với sáng chế, việc bảo hộ đối với nhãn hiệu làm giảm thặng dư của người tiêu dùng, tạo ra phần mất trắng",
@@ -410,7 +410,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xâm phạm quyền tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 20 & Điều 28 Luật SHTT",
-    "title": "Phần 1 - Câu 22: Trường hợp xâm phạm quyền tác giả đối với sách",
+    "title": "Trường hợp xâm phạm quyền tác giả đối với sách",
     "content": "Bạn đã phát triển ý tưởng về một hệ thống ghi sổ kế toán và có thể trở nên giàu có. Ý tưởng rất đơn giản, tất cả việc bạn phải làm là thể hiện ý tưởng đó bằng việc viết một cuốn sách, qua đó bạn được bảo hộ quyền tác giả. Bạn đã thành công, cả triệu người đã mua và đọc cuốn sách này. Sau đó có các vấn đề nảy sinh. Trong số các trường hợp sau, trường hợp nào đã có sự xâm phạm quyền tác giả của bạn",
     "options": [
       "Những người bán sách sao chép các cuốn sách để đưa vào thư viện của riêng họ",
@@ -429,7 +429,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tính phân biệt của nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Điều 74 Luật SHTT",
-    "title": "Phần 1 - Câu 23: Biểu tượng con sò cho dầu nhờn",
+    "title": "Biểu tượng con sò cho dầu nhờn",
     "content": "Việc sử dụng biểu tượng một con sò để đại diện cho một doanh nghiệp kinh doanh dầu nhờn được coi là:",
     "options": [
       "Có khả năng phân biệt",
@@ -448,7 +448,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Công ước Berne",
     "type": "multiple_choice",
     "lawReference": "Điều 7 Công ước Berne",
-    "title": "Phần 1 - Câu 24: Thời hạn bảo hộ tối thiểu theo Công ước Berne",
+    "title": "Thời hạn bảo hộ tối thiểu theo Công ước Berne",
     "content": "Thời hạn bảo hộ tối thiểu quyền tác giả theo Công ước Berne là:",
     "options": [
       "20 năm kể từ khi tác phẩm được tạo ra",
@@ -467,7 +467,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hệ thống Madrid",
     "type": "multiple_choice",
     "lawReference": "Thỏa ước Madrid & Nghị định thư Madrid",
-    "title": "Phần 1 - Câu 25: Hệ thống đăng ký nhãn hiệu quốc tế",
+    "title": "Hệ thống đăng ký nhãn hiệu quốc tế",
     "content": "Hệ thống đăng ký nhãn hiệu quốc tế là:",
     "options": [
       "Hệ thống Madrid",
@@ -486,7 +486,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Điều kiện bảo hộ kiểu dáng",
     "type": "multiple_choice",
     "lawReference": "Điều 63 & Điều 64 Luật SHTT",
-    "title": "Phần 1 - Câu 26: Điều kiện bảo hộ kiểu dáng công nghiệp",
+    "title": "Điều kiện bảo hộ kiểu dáng công nghiệp",
     "content": "Để đủ điều kiện bảo hộ, một kiểu dáng công nghiệp phải:",
     "options": [
       "Là kiểu dáng 3 chiều, có tính mới, có tính sáng tạo và có khả năng áp dụng công nghiệp",
@@ -504,7 +504,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Phí duy trì hiệu lực sáng chế",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 95 Luật SHTT",
-    "title": "Phần 1 - Câu 27: Không nộp phí duy trì hiệu lực sáng chế",
+    "title": "Không nộp phí duy trì hiệu lực sáng chế",
     "content": "Nếu bạn không đóng phí duy trì hiệu lực bằng độc quyền sáng chế tại một quốc gia:",
     "options": [
       "Chủ bằng sẽ tự động được bảo hộ thêm một năm nữa",
@@ -523,7 +523,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn bảo hộ kiểu dáng quốc tế",
     "type": "multiple_choice",
     "lawReference": "Hiệp định TRIPS & Luật SHTT các nước",
-    "title": "Phần 1 - Câu 28: Thời hạn bảo hộ quyền SHCN đối với kiểu dáng công nghiệp",
+    "title": "Thời hạn bảo hộ quyền SHCN đối với kiểu dáng công nghiệp",
     "content": "Thời hạn bảo hộ quyền SHCN đối với kiểu dáng công nghiệp là:",
     "options": [
       "10 năm và gia hạn 10 năm một lần",
@@ -542,7 +542,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Mục đích chỉ dẫn địa lý",
     "type": "multiple_choice",
     "lawReference": "Điều 79 Luật SHTT",
-    "title": "Phần 1 - Câu 29: Mục đích bảo hộ chỉ dẫn địa lý",
+    "title": "Mục đích bảo hộ chỉ dẫn địa lý",
     "content": "Mục đích của việc bảo hộ đối với chỉ dẫn địa lý là:",
     "options": [
       "Xúc tiến thương mại thông qua việc chuyển tải tới khách hàng thông tin về nguồn gốc hàng hóa",
@@ -561,7 +561,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chủ thể quyền liên quan",
     "type": "multiple_choice",
     "lawReference": "Điều 16 Luật SHTT",
-    "title": "Phần 1 - Câu 30: Đối tượng KHÔNG được hưởng quyền liên quan",
+    "title": "Đối tượng KHÔNG được hưởng quyền liên quan",
     "content": "Đối tượng nào trong số các đối tượng sau KHÔNG được hưởng quyền liên quan",
     "options": [
       "Các nghệ sĩ biểu diễn",
@@ -580,7 +580,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Sử dụng đĩa CD tại sàn nhảy",
     "type": "multiple_choice",
     "lawReference": "Điều 20 & Điều 29, 30 Luật SHTT",
-    "title": "Phần 1 - Câu 31: Bật đĩa CD tại sàn nhảy",
+    "title": "Bật đĩa CD tại sàn nhảy",
     "content": "Nếu định bật một đĩa CD (được mua một cách hợp pháp) tại một sàn nhảy, về nguyên tắc bạn cần được sự cho phép của:",
     "options": [
       "Tác giả của các bản nhạc trong đĩa CD, nghệ sĩ biểu diễn các bản nhạc trong đĩa CD, người thiết kế bìa cho đĩa CD",
@@ -599,7 +599,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tính sáng tạo tác phẩm",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 6 & Điều 14 Luật SHTT",
-    "title": "Phần 1 - Câu 32: Tác phẩm không được bảo hộ quyền tác giả",
+    "title": "Tác phẩm không được bảo hộ quyền tác giả",
     "content": "Các tác phẩm sau đều có thể được bảo hộ bởi quyền tác giả, ngoại trừ:",
     "options": [
       "Các tác phẩm không còn được in và bán nữa",
@@ -618,7 +618,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Bí mật kinh doanh",
     "type": "multiple_choice",
     "lawReference": "Điều 84 Luật SHTT",
-    "title": "Phần 1 - Câu 33: Đối tượng bảo hộ bí mật kinh doanh",
+    "title": "Đối tượng bảo hộ bí mật kinh doanh",
     "content": "Trong số các đối tượng sau, đối tượng nào có thể được bảo hộ như một bí mật kinh doanh:\n1. Một logo\n2. Một danh sách địa chỉ khách hàng\n3. Một công thức chuẩn để làm bánh mỳ\n4. Nhiệt độ tại đó một hợp chất kim loại nhựa sẽ có được những tính chất tối ưu\nTrả lời:",
     "options": [
       "1 và 2",
@@ -637,7 +637,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ngoại lệ xâm phạm quyền tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 20 & Điều 28 Luật SHTT",
-    "title": "Phần 1 - Câu 34: Hành vi không xâm phạm quyền tác giả",
+    "title": "Hành vi không xâm phạm quyền tác giả",
     "content": "Các hành vi xâm phạm quyền tác giả, ngoại trừ:",
     "options": [
       "Sao chép nhạc từ đĩa CD mà người khác mua để nạp vào máy nghe nhạc MP3 của mình",
@@ -656,7 +656,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Bản chất kiểu dáng công nghiệp",
     "type": "multiple_choice",
     "lawReference": "Điều 4 & Điều 63 Luật SHTT",
-    "title": "Phần 1 - Câu 35: Đối tượng bảo hộ của kiểu dáng công nghiệp",
+    "title": "Đối tượng bảo hộ của kiểu dáng công nghiệp",
     "content": "Đối tượng bảo hộ của kiểu dáng công nghiệp có thể là:",
     "options": [
       "Một tác phẩm hội họa",
@@ -675,7 +675,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hành vi cạnh tranh không lành mạnh",
     "type": "multiple_choice",
     "lawReference": "Điều 130 Luật SHTT",
-    "title": "Phần 1 - Câu 36: Hành vi KHÔNG phải cạnh tranh không lành mạnh",
+    "title": "Hành vi KHÔNG phải cạnh tranh không lành mạnh",
     "content": "Trong số các hành vi sau, hành vi nào KHÔNG phải là cạnh tranh không lành mạnh theo Luật SHTT của VN",
     "options": [
       "Đăng ký tên miền tương tự với nhãn hiệu nổi tiếng",
@@ -694,7 +694,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền nhân thân của tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 19 & Điều 45 Luật SHTT",
-    "title": "Phần 1 - Câu 37: Quyền vẫn thuộc tác giả sau khi chuyển giao quyền kinh tế",
+    "title": "Quyền vẫn thuộc tác giả sau khi chuyển giao quyền kinh tế",
     "content": "Trong số các quyền sau, quyền nào sẽ vẫn thuộc tác giả sau khi các quyền kinh tế được chuyển giao:",
     "options": [
       "Quyền sao chép",
@@ -713,7 +713,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Giới hạn quyền biểu diễn công chúng",
     "type": "multiple_choice",
     "lawReference": "Điều 20 & Điều 25 Luật SHTT",
-    "title": "Phần 1 - Câu 38: Không xâm phạm quyền biểu diễn trước công chúng",
+    "title": "Không xâm phạm quyền biểu diễn trước công chúng",
     "content": "Trong các trường hợp sau, trường hợp nào không phải xin phép chủ sở hữu tác giả và/hoặc quyền liên quan (không xâm phạm quyền biểu diễn trước công chúng)",
     "options": [
       "Một vở kịch được biểu diễn ngoài trời trong một công viên",
@@ -732,7 +732,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Điều chỉnh cạnh tranh không lành mạnh",
     "type": "multiple_choice",
     "lawReference": "Điều 127 & Điều 130 Luật SHTT",
-    "title": "Phần 1 - Câu 39: Chống cạnh tranh không lành mạnh theo Luật SHTT 2005",
+    "title": "Chống cạnh tranh không lành mạnh theo Luật SHTT 2005",
     "content": "Hành vi nào trong số các hành vi sau đây có thể được điều chỉnh bởi các quy định về chống cạnh tranh không lành mạnh theo Luật SHTT 2005 của VN?",
     "options": [
       "Nói rằng khoai tây rán của cửa hàng đối thủ được rán trong mỡ bò khi không phải như vậy.",
@@ -751,7 +751,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Đối tượng sáng chế",
     "type": "multiple_choice",
     "lawReference": "Khoản 12 Điều 4 & Điều 58 Luật SHTT",
-    "title": "Phần 1 - Câu 40: Đối tượng bảo hộ bằng độc quyền sáng chế",
+    "title": "Đối tượng bảo hộ bằng độc quyền sáng chế",
     "content": "Trong các đối tượng sau, đối tượng nào có thể là đối tượng được bảo hộ bằng độc quyền sáng chế?\n1. Một quy trình hóa học mới\n2. Một bức tranh\n3. Một mẫu thiết kế trang phục mới\n4. Một cỗ máy chiết xuất nước hoa cải tiến",
     "options": [
       "1 và 3",
@@ -770,7 +770,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền tác giả trên mạng xã hội",
     "type": "multiple_choice",
     "lawReference": "Điều khoản dịch vụ Facebook & Luật bản quyền",
-    "title": "Phần 1 - Câu 41: Chính sách quyền tác giả của Facebook",
+    "title": "Chính sách quyền tác giả của Facebook",
     "content": "Theo chính sách hiện hành về quyền tác giả của Facebook, khi một người sử dụng đưa nội dung lên Facebook:",
     "options": [
       "Quyền tác giả đối với nội dung này được chuyển giao toàn bộ cho Facebook",
@@ -789,7 +789,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nhãn hiệu chứa tên địa danh",
     "type": "multiple_choice",
     "lawReference": "Điểm đ Khoản 2 Điều 74 Luật SHTT",
-    "title": "Phần 1 - Câu 42: Nhãn hiệu chứa cụm từ 'Hà Nội'",
+    "title": "Nhãn hiệu chứa cụm từ 'Hà Nội'",
     "content": "Một nhãn hiệu có chứa cụm từ “Hà Nội”",
     "options": [
       "Không thể được bảo hộ vì cụm từ Hà Nội là dấu hiệu chỉ nguồn gốc địa lý",
@@ -808,7 +808,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tuyển tập văn học",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 14 Luật SHTT",
-    "title": "Phần 1 - Câu 43: Bảo hộ tuyển tập văn học",
+    "title": "Bảo hộ tuyển tập văn học",
     "content": "Các tuyển tập văn học:",
     "options": [
       "Không phải đối tượng bảo hộ của quyền tác giả vì chỉ là một tập hợp gồm nhiều tác phẩm văn học riêng lẻ, mỗi tác phẩm trong số này đều có thể là một đối tượng bảo hộ của quyền tác giả",
@@ -827,7 +827,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Bật CD trên máy bay",
     "type": "multiple_choice",
     "lawReference": "Điều 20 & Điều 29, 30 Luật SHTT",
-    "title": "Phần 1 - Câu 44: Hãng hàng không bật CD trên chuyến bay",
+    "title": "Hãng hàng không bật CD trên chuyến bay",
     "content": "Khi một hãng hàng không bật đĩa CD đã mua hợp pháp trên các chuyến bay của mình:",
     "options": [
       "Hãng cần xin phép chủ sở hữu quyền tác giả và quyền liên quan vì nếu không xin phép hãng đã xâm phạm quyền truyền đạt tác phẩm và bản ghi âm tới công chúng là một độc quyền thuộc chủ sở hữu quyền tác giả và quyền liên quan",
@@ -846,7 +846,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quảng cáo so sánh nhãn hiệu",
     "type": "multiple_choice",
     "lawReference": "Điều 129 & Điều 130 Luật SHTT",
-    "title": "Phần 1 - Câu 45: Quảng cáo so sánh in bao bì nhãn hiệu đối thủ",
+    "title": "Quảng cáo so sánh in bao bì nhãn hiệu đối thủ",
     "content": "Trong một chương trình quảng cáo, một công ty thương mại so sánh sản phẩm của mình với sản phẩm của một đối thủ cạnh tranh. Đoạn quảng cáo xác định sản phẩm của đối thủ cạnh tranh bằng cách in lại bao bì của chúng, trên đó có các nhãn hiệu. Căn cứ vào Luật SHTT 2005 của VN, trong trường hợp này:",
     "options": [
       "Chủ sở hữu nhãn hiệu có quyền kiện công ty này vì đây là hành vi xâm phạm quyền đối với nhãn hiệu",
@@ -865,7 +865,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nhập khẩu song song",
     "type": "multiple_choice",
     "lawReference": "Điểm b Khoản 2 Điều 125 Luật SHTT",
-    "title": "Phần 1 - Câu 46: Bản chất của nhập khẩu song song",
+    "title": "Bản chất của nhập khẩu song song",
     "content": "Nhập khẩu song song là:",
     "options": [
       "Được phép tại những quốc gia áp dụng chính sách cạn quyền quốc gia",
@@ -884,7 +884,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền ưu tiên sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 91 Luật SHTT & Công ước Paris",
-    "title": "Phần 1 - Câu 47: Thời hạn quyền ưu tiên đối với sáng chế",
+    "title": "Thời hạn quyền ưu tiên đối với sáng chế",
     "content": "Một doanh nghiệp nộp đơn đăng ký bằng độc quyền sáng chế tại Nhật Bản vào ngày 1/6/2013. Quyền ưu tiên đối với doanh nghiệp này khi nộp đơn đăng ký bằng độc quyền sáng chế tại Việt Nam sẽ kết thúc",
     "options": [
       "Ngày 1/6/2013",
@@ -903,7 +903,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền của chủ bằng sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 123 & Điều 125 Luật SHTT",
-    "title": "Phần 1 - Câu 48: Nhận xét đúng về bằng độc quyền sáng chế",
+    "title": "Nhận xét đúng về bằng độc quyền sáng chế",
     "content": "Tìm nhận xét ĐÚNG trong số các nhận xét sau:",
     "options": [
       "Bí mật kinh doanh luôn có thể được bảo hộ bởi bằng độc quyền sáng chế",
@@ -922,7 +922,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Khả năng phân biệt tên thương mại",
     "type": "multiple_choice",
     "lawReference": "Điều 78 Luật SHTT",
-    "title": "Phần 1 - Câu 49: Xác định khả năng phân biệt của tên thương mại",
+    "title": "Xác định khả năng phân biệt của tên thương mại",
     "content": "Khả năng phân biệt của tên thương mại được xác định",
     "options": [
       "Trong quan hệ với hàng hóa dịch vụ mà doanh nghiệp sản xuất, kinh doanh trên phạm vi lãnh thổ quốc gia",
@@ -941,7 +941,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Phạm vi bí mật kinh doanh",
     "type": "multiple_choice",
     "lawReference": "Điều 84 & Điều 85 Luật SHTT",
-    "title": "Phần 1 - Câu 50: Bí mật kinh doanh theo Luật SHTT 2005",
+    "title": "Bí mật kinh doanh theo Luật SHTT 2005",
     "content": "Bí mật kinh doanh được bảo hộ theo Luật SHTT 2005 bao gồm:",
     "options": [
       "Những thông tin bí mật tạo lợi thế kinh doanh cho người sử dụng và được bảo mật bởi chủ sở hữu",
@@ -959,7 +959,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xác lập quyền SHTT",
     "type": "multiple_choice",
     "lawReference": "Khoản 3 Điều 6 Luật SHTT",
-    "title": "Phần 2 - Câu 1: Quyền SHTT bảo hộ không phụ thuộc thủ tục đăng ký",
+    "title": "Quyền SHTT bảo hộ không phụ thuộc thủ tục đăng ký",
     "content": "Quyền sở hữu trí tuệ nào sau đây được bảo hộ không phụ thuộc vào thủ tục đăng ký và cấp văn bằng?",
     "options": [
       "Sáng chế",
@@ -978,7 +978,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Đối tượng không thuộc phạm vi bản quyền",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 15 Luật SHTT",
-    "title": "Phần 2 - Câu 2: Đối tượng không được bảo hộ quyền tác giả",
+    "title": "Đối tượng không được bảo hộ quyền tác giả",
     "content": "Đối tượng nào sau đây không được bảo hộ quyền tác giả:",
     "options": [
       "Trò chơi dân gian",
@@ -997,7 +997,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền nhân thân không gắn với tài sản",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 27 Luật SHTT",
-    "title": "Phần 2 - Câu 3: Thời hạn bảo hộ quyền nhân thân không gắn với tài sản",
+    "title": "Thời hạn bảo hộ quyền nhân thân không gắn với tài sản",
     "content": "Một bộ phim tài liệu được định hình vào năm 2007 và được công bố lần đầu vào năm 2017. Xác định thời hạn bảo hộ quyền nhân thân không gắn với tài sản của tác giả?",
     "options": [
       "Thời hạn bảo hộ quyền nhân thân không gắn với tài sản của tác giả là 100 năm, kể từ năm 2007",
@@ -1016,7 +1016,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời điểm kết thúc bảo hộ quyền tác giả",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật SHTT",
-    "title": "Phần 2 - Câu 4: Thời điểm kết thúc bảo hộ đối với truyện ngắn",
+    "title": "Thời điểm kết thúc bảo hộ đối với truyện ngắn",
     "content": "Một truyện ngắn được công bố lần đầu vào ngày 15/6/2012 và tác giả truyện ngắn mất vào ngày 20/2/2016. Xác định thời điểm kết thúc bảo hộ quyền nhân thân không gắn với tài sản và quyền tài sản?",
     "options": [
       "Không có thời điểm kết thúc",
@@ -1035,7 +1035,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Điều kiện giống cây trồng",
     "type": "multiple_choice",
     "lawReference": "Điều 158 Luật SHTT",
-    "title": "Phần 2 - Câu 5: Nhận định đúng về SHTT",
+    "title": "Nhận định đúng về SHTT",
     "content": "Nhận định nào sau đây là đúng?",
     "options": [
       "Cục Sở hữu trí tuệ là cơ quan tiếp nhận, xử lý đơn và cấp văn bằng bảo hộ đối với các đối tượng quyền sở hữu trí tuệ.",
@@ -1054,7 +1054,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Phản đối đơn sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điểm a Khoản 1 Điều 112a Luật SHTT",
-    "title": "Phần 2 - Câu 6: Thời hạn phản đối đơn đăng ký sáng chế",
+    "title": "Thời hạn phản đối đơn đăng ký sáng chế",
     "content": "Thời hạn để người thứ ba phản đối đơn đăng ký sáng chế trước ngày ra quyết định cấp văn bằng bảo hộ là:",
     "options": [
       "Bốn tháng kể từ ngày đơn đăng ký sáng chế được công bố",
@@ -1073,7 +1073,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Cấm chuyển giao quyền SHTT",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 139 & Điều 142 Luật SHTT",
-    "title": "Phần 2 - Câu 7: Đối tượng không được phép chuyển giao",
+    "title": "Đối tượng không được phép chuyển giao",
     "content": "Đối tượng nào sau đây không được phép chuyển giao?",
     "options": [
       "Quyền tác giả",
@@ -1092,7 +1092,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tác giả tác phẩm",
     "type": "multiple_choice",
     "lawReference": "Điều 12a Luật SHTT",
-    "title": "Phần 2 - Câu 8: Nhận định đúng về quyền tác giả",
+    "title": "Nhận định đúng về quyền tác giả",
     "content": "Nhận định nào sau đây là đúng?",
     "options": [
       "Sao chép bản ghi âm, ghi hình mà không xin phép chủ sở hữu là hành vi xâm phạm quyền liên quan đến quyền tác giả",
@@ -1111,7 +1111,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Gia hạn hiệu lực sáng chế",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 93 Luật SHTT",
-    "title": "Phần 2 - Câu 9: Nhận định đúng về sáng chế",
+    "title": "Nhận định đúng về sáng chế",
     "content": "Nhận định nào sau đây là đúng về sáng chế:",
     "options": [
       "Quyền sở hữu công nghiệp đối với sáng chế chỉ được phát sinh trên cơ sở thủ tục đăng ký",
@@ -1130,7 +1130,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn bảo hộ phim tài liệu",
     "type": "multiple_choice",
     "lawReference": "Điểm a Khoản 2 Điều 27 Luật SHTT",
-    "title": "Phần 2 - Câu 10: Thời hạn bảo hộ phim tài liệu đã công bố",
+    "title": "Thời hạn bảo hộ phim tài liệu đã công bố",
     "content": "Một bộ phim tài liệu được định hình vào năm 2007 và được công bố lần đầu vào năm 2017. Xác định thời hạn bảo hộ quyền nhân thân gắn với tài sản và quyền tài sản?",
     "options": [
       "Thời hạn bảo hộ quyền nhân thân gắn với tài sản của tác giả và quyền tài sản là 50 năm, kể từ năm 2017",
@@ -1149,7 +1149,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Bồi thường thiệt hại tinh thần",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 205 Luật SHTT",
-    "title": "Phần 2 - Câu 11: Mức bồi thường tổn thất tinh thần đối với nhãn hiệu",
+    "title": "Mức bồi thường tổn thất tinh thần đối với nhãn hiệu",
     "content": "Theo quy định của Luật SHTT, mức bồi thường tối đa về tinh thần khi xâm phạm quyền sở hữu trí tuệ đối với nhãn hiệu là bao nhiêu?",
     "options": [
       "50.000.000 đồng",
@@ -1168,7 +1168,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Khái niệm nhãn hiệu nổi tiếng",
     "type": "multiple_choice",
     "lawReference": "Khoản 20 Điều 4 Luật SHTT",
-    "title": "Phần 2 - Câu 12: Định nghĩa nhãn hiệu nổi tiếng",
+    "title": "Định nghĩa nhãn hiệu nổi tiếng",
     "content": "Luật SHTT quy định nhãn hiệu nổi tiếng như thế nào?",
     "options": [
       "Là nhãn hiệu được người tiêu dùng biết đến rộng rãi trên toàn lãnh thổ Việt Nam.",
@@ -1187,7 +1187,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xác lập quyền không cần văn bằng",
     "type": "multiple_choice",
     "lawReference": "Điều 6 Luật SHTT",
-    "title": "Phần 2 - Câu 13: Các đối tượng bảo hộ tự động không cần cấp bằng",
+    "title": "Các đối tượng bảo hộ tự động không cần cấp bằng",
     "content": "Tất cả các đối tượng quyền sở hữu trí tuệ nào sau đây được bảo hộ không phụ thuộc vào thủ tục đăng ký và cấp văn bằng bảo hộ của cơ quan nhà nước có thẩm quyền:",
     "options": [
       "Quyền tác giả, Bí mật kinh doanh, Tên thương mại, Kiểu dáng công nghiệp",
@@ -1206,7 +1206,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tác phẩm phái sinh",
     "type": "multiple_choice",
     "lawReference": "Khoản 8 Điều 4 Luật SHTT & Nghị định hướng dẫn",
-    "title": "Phần 2 - Câu 14: Khái niệm cải biên tác phẩm",
+    "title": "Khái niệm cải biên tác phẩm",
     "content": "[...] là việc sáng tạo ra tác phẩm từ một tác phẩm đã có nhưng có sự thay đổi về nội dung hay hình thức thể hiện, cũng như thêm vào các yếu tố mới so với tác phẩm gốc.",
     "options": [
       "Phóng tác",
@@ -1225,7 +1225,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thẩm quyền cấp văn bằng SHCN",
     "type": "multiple_choice",
     "lawReference": "Điều 11 Luật SHTT & Nghị định Chính phủ",
-    "title": "Phần 2 - Câu 15: Thẩm quyền cấp bằng sở hữu công nghiệp",
+    "title": "Thẩm quyền cấp bằng sở hữu công nghiệp",
     "content": "Cơ quan có thẩm quyền cấp văn bằng bảo hộ quyền sở hữu trí tuệ đối với các đối tượng sở hữu công nghiệp là:",
     "options": [
       "Bộ Văn hóa, Thể thao và Du lịch",
@@ -1244,7 +1244,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chủ sở hữu quyền tác giả nước ngoài",
     "type": "multiple_choice",
     "lawReference": "Điều 13 Luật SHTT",
-    "title": "Phần 2 - Câu 16: Chủ thể quyền tác giả nước ngoài",
+    "title": "Chủ thể quyền tác giả nước ngoài",
     "content": "Nhận định nào sau đây là đúng?",
     "options": [
       "Tổ chức, cá nhân nước ngoài có thể trở thành chủ sở hữu quyền tác giả khi đáp ứng những điều kiện nhất định",
@@ -1263,7 +1263,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tác giả và Chủ sở hữu sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 86, 93, 122 Luật SHTT",
-    "title": "Phần 2 - Câu 17: Tình huống sáng chế máy cắt cỏ của nhân viên",
+    "title": "Tình huống sáng chế máy cắt cỏ của nhân viên",
     "content": "Ông Bình là nhân viên làm việc tại Công ty M. Theo yêu cầu công việc, ông Bình sáng tạo ra máy cắt cỏ với các tính năng vượt trội so với những sản phẩm cùng loại trên thị trường. Ngày 10/02/2020, công ty M nộp đơn đăng ký sáng chế đối với sản phẩm trên và được cấp Bằng độc quyền sáng chế ngày 05/12/2021. Câu nào dưới đây là đúng?\nA. Chỉ có ông Bình là tác giả của sản phẩm máy cắt cỏ nêu trên\nB. Ông Bình và Công ty M đều là tác giả của sản phẩm máy cắt cỏ nêu trên\nC. Thời hạn bảo hộ sáng chế nêu trên là 20 năm, kể từ ngày 10/02/2020\nD. Cả A và C đúng",
     "options": [
       "Chỉ có ông Bình là tác giả của sản phẩm máy cắt cỏ nêu trên",
@@ -1282,7 +1282,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Yêu cầu bồi thường của pháp nhân",
     "type": "multiple_choice",
     "lawReference": "Điều 202 & Điều 205 Luật SHTT",
-    "title": "Phần 2 - Câu 18: Yêu cầu bồi thường danh dự uy tín của công ty",
+    "title": "Yêu cầu bồi thường danh dự uy tín của công ty",
     "content": "Công ty X có hành vi xâm phạm quyền sở hữu trí tuệ đối với nhãn hiệu của Công ty Y. Hỏi: yêu cầu nào sau đây của công ty Y sẽ không được Tòa án chấp nhận?",
     "options": [
       "Buộc công ty X công khai xin lỗi và đăng cải chính công khai trên 03 tờ báo liên tiếp",
@@ -1301,7 +1301,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hiệu lực hợp đồng chuyển nhượng SHCN",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 148 Luật SHTT",
-    "title": "Phần 2 - Câu 19: Hiệu lực hợp đồng chuyển nhượng kiểu dáng công nghiệp",
+    "title": "Hiệu lực hợp đồng chuyển nhượng kiểu dáng công nghiệp",
     "content": "Hợp đồng chuyển nhượng quyền sở hữu trí tuệ đối với kiểu dáng công nghiệp:",
     "options": [
       "Có hiệu lực theo sự thỏa thuận của các bên",
@@ -1320,7 +1320,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Phản đối kiểu dáng công nghiệp",
     "type": "multiple_choice",
     "lawReference": "Điểm b Khoản 1 Điều 112a Luật SHTT",
-    "title": "Phần 2 - Câu 20: Thời hạn phản đối cấp văn bằng kiểu dáng công nghiệp",
+    "title": "Thời hạn phản đối cấp văn bằng kiểu dáng công nghiệp",
     "content": "Nhận định “Thời hạn phản đối việc cấp văn bằng bảo hộ đối với kiểu dáng công nghiệp là bốn tháng kể từ ngày kiểu dáng công nghiệp được công bố” là",
     "options": [
       "Đúng",
@@ -1339,7 +1339,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hiệu lực bằng độc quyền sáng chế",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 93 Luật SHTT",
-    "title": "Phần 2 - Câu 21: Thời điểm phát sinh và chấm dứt hiệu lực bằng sáng chế",
+    "title": "Thời điểm phát sinh và chấm dứt hiệu lực bằng sáng chế",
     "content": "Hiệu lực của Bằng độc quyền sáng chế được quy định:",
     "options": [
       "Bằng độc quyền sáng chế có hiệu lực từ ngày cấp và kéo dài đến hai mươi năm kể từ ngày nộp đơn.",
@@ -1358,7 +1358,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Bản chất quyền SHTT",
     "type": "multiple_choice",
     "lawReference": "Điều 105 & Điều 115 Bộ luật Dân sự 2015",
-    "title": "Phần 2 - Câu 22: Nhận định đúng về bản chất tài sản của quyền SHTT",
+    "title": "Nhận định đúng về bản chất tài sản của quyền SHTT",
     "content": "Nhận định nào sau đây là đúng?",
     "options": [
       "Để được bảo hộ quyền sở hữu trí tuệ, các chủ thể phải tiến hành đăng ký bảo hộ tại cơ quan nhà nước có thẩm quyền",
@@ -1377,7 +1377,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn cấp Giấy chứng nhận bản quyền",
     "type": "multiple_choice",
     "lawReference": "Điều 52 Luật SHTT",
-    "title": "Phần 2 - Câu 23: Thời hạn cấp Giấy chứng nhận quyền tác giả",
+    "title": "Thời hạn cấp Giấy chứng nhận quyền tác giả",
     "content": "Thời hạn cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan là:",
     "options": [
       "15 ngày kể từ ngày nhận đơn",
@@ -1396,7 +1396,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nguyên tắc nộp đơn đầu tiên",
     "type": "multiple_choice",
     "lawReference": "Điều 90 Luật SHTT",
-    "title": "Phần 2 - Câu 24: Đối tượng không áp dụng nguyên tắc nộp đơn đầu tiên",
+    "title": "Đối tượng không áp dụng nguyên tắc nộp đơn đầu tiên",
     "content": "Đối tượng nào sau đây không áp dụng nguyên tắc nộp đơn đầu tiên?",
     "options": [
       "Kiểu dáng công nghiệp",
@@ -1415,7 +1415,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chủ sở hữu chỉ dẫn địa lý Việt Nam",
     "type": "multiple_choice",
     "lawReference": "Khoản 4 Điều 121 Luật SHTT",
-    "title": "Phần 2 - Câu 25: Chủ sở hữu chỉ dẫn địa lý Việt Nam",
+    "title": "Chủ sở hữu chỉ dẫn địa lý Việt Nam",
     "content": "Chủ sở hữu chỉ dẫn địa lý của Việt Nam là:",
     "options": [
       "Nhà nước",
@@ -1434,7 +1434,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hiệu lực bằng bảo hộ giống cây trồng",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 & 2 Điều 169 Luật SHTT",
-    "title": "Phần 2 - Câu 26: Hiệu lực lãnh thổ của Bằng bảo hộ giống cây trồng",
+    "title": "Hiệu lực lãnh thổ của Bằng bảo hộ giống cây trồng",
     "content": "Bằng bảo hộ giống cây trồng:",
     "options": [
       "Có hiệu lực tại địa phương nơi giống cây trồng được bảo hộ",
@@ -1453,7 +1453,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Cơ quan tiếp nhận đơn giống cây trồng",
     "type": "multiple_choice",
     "lawReference": "Điều 11 Luật SHTT & Nghị định hướng dẫn",
-    "title": "Phần 2 - Câu 27: Đăng ký bảo hộ giống cây trồng",
+    "title": "Đăng ký bảo hộ giống cây trồng",
     "content": "Đăng ký bảo hộ quyền sở hữu trí tuệ đối với giống cây trồng được thực hiện tại:",
     "options": [
       "Cục Trồng trọt thuộc Bộ Nông nghiệp và Phát triển nông thôn",
@@ -1472,7 +1472,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Dấu hiệu âm thanh được bảo hộ",
     "type": "multiple_choice",
     "lawReference": "Điều 72 Luật SHTT",
-    "title": "Phần 2 - Câu 28: Đối tượng quyền SHTT theo luật hiện hành",
+    "title": "Đối tượng quyền SHTT theo luật hiện hành",
     "content": "Đâu là đối tượng quyền sở hữu trí tuệ theo pháp luật sở hữu trí tuệ Việt Nam?",
     "options": [
       "Tên miền",
@@ -1491,7 +1491,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thời hạn bảo hộ tác phẩm di cảo",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 27 Luật SHTT",
-    "title": "Phần 2 - Câu 29: Nhận định SAI về quyền SHTT",
+    "title": "Nhận định SAI về quyền SHTT",
     "content": "Nhận định nào sau đây là SAI?",
     "options": [
       "Đối với các chỉ dẫn địa lý của Việt Nam, quyền sử dụng chỉ dẫn địa lý không được chuyển giao.",
@@ -1510,7 +1510,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chế tài hình sự về SHTT",
     "type": "multiple_choice",
     "lawReference": "Điều 225 & Điều 226 Bộ luật Hình sự 2015",
-    "title": "Phần 2 - Câu 30: Đối tượng không bị chế tài hình sự",
+    "title": "Đối tượng không bị chế tài hình sự",
     "content": "Hành vi xâm phạm đối tượng quyền sở hữu trí tuệ nào sau đây không bị áp dụng chế tài hình sự?",
     "options": [
       "Nhãn hiệu",
@@ -1529,7 +1529,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chấm dứt hiệu lực nhãn hiệu do không sử dụng",
     "type": "multiple_choice",
     "lawReference": "Điểm d Khoản 1 Điều 95 Luật SHTT",
-    "title": "Phần 2 - Câu 31: Nhãn hiệu không sử dụng 5 năm liên tục",
+    "title": "Nhãn hiệu không sử dụng 5 năm liên tục",
     "content": "Trong trường hợp nhãn hiệu không được sử dụng liên tục từ năm năm trở lên thì văn bằng bảo hộ nhãn hiệu sẽ:",
     "options": [
       "Bị hủy bỏ hiệu lực",
@@ -1548,7 +1548,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xâm phạm nhãn hiệu nổi tiếng",
     "type": "multiple_choice",
     "lawReference": "Điểm d Khoản 1 Điều 129 Luật SHTT",
-    "title": "Phần 2 - Câu 32: Nhận định đúng về hành vi xâm phạm nhãn hiệu",
+    "title": "Nhận định đúng về hành vi xâm phạm nhãn hiệu",
     "content": "Nhận định nào sau đây là đúng?",
     "options": [
       "Nguyên tắc nộp đơn ưu tiên chỉ áp dụng cho đối tượng quyền sở hữu công nghiệp.",
@@ -1567,7 +1567,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xâm phạm bản quyền phần mềm",
     "type": "multiple_choice",
     "lawReference": "Điều 25 & Điều 202 Luật SHTT",
-    "title": "Phần 2 - Câu 33: Tình huống sao chép phần mềm dạy học trực tuyến",
+    "title": "Tình huống sao chép phần mềm dạy học trực tuyến",
     "content": "Ông A là nhân viên làm việc tại Công ty TNHH Toàn Phát. Theo yêu cầu của công ty, ông A viết ra phần mềm Dạy học trực tuyến. Công ty TNHH Toàn Phát tiến hành đăng ký quyền sở hữu trí tuệ đối với phần mềm trên tại cơ quan nhà nước có thẩm quyền và được cấp Giấy chứng nhận đăng ký quyền tác giả. Sau đó, Công ty TNHH Toàn Phát phát hiện phần mềm trên được sử dụng trái phép bởi Công ty CP Huy Hoàng. Cơ quan quản lý hành chính địa phương đã lập biên bản về việc phát hiện trên máy tính của một số nhân viên tại trụ sở Công ty CP Huy Hoàng có sao chép phần mềm này. Hành vi trên đã bị xử phạt vi phạm hành chính. Công ty TNHH Toàn Phát cũng tiến hành khởi kiện Công ty CP Huy Hoàng tại Tòa án. Tại Tòa án, Công ty CP Huy Hoàng trình bày việc sử dụng phần mềm của các nhân viên đơn thuần phục vụ hoạt động học tập chứ không nhằm kinh doanh thương mại, đồng thời hành vi này cũng đã bị xử phạt vi phạm hành chính nên không chấp nhận yêu cầu bồi thường thiệt hại.\nA. Công ty CP Huy Hoàng không xâm phạm quyền sở hữu trí tuệ\nB. Công ty CP Huy Hoàng vi phạm quyền sở hữu trí tuệ nhưng không phải bồi thường thiệt hại vì công ty này đã bị xử phạt vi phạm hành chính\nC. Cả hai lập luận của Công ty CP Huy Hoàng đều không có cơ sở để chấp nhận\nD. Công ty CP Huy Hoàng phải bồi thường 500.000.000 đồng",
     "options": [
       "Công ty CP Huy Hoàng không xâm phạm quyền sở hữu trí tuệ",
@@ -1586,7 +1586,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nâng cấp phần mềm máy tính",
     "type": "multiple_choice",
     "lawReference": "Khoản 4 Điều 19 & Điều 22 Luật SHTT",
-    "title": "Phần 2 - Câu 34: Tình huống nâng cấp phát triển phần mềm xe điện",
+    "title": "Tình huống nâng cấp phát triển phần mềm xe điện",
     "content": "Công ty trách nhiệm hữu hạn Omega hoạt động trong lĩnh vực sản xuất và kinh doanh phần mềm máy tính từ năm 2015. Ông Nam và ông Dũng là nhân viên làm việc tại Công ty Omega đã cùng nhau xây dựng ra phần mềm điều khiển hoạt động xe điện, được Công ty đăng ký bảo hộ quyền tác giả tại cơ quan nhà nước có thẩm quyền. Theo đó, ông Nam và ông Dũng được ghi tên là đồng tác giả phần mềm. Các bên thỏa thuận với nhau thống nhất chủ sở hữu quyền tác giả là Công ty Omega và ông Nam. Năm 2020, Công ty Omega phát hiện phần mềm trên được sử dụng trái phép bởi Công ty Delta. Cơ quan hành chính địa phương đã lập biên bản về việc phát hiện trên máy tính của một số nhân viên tại trụ sở Công ty Delta có sao chép phần mềm này. Hành vi trên đã bị xử lý vi phạm hành chính. Công ty Omega khởi kiện Công ty Delta tại Tòa án có thẩm quyền về hành vi xâm phạm quyền sở hữu trí tuệ và yêu cầu bồi thường thiệt hại 100.000.000 đồng do lợi nhuận của công ty bị giảm sút. Tại Tòa, Công ty Delta trình bày việc sử dụng phần mềm của nhân viên đơn thuần phục vụ hoạt động học tập chứ không nhằm kinh doanh thương mại, đồng thời hành vi này cũng đã bị xử phạt vi phạm hành chính nên không chấp nhận yêu cầu bồi thường thiệt hại.\nA. Công ty Delta không có hành vi vi phạm quyền sở hữu trí tuệ của Công ty Omega\nB. Lập luận của Công ty Delta là có cơ sở để chấp nhận\nC. Nếu Công ty Omega có nhu cầu nâng cấp, phát triển phần mềm trên theo hướng mở rộng các module mới, làm thay đổi một phần mềm ban đầu thì Công ty Omega phải xin phép ông Nam và ông Dũng\nD. Nếu Công ty Omega có nhu cầu nâng cấp, phát triển phần mềm trên theo hướng mở rộng các module mới, làm thay đổi một phần mềm ban đầu thì Công ty Omega không phải xin phép ông Nam và ông Dũng, vì công ty Omega là chủ sở hữu quyền tác giả",
     "options": [
       "Công ty Delta không có hành vi vi phạm quyền sở hữu trí tuệ của Công ty Omega",
@@ -1605,7 +1605,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hình thức hợp đồng bản quyền",
     "type": "multiple_choice",
     "lawReference": "Điều 46 Luật SHTT",
-    "title": "Phần 2 - Câu 35: Hình thức của hợp đồng chuyển nhượng quyền tác giả",
+    "title": "Hình thức của hợp đồng chuyển nhượng quyền tác giả",
     "content": "Hợp đồng chuyển nhượng quyền tác giả:",
     "options": [
       "Phải thể hiện dưới hình thức văn bản",
@@ -1624,7 +1624,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Tác phẩm di cảo",
     "type": "multiple_choice",
     "lawReference": "Điểm b Khoản 2 Điều 27 Luật SHTT",
-    "title": "Phần 2 - Câu 36: Quy định về tác phẩm di cảo",
+    "title": "Quy định về tác phẩm di cảo",
     "content": "Theo quy định của Luật Sở hữu trí tuệ:\nA. Tác phẩm di cảo là tác phẩm không có tên tác giả khi công bố.\nB. Thời hạn bảo hộ quyền nhân thân không gắn với tài sản đối với tác phẩm di cảo là 50 năm, kể từ khi tác giả chết\nC. Thời hạn bảo hộ quyền nhân thân và quyền tài sản đối với tác phẩm di cảo là 50 năm, kể từ khi tác phẩm được công bố lần đầu tiên\nD. Tác phẩm di cảo là tác phẩm khuyết danh",
     "options": [
       "Tác phẩm di cảo là tác phẩm không có tên tác giả khi công bố.",
@@ -1643,7 +1643,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Loại trừ bảo hộ kiểu dáng",
     "type": "multiple_choice",
     "lawReference": "Điều 64 Luật SHTT",
-    "title": "Phần 2 - Câu 37: Đối tượng không được bảo hộ kiểu dáng công nghiệp",
+    "title": "Đối tượng không được bảo hộ kiểu dáng công nghiệp",
     "content": "Đối tượng nào sau đây không được bảo hộ với danh nghĩa kiểu dáng công nghiệp?\nA. Hình dáng bên ngoài của sản phẩm do đặc tính kỹ thuật của sản phẩm bắt buộc phải có;\nB. Hình dáng bên ngoài của công trình xây dựng dân dụng hoặc công nghiệp;\nC. Hình dáng của sản phẩm không nhìn thấy được trong quá trình sử dụng sản phẩm.\nD. Cả A, B, C đều đúng",
     "options": [
       "Hình dáng bên ngoài của sản phẩm do đặc tính kỹ thuật của sản phẩm bắt buộc phải có;",
@@ -1662,7 +1662,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền được chuyển nhượng",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 45 Luật SHTT",
-    "title": "Phần 2 - Câu 38: Quyền nhân thân duy nhất được chuyển nhượng",
+    "title": "Quyền nhân thân duy nhất được chuyển nhượng",
     "content": "Tác giả được chuyển nhượng đối với quyền tác giả nào sau đây?",
     "options": [
       "Đứng tên thật hoặc bút danh trên tác phẩm",
@@ -1681,7 +1681,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Nghĩa vụ chứng minh thiệt hại",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 205 Luật SHTT",
-    "title": "Phần 2 - Câu 39: Nhận định đúng về giải quyết tranh chấp SHTT",
+    "title": "Nhận định đúng về giải quyết tranh chấp SHTT",
     "content": "Nhận định nào đúng?",
     "options": [
       "Việc xác định nhãn hiệu nổi tiếng không phụ thuộc vào số lượng quốc gia công nhận nhãn hiệu đó là nổi tiếng.",
@@ -1700,7 +1700,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Thù lao cho tác giả sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 135 Luật SHTT",
-    "title": "Phần 2 - Câu 40: Mức thù lao trả cho tác giả sáng chế",
+    "title": "Mức thù lao trả cho tác giả sáng chế",
     "content": "Mức thù lao chủ sở hữu sáng chế sẽ trả cho tác giả sáng chế là bao nhiêu, nếu sáng chế đó không phải là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước?\nA. Theo thỏa thuận của các bên\nB. 10% lợi nhuận trước thuế mà chủ sở hữu thu được do sử dụng sáng chế\nC. 15% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng sáng chế\nD. Cả A, B, C đều đúng",
     "options": [
       "Theo thỏa thuận của các bên",
@@ -1719,7 +1719,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Điều kiện cấp bằng sáng chế",
     "type": "multiple_choice",
     "lawReference": "Khoản 1 Điều 58 Luật SHTT",
-    "title": "Phần 3 - Câu 1: Điều kiện bảo hộ Bằng độc quyền sáng chế",
+    "title": "Điều kiện bảo hộ Bằng độc quyền sáng chế",
     "content": "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền sáng chế nếu đáp ứng các điều kiện nào sau đây:",
     "options": [
       "Tính mới",
@@ -1738,7 +1738,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Các học thuyết về sáng chế",
     "type": "multiple_choice",
     "lawReference": "Lý luận Sở hữu trí tuệ",
-    "title": "Phần 3 - Câu 2: Nhóm học thuyết giải thích việc bảo hộ sáng chế",
+    "title": "Nhóm học thuyết giải thích việc bảo hộ sáng chế",
     "content": "Nhóm học thuyết nào sau đây giải thích cho việc cần thiết phải bảo hộ các sáng chế?",
     "options": [
       "Thuyết phần thưởng, thuyết khuyến khích, thuyết hợp đồng.",
@@ -1757,7 +1757,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Chuyển giao quyền sử dụng bắt buộc",
     "type": "multiple_choice",
     "lawReference": "Điều 146 Luật SHTT",
-    "title": "Phần 3 - Câu 3: Quyền sử dụng sáng chế theo quyết định bắt buộc",
+    "title": "Quyền sử dụng sáng chế theo quyết định bắt buộc",
     "content": "Nhận định nào sau đây là đúng:\nA. Người được chuyển giao quyền sử dụng sáng chế theo quyết định của cơ quan nhà nước có thẩm quyền chuyển giao quyền sử dụng đó cho một người khác theo một hợp đồng thứ cấp.\nB. Người được chuyển giao quyền sử dụng không được chuyển nhượng quyền đó cho người khác kể cả trường hợp chuyển nhượng cùng với cơ sở kinh doanh của mình.\nC. Quyền sử dụng sáng chế được chuyển giao theo quyết định của cơ quan nhà nước có thẩm quyền thuộc dạng không độc quyền.\nD. Cả 3 đáp án đều đúng.",
     "options": [
       "Người được chuyển giao quyền sử dụng sáng chế theo quyết định của cơ quan nhà nước có thẩm quyền chuyển giao quyền sử dụng đó cho một người khác theo một hợp đồng thứ cấp.",
@@ -1776,7 +1776,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Mất tính mới của sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 60 Luật SHTT",
-    "title": "Phần 3 - Câu 4: Trường hợp sáng chế bị mất tính mới",
+    "title": "Trường hợp sáng chế bị mất tính mới",
     "content": "Tính mới của sáng chế bị mất khi:",
     "options": [
       "Đơn đăng ký sáng chế được nộp khi người trong nhóm nghiên cứu bộc lộ công khai trước đó 11 tháng 5 ngày",
@@ -1795,7 +1795,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Hình thức thể hiện và Nội dung",
     "type": "multiple_choice",
     "lawReference": "Điều 6 & Điều 58 Luật SHTT",
-    "title": "Phần 3 - Câu 5: Bản chất bảo hộ của quyền tác giả và sáng chế",
+    "title": "Bản chất bảo hộ của quyền tác giả và sáng chế",
     "content": "Đáp án nào sau đây là đúng:\nA. Quyền tác giả chỉ tập trung bảo hộ hình thức thể hiện của đối tượng được bảo hộ quyền tác giả, không bảo hộ nội dung ý tưởng.\nB. Quyền sáng chế chỉ tập trung bảo hộ nội dung ý tưởng của đối tượng bảo hộ, không bảo hộ hình thức thể hiện\nC. Cả 2 đáp án trên đều sai\nD. Cả 2 đáp án trên đều đúng",
     "options": [
       "Quyền tác giả chỉ tập trung bảo hộ hình thức thể hiện của đối tượng được bảo hộ quyền tác giả, không bảo hộ nội dung ý tưởng.",
@@ -1814,7 +1814,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Trình độ sáng tạo của sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 61 Luật SHTT",
-    "title": "Phần 3 - Câu 6: Tình huống mô hình cầu trượt tự động",
+    "title": "Tình huống mô hình cầu trượt tự động",
     "content": "Em A học sinh của Trường Trung học phổ thông X đã tham gia cuộc thi khoa học sáng tạo cấp tỉnh. Sản phẩm A đem tới là mô hình “cầu trượt tự động” dành cho trẻ em. Nhờ có sự kết hợp của ròng rọc và các thanh lăn phía trong ròng rọc để tạo bề mặt phẳng, người ngồi phía trên cao sẽ tự động được đưa xuống thấp. Cầu trượt thiết kế với góc 45 độ tạo độ dốc thoải, đảm bảo an toàn cho người chơi. Thầy X cho rằng ròng rọc luôn được dùng để vận chuyển đồ rất hữu ích trong ngành công nông nghiệp. Thầy X dành lời khen cho A đã biết vận dụng sáng tạo ròng rọc để trở thành mô hình trò chơi cho trẻ em. Phương án nào sau đây đúng?\nA. Sáng tạo của A về mô hình trò chơi trẻ em thuộc các đối tượng được bảo hộ dưới danh nghĩa sáng chế.\nB. Giải pháp của A không đảm bảo có trình độ sáng tạo, không được bảo hộ dưới hình thức cấp bằng độc quyền sáng chế.\nC. Tất cả phương án trên sai.\nD. Sáng tạo của A là một phát minh",
     "options": [
       "Sáng tạo của A về mô hình trò chơi trẻ em thuộc các đối tượng được bảo hộ dưới danh nghĩa sáng chế.",
@@ -1833,7 +1833,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Xâm phạm quyền độc quyền sáng chế",
     "type": "multiple_choice",
     "lawReference": "Điều 125 & Điều 126 Luật SHTT",
-    "title": "Phần 3 - Câu 7: Tình huống máy cắt tỉa cây năng lượng mặt trời",
+    "title": "Tình huống máy cắt tỉa cây năng lượng mặt trời",
     "content": "Tháng 4/2015, anh Khánh Tú ở Hà Nội phát minh ra loại máy có khả năng cắt tỉa cây cảnh chạy bằng năng lượng mặt trời. Anh đã được cấp bằng sáng chế và phát minh này được bảo hộ tại Việt Nam. Tháng 10/2015, anh Minh ở Kon Tum nhận thấy công việc cắt tỉa cây cảnh mất nhiều thời gian nên đã nghĩ ra ý tưởng chế tạo một chiếc máy để giúp công việc cắt tỉa cây trở nên dễ dàng và nhanh chóng hơn. Sau khi thành công chế tạo một chiếc máy có công dụng cắt tỉa cây cảnh, sử dụng năng lượng mặt trời, anh Minh nhận thấy phát minh của mình rất hữu ích nên đã làm thêm vài chiếc để tặng cho hàng xóm xung quanh. Tuy nhiên, chiếc máy mà anh Minh phát minh giống với sáng chế của anh Tú (hiện đang trong thời hạn bảo hộ tại Việt Nam) mặc dù trước đó anh Minh không hề tham khảo thông tin và biết về sáng chế của Khánh Tú.\nA. Chỉ xâm phạm khi anh Minh bán sản phẩm máy cắt tỉa cây cảnh đó trên thị trường để thu lợi nhuận.\nB. Không xâm phạm vì không biết gì về thông tin sáng chế của Khánh Tú\nC. Chưa đủ căn cứ để xác định anh Minh có xâm phạm hay không\nD. Có xâm phạm quyền sở hữu công nghiệp đối với sáng chế của Khánh Tú",
     "options": [
       "Chỉ xâm phạm khi anh Minh bán sản phẩm máy cắt tỉa cây cảnh đó trên thị trường để thu lợi nhuận.",
@@ -1852,7 +1852,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Quyền sở hữu sáng chế tại doanh nghiệp",
     "type": "multiple_choice",
     "lawReference": "Điều 86 Luật SHTT",
-    "title": "Phần 3 - Câu 8: Tình huống sữa chua collagen tại công ty cổ phần",
+    "title": "Tình huống sữa chua collagen tại công ty cổ phần",
     "content": "Anh A làm ở bộ phận nghiên cứu và phát triển của một công ty cổ phần D chuyên về mỹ phẩm cho phái nữ. Nhiều năm nay, anh vẫn cố gắng để nghiên cứu tìm ra phương pháp giúp cung cấp collagen cho cơ thể sao cho hiệu quả nhất, dễ hấp thụ nhất. Sau nhiều năm nghiên cứu, anh nhận thấy rằng, chỉ chiết xuất các collagen từ tự nhiên rồi đưa trực tiếp vào cơ thể là chưa đủ, bởi collagen là một phân tử lớn, cơ thể rất khó mà hấp thu, từ đó việc cung cấp collagen không hiệu quả. Anh nảy ra ý tưởng gắn collagen vào các vi khuẩn lợi cho sức khoẻ có ở trong sữa chua, làm ra loại sữa chua collagen theo công nghệ đặc biệt của anh. Anh nhờ một người bạn là B đồng nghiệp thiết kế quy trình thử nghiệm để tạo ra một mẫu thử nghiệm. Thử nghiệm thành công, A muốn đăng ký bảo hộ cho sáng chế sữa chua collagen của mình nhưng B không đồng ý. B cho rằng anh cũng có công đóng góp để tạo nên sản phẩm này. Hai bên đã xảy ra tranh chấp. Phát biểu nào sau đây đúng?\nA. A và B có thể coi là đồng sáng chế\nB. Chỉ A là chủ sở hữu sáng chế về sữa chua collagen\nC. A không là chủ sở hữu sáng chế bởi sữa chua collagen không phải đối tượng được bảo hộ sáng chế\nD. A không là chủ sở hữu sáng chế, sáng chế này thuộc về công ty cổ phần nơi làm việc của A.",
     "options": [
       "A và B có thể coi là đồng sáng chế",
@@ -1871,7 +1871,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Trình độ sáng tạo của áo giữ lạnh",
     "type": "multiple_choice",
     "lawReference": "Điều 61 Luật SHTT",
-    "title": "Phần 3 - Câu 9: Tình huống chiếc áo bọc đá giữ lạnh",
+    "title": "Tình huống chiếc áo bọc đá giữ lạnh",
     "content": "Anh A và anh B cùng làm việc tại một công trường. Trong những ngày hè nóng bức, anh A đã nghĩ ra được một chiếc áo, trong đó có các miếng đá giữ lạnh, giúp cơ thể không bị ảnh hưởng bởi thời tiết. Điểm mấu chốt của sản phẩm này là anh có bọc bên ngoài những miếng đá bằng những miếng khăn ướt sáng màu. Anh A đã tạo ra được một chiếc cho mình và chia sẻ cho anh B cùng biết. Sau một vài tuần, thấy chiếc áo quá tiện lợi, anh B đã gợi ý cho anh A đi đăng ký bằng độc quyền sáng chế để được bảo hộ và tạo thêm lợi nhuận. Vậy gợi ý của anh B có khả thi không?\nA. Không được cấp bằng, vì thiếu tính mới\nB. Không được cấp bằng, vì thiếu tính sáng tạo\nC. Không được cấp bằng, vì thiếu khả năng áp dụng công nghiệp\nD. Được cấp bằng.",
     "options": [
       "Không được cấp bằng, vì thiếu tính mới",
@@ -1890,7 +1890,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Rút đơn sáng chế trước khi công bố",
     "type": "multiple_choice",
     "lawReference": "Điều 116 Luật SHTT",
-    "title": "Phần 3 - Câu 10: Tình huống rút đơn đăng ký sáng chế máy cắt tỉa",
+    "title": "Tình huống rút đơn đăng ký sáng chế máy cắt tỉa",
     "content": "Ngày 16/01/2017 anh A nộp đơn đăng ký độc quyền sáng chế đối với sản phẩm máy cắt tỉa đa năng, trong quá trình thụ lý đơn thì 09/07/2017 anh A rút đơn đăng ký vì cho rằng sáng chế trên có đưa vào sản xuất cũng gây khó khăn vì nguyên liệu đầu vào hạn chế. Ngày 25/12/2017 anh B cũng nghiên cứu và chế tạo thành công máy cắt tỉa đa năng (nghiên cứu độc lập với A). Ngày 10/01/2018 anh B nộp đơn đăng ký tại Cục Sở hữu trí tuệ thì bị người có thẩm quyền của Cục từ chối với lý do sáng chế trên không có tính mới vì anh A đã bộc lộ ngày 16/01/2017. Hãy chọn đáp án đúng:\nA. Việc từ chối của Cục Sở hữu trí tuệ là sai và anh B hoàn toàn được cấp bằng độc quyền sáng chế\nB. Việc từ chối của Cục Sở hữu trí tuệ là đúng vì sản phẩm của anh B không có tính mới\nC. Chưa đủ căn cứ để xác minh sản phẩm của anh B có tính mới hay không\nD. Tất cả đáp án trên đều sai",
     "options": [
       "Việc từ chối của Cục Sở hữu trí tuệ là sai và anh B hoàn toàn được cấp bằng độc quyền sáng chế",
@@ -1909,7 +1909,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Khoản 2 Điều 93 Luật SHTT",
-    "title": "Phần 4 - Câu 1: Hiệu lực Bằng độc quyền sáng chế",
+    "title": "Hiệu lực Bằng độc quyền sáng chế",
     "content": "Bằng độc quyền sáng chế có hiệu lực từ ngày cấp đến?",
     "modelAnswer": "Bằng độc quyền sáng chế có hiệu lực từ ngày cấp và kéo dài đến hết hai mươi (20) năm kể từ ngày nộp đơn (Khoản 2 Điều 93 Luật SHTT 2005 sửa đổi 2022).",
     "evaluationCriteria": {
@@ -1927,7 +1927,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Điều 1 Luật SHTT & Mục đích lập pháp",
-    "title": "Phần 4 - Câu 2: Mục đích bảo hộ SHTT",
+    "title": "Mục đích bảo hộ SHTT",
     "content": "Bảo hộ SHTT nhằm?",
     "modelAnswer": "Bảo hộ SHTT nhằm: (1) Khuyến khích, thúc đẩy hoạt động đổi mới sáng tạo và đầu tư phát triển khoa học công nghệ, văn học nghệ thuật; (2) Bảo vệ quyền và lợi ích hợp pháp của tác giả, chủ sở hữu; (3) Cân bằng lợi ích giữa chủ thể nắm giữ quyền và lợi ích công cộng của xã hội trong việc tiếp cận tri thức và thông tin.",
     "evaluationCriteria": {
@@ -1945,7 +1945,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Khoản 3 Điều 6 & Điều 75 Luật SHTT",
-    "title": "Phần 4 - Câu 3: Thời hạn bảo hộ nhãn hiệu nổi tiếng",
+    "title": "Thời hạn bảo hộ nhãn hiệu nổi tiếng",
     "content": "Thời hạn bảo hộ nhãn hiệu nổi tiếng?",
     "modelAnswer": "Thời hạn bảo hộ nhãn hiệu nổi tiếng là vô hạn định, tồn tại chừng nào nhãn hiệu đó còn duy trì được danh tiếng và tính chất nổi tiếng được bộ phận công chúng có liên quan biết đến rộng rãi theo quy định tại Điều 75 Luật SHTT.",
     "evaluationCriteria": {
@@ -1963,7 +1963,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Điều 26.3 Hiệp định TRIPS",
-    "title": "Phần 4 - Câu 4: Thời hạn bảo hộ kiểu dáng theo TRIPS",
+    "title": "Thời hạn bảo hộ kiểu dáng theo TRIPS",
     "content": "Theo Hiệp định TRIPS, kiểu dáng công nghiệp được bảo hộ trong thời gian bao lâu?",
     "modelAnswer": "Theo Điều 26 Khoản 3 Hiệp định TRIPS (Trade-Related Aspects of Intellectual Property Rights), thời hạn bảo hộ tối thiểu đối với kiểu dáng công nghiệp là ít nhất mười (10) năm.",
     "evaluationCriteria": {
@@ -1981,7 +1981,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Điều 14, 58, 63, 72 Luật SHTT",
-    "title": "Phần 4 - Câu 5: Các hình thức bảo hộ bề ngoài chiếc xe đặc biệt",
+    "title": "Các hình thức bảo hộ bề ngoài chiếc xe đặc biệt",
     "content": "Ông A có chiếc xe có bề ngoài đặc biệt. Hỏi ngoài đăng ký bảo hộ kiểu dáng công nghiệp ra còn có thể bảo hộ bằng gì?",
     "modelAnswer": "Ngoài đăng ký bảo hộ Kiểu dáng công nghiệp, ông A còn có thể: (1) Đăng ký bảo hộ Nhãn hiệu phi truyền thống (nhãn hiệu hình thể 3D); (2) Bảo hộ Quyền tác giả đối với tác phẩm mỹ thuật ứng dụng (áp dụng tự động không cần cấp bằng); (3) Bảo hộ theo quy định chống cạnh tranh không lành mạnh nếu bề ngoài xe đã tạo nên dấu hiệu thương mại nhận diện riêng biệt.",
     "evaluationCriteria": {
@@ -1999,7 +1999,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Điều 22 Luật SHTT & Hiệp định TRIPS",
-    "title": "Phần 4 - Câu 6: Chế độ bảo hộ chương trình máy tính",
+    "title": "Chế độ bảo hộ chương trình máy tính",
     "content": "Chương trình máy tính được bảo hộ như?",
     "modelAnswer": "Chương trình máy tính được bảo hộ như tác phẩm văn học theo quy định của pháp luật về quyền tác giả (Điều 22 Luật SHTT và Điều 10 Hiệp định TRIPS), dù được thể hiện dưới dạng mã nguồn (source code) hay mã máy (object code).",
     "evaluationCriteria": {
@@ -2017,7 +2017,7 @@ export const QUESTION_BANK_B: Question[] = [
     "topic": "Trắc nghiệm B - Ôn tập ngắn",
     "type": "essay",
     "lawReference": "Nguyên tắc lãnh thổ trong quyền SHTT",
-    "title": "Phần 4 - Câu 7: Sản xuất thiết bị dựa trên thiết bị nước khác",
+    "title": "Sản xuất thiết bị dựa trên thiết bị nước khác",
     "content": "Công dân nước A sản xuất một thiết bị, công dân nước B sản xuất dựa trên thiết bị đó được không?",
     "modelAnswer": "Được, nếu sáng chế/kiểu dáng của thiết bị đó chưa được đăng ký bảo hộ tại nước B (theo nguyên tắc lãnh thổ của quyền sở hữu trí tuệ). Tuy nhiên, nếu công dân nước A đã nộp đơn và được cấp văn bằng bảo hộ tại nước B (hoặc đang trong thời hạn quyền ưu tiên), thì hành vi của công dân nước B bị coi là xâm phạm quyền SHTT nếu không được phép của công dân nước A.",
     "evaluationCriteria": {

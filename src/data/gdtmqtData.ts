@@ -1,4 +1,5 @@
 import { ChapterMeta, Question, DurationEntry, DisputeCase, Flashcard } from '../types/index.ts';
+import { GDTMQT_REVIEW_CH1_QUESTIONS, GDTMQT_REVIEW_CH2_QUESTIONS } from './gdtmqtReviewQuestions.ts';
 
 export const GDTMQT_CHAPTERS: ChapterMeta[] = [
   {
@@ -10,7 +11,8 @@ export const GDTMQT_CHAPTERS: ChapterMeta[] = [
       "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
       "Giao dịch qua trung gian (Đại lý & Môi giới)",
       "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
-      "Câu hỏi ôn tập & Tự luận từ Slide Chương 1"
+      "Câu hỏi ôn tập & Tự luận từ Slide Chương 1",
+      "Câu hỏi ôn tập tổng hợp — Phần 1 (Đề cương)"
     ],
     "articleRange": "CISG 1980 (Đ.14–24), Luật Thương mại 2005, GATS WTO"
   },
@@ -24,7 +26,8 @@ export const GDTMQT_CHAPTERS: ChapterMeta[] = [
       "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
       "Bài tập tính giá, bảo hiểm, lựa chọn điều kiện Incoterms & Tình huống thực tế",
       "Bài tập tự luận chọn điều kiện Incoterms & Bảng tóm tắt 11 điều kiện",
-      "Câu hỏi ôn tập & Tự luận từ Slide Chương 2"
+      "Câu hỏi ôn tập & Tự luận từ Slide Chương 2",
+      "Câu hỏi ôn tập tổng hợp — Phần 2: Incoterms (Đề cương)"
     ],
     "articleRange": "Incoterms® 2020 (ICC Pub. No. 723), Incoterms 2010, ICC Clauses (A/B/C)"
   },
@@ -65,7 +68,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Hiệp định GATS (WTO) — Điều I:2(c)",
-    "title": "Câu 1: Dịch vụ được cung cấp bởi nhà cung cấp dịch vụ của một Thành viên WTO, thông qua hiện diện thương mại, trên lãnh thổ của bất kỳ Thành viên nào khác. Phương thức cung cấp nào được đề cập ở đây?",
+    "title": "Dịch vụ được cung cấp bởi nhà cung cấp dịch vụ của một Thành viên WTO, thông qua hiện diện thương mại, trên lãnh thổ của bất kỳ Thành viên nào khác. Phương thức cung cấp nào được đề cập ở đây?",
     "content": "Dịch vụ được cung cấp bởi nhà cung cấp dịch vụ của một Thành viên WTO, thông qua hiện diện thương mại, trên lãnh thổ của bất kỳ Thành viên nào khác. Phương thức cung cấp nào được đề cập ở đây?",
     "options": [
       "Cung cấp qua biên giới",
@@ -91,7 +94,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Nghiệp vụ Ngoại thương & Logistics — Vận tải Container (FCL/LCL)",
-    "title": "Câu 2: FCL — hàng nguyên container — được sử dụng khi lô hàng chiếm:",
+    "title": "FCL — hàng nguyên container — được sử dụng khi lô hàng chiếm:",
     "content": "FCL — hàng nguyên container — được sử dụng khi lô hàng chiếm:",
     "options": [
       "hơn hai phần ba container",
@@ -117,7 +120,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình Giao dịch Thương mại Quốc tế — Giao dịch trực tiếp",
-    "title": "Câu 3: ........ là lời đề nghị bước vào giao dịch của người mua, về mặt pháp lý không ràng buộc trách nhiệm của người mua.",
+    "title": "........ là lời đề nghị bước vào giao dịch của người mua, về mặt pháp lý không ràng buộc trách nhiệm của người mua.",
     "content": "........ là lời đề nghị bước vào giao dịch của người mua, về mặt pháp lý không ràng buộc trách nhiệm của người mua.",
     "options": [
       "Hỏi hàng",
@@ -143,7 +146,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 19 Khoản 3 Công ước Viên 1980 (CISG)",
-    "title": "Câu 4: B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Công ước Viên 1980)?",
+    "title": "B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Công ước Viên 1980)?",
     "content": "B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Công ước Viên 1980)?",
     "options": [
       "Có",
@@ -167,7 +170,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Phân tích hiệu quả giao dịch xuất nhập khẩu — So sánh chào hàng FOB",
-    "title": "Câu 5: Nếu nhà nhập khẩu nhận được 2 chào hàng theo giá FOB, nhà nhập khẩu nên chọn chào hàng có giá thấp hơn (chất lượng hàng hóa là như nhau).",
+    "title": "Nếu nhà nhập khẩu nhận được 2 chào hàng theo giá FOB, nhà nhập khẩu nên chọn chào hàng có giá thấp hơn (chất lượng hàng hóa là như nhau).",
     "content": "Nếu nhà nhập khẩu nhận được 2 chào hàng theo giá FOB, nhà nhập khẩu nên chọn chào hàng có giá thấp hơn (chất lượng hàng hóa là như nhau).",
     "correctBool": false,
     "legalGround": "Phân tích hiệu quả giao dịch xuất nhập khẩu — So sánh chào hàng FOB",
@@ -186,7 +189,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 16 CISG 1980 vs Điều 389–390 Bộ luật Dân sự 2015",
-    "title": "Câu 6: Quy định về thu hồi chào hàng trong CISG 1980 và Bộ luật Dân sự 2015 là khác nhau.",
+    "title": "Quy định về thu hồi chào hàng trong CISG 1980 và Bộ luật Dân sự 2015 là khác nhau.",
     "content": "Quy định về thu hồi chào hàng trong CISG 1980 và Bộ luật Dân sự 2015 là khác nhau.",
     "correctBool": true,
     "legalGround": "Điều 16 CISG 1980 vs Điều 389–390 Bộ luật Dân sự 2015",
@@ -205,7 +208,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 392–393 Bộ luật Dân sự 2015",
-    "title": "Câu 7: B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Bộ luật Dân sự 2015)?",
+    "title": "B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Bộ luật Dân sự 2015)?",
     "content": "B gửi cho A chào hàng cố định. Trong chào hàng quy định thiết bị này được chạy thử tại cơ sở của A. A đã chấp nhận chào hàng của B trong thời hạn hiệu lực, nhưng A có thay đổi điều khoản giải quyết tranh chấp bằng trọng tài thành tòa án. Hỏi chấp nhận của A có ràng buộc B không (Bộ luật Dân sự 2015)?",
     "options": [
       "Không",
@@ -229,7 +232,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 14–18 CISG 1980 & Giáo trình GDTMQT",
-    "title": "Câu 8: Nếu người mua chấp nhận chào hàng của người bán thì hợp đồng được hình thành.",
+    "title": "Nếu người mua chấp nhận chào hàng của người bán thì hợp đồng được hình thành.",
     "content": "Nếu người mua chấp nhận chào hàng của người bán thì hợp đồng được hình thành.",
     "correctBool": false,
     "legalGround": "Điều 14–18 CISG 1980 & Giáo trình GDTMQT",
@@ -248,7 +251,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 16 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 9: Theo CISG 1980, chào hàng có thể thu hồi nếu:",
+    "title": "Theo CISG 1980, chào hàng có thể thu hồi nếu:",
     "content": "Theo CISG 1980, chào hàng có thể thu hồi nếu:",
     "options": [
       "Thông báo về việc thu hồi chào hàng đó tới nơi người được chào hàng trước khi người này gửi chấp nhận chào hàng",
@@ -274,7 +277,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 14 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 10: Theo CISG 1980, một chào hàng được coi là đủ chính xác và ràng buộc người phát ra thì nội dung phải bao gồm:",
+    "title": "Theo CISG 1980, một chào hàng được coi là đủ chính xác và ràng buộc người phát ra thì nội dung phải bao gồm:",
     "content": "Theo CISG 1980, một chào hàng được coi là đủ chính xác và ràng buộc người phát ra thì nội dung phải bao gồm:",
     "options": [
       "Tên hàng, số lượng, chất lượng, giá cả, thanh toán",
@@ -300,7 +303,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 19(3) CISG 1980 & Điều 392–393 BLDS 2015",
-    "title": "Câu 11: A gửi cho B chấp nhận chào hàng có nội dung: “Đồng ý với toàn bộ nội dung chào hàng của bên B ngoại trừ việc thay đổi điều kiện cơ sở giao hàng FOB Tan Son Nhat Airport Incoterms 2020 sang FCA Tan Son Nhat Airport Incoterms 2020”.",
+    "title": "A gửi cho B chấp nhận chào hàng có nội dung: “Đồng ý với toàn bộ nội dung chào hàng của bên B ngoại trừ việc thay đổi điều kiện cơ sở giao hàng FOB Tan Son Nhat Airport Incoterms 2020 sang FCA Tan Son Nhat Airport Incoterms 2020”.",
     "content": "A gửi cho B chấp nhận chào hàng có nội dung: “Đồng ý với toàn bộ nội dung chào hàng của bên B ngoại trừ việc thay đổi điều kiện cơ sở giao hàng FOB Tan Son Nhat Airport Incoterms 2020 sang FCA Tan Son Nhat Airport Incoterms 2020”.",
     "options": [
       "Hợp đồng được hình thành giữa A và B theo CISG 1980",
@@ -326,7 +329,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 14 CISG 1980 & Luật Thương mại Việt Nam 2005",
-    "title": "Câu 12: Chào hàng bắt buộc phải có các điều khoản:",
+    "title": "Chào hàng bắt buộc phải có các điều khoản:",
     "content": "Chào hàng bắt buộc phải có các điều khoản:",
     "options": [
       "Tên hàng, chất lượng, giá cả (CISG 1980)",
@@ -352,7 +355,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15(2), Điều 16 & Điều 18(1) CISG 1980",
-    "title": "Câu 13: Theo CISG 1980:",
+    "title": "Theo CISG 1980:",
     "content": "Theo CISG 1980:",
     "options": [
       "Chào hàng có thể bị rút lại nếu bên được chào hàng nhận được thông báo rút lại trước thời điểm họ gửi đi chấp nhận chào hàng.",
@@ -378,7 +381,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 18(1) CISG 1980 & Điều 393(2) BLDS 2015",
-    "title": "Câu 14: Người bán gửi cho người mua một chào hàng có nội dung: “Trường hợp sau 5 ngày mà không nhận thông tin gì từ người mua thì xem như người mua đã chấp nhận chào hàng”. Theo quy định của CISG và Pháp luật Việt Nam, nếu người mua không muốn chấp nhận chào hàng, người mua sẽ:",
+    "title": "Người bán gửi cho người mua một chào hàng có nội dung: “Trường hợp sau 5 ngày mà không nhận thông tin gì từ người mua thì xem như người mua đã chấp nhận chào hàng”. Theo quy định của CISG và Pháp luật Việt Nam, nếu người mua không muốn chấp nhận chào hàng, người mua sẽ:",
     "content": "Người bán gửi cho người mua một chào hàng có nội dung: “Trường hợp sau 5 ngày mà không nhận thông tin gì từ người mua thì xem như người mua đã chấp nhận chào hàng”. Theo quy định của CISG và Pháp luật Việt Nam, nếu người mua không muốn chấp nhận chào hàng, người mua sẽ:",
     "options": [
       "Thông báo việc không chấp nhận trong vòng 5 ngày theo quy định",
@@ -404,7 +407,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 17 & Điều 19 CISG 1980",
-    "title": "Câu 15: Nếu người nhận chào hàng đã hoàn giá, sau đó lại thay đổi ý định và chấp nhận chào hàng, khi đó người chào hàng vẫn phải bán hàng.",
+    "title": "Nếu người nhận chào hàng đã hoàn giá, sau đó lại thay đổi ý định và chấp nhận chào hàng, khi đó người chào hàng vẫn phải bán hàng.",
     "content": "Nếu người nhận chào hàng đã hoàn giá, sau đó lại thay đổi ý định và chấp nhận chào hàng, khi đó người chào hàng vẫn phải bán hàng.",
     "correctBool": false,
     "legalGround": "Điều 17 & Điều 19 CISG 1980",
@@ -423,7 +426,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 16: Theo Công ước Viên 1980, chào hàng có hiệu lực từ khi:",
+    "title": "Theo Công ước Viên 1980, chào hàng có hiệu lực từ khi:",
     "content": "Theo Công ước Viên 1980, chào hàng có hiệu lực từ khi:",
     "options": [
       "Người chào hàng gửi chào hàng đi",
@@ -449,7 +452,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 14–23 Công ước Viên 1980 (CISG)",
-    "title": "Câu 17: Theo Công ước Viên 1980, hợp đồng hình thành khi có:",
+    "title": "Theo Công ước Viên 1980, hợp đồng hình thành khi có:",
     "content": "Theo Công ước Viên 1980, hợp đồng hình thành khi có:",
     "options": [
       "Chấp nhận + Xác nhận",
@@ -475,7 +478,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 21 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 18: Theo Công ước Viên 1980, chấp nhận chào hàng (CNCH) đến muộn vẫn có hiệu lực nếu:",
+    "title": "Theo Công ước Viên 1980, chấp nhận chào hàng (CNCH) đến muộn vẫn có hiệu lực nếu:",
     "content": "Theo Công ước Viên 1980, chấp nhận chào hàng (CNCH) đến muộn vẫn có hiệu lực nếu:",
     "options": [
       "Người chào hàng im lặng, không phản đối việc CNCH đến muộn",
@@ -500,7 +503,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 18(2) & Điều 23 Công ước Viên 1980 (CISG)",
-    "title": "Câu 19: Chào hàng cố định ghi rõ thời hạn hiệu lực là 30/11 được gửi từ Việt Nam vào ngày 5/11, tới Nhật Bản vào ngày 7/11. Ngày 25/11 phía Nhật Bản chấp nhận chào hàng, thư chấp nhận tới Việt Nam vào ngày 26/11. Hợp đồng được hình thành vào ngày:",
+    "title": "Chào hàng cố định ghi rõ thời hạn hiệu lực là 30/11 được gửi từ Việt Nam vào ngày 5/11, tới Nhật Bản vào ngày 7/11. Ngày 25/11 phía Nhật Bản chấp nhận chào hàng, thư chấp nhận tới Việt Nam vào ngày 26/11. Hợp đồng được hình thành vào ngày:",
     "content": "Chào hàng cố định ghi rõ thời hạn hiệu lực là 30/11 được gửi từ Việt Nam vào ngày 5/11, tới Nhật Bản vào ngày 7/11. Ngày 25/11 phía Nhật Bản chấp nhận chào hàng, thư chấp nhận tới Việt Nam vào ngày 26/11. Hợp đồng được hình thành vào ngày:",
     "options": [
       "5/11",
@@ -526,7 +529,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 18 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 20: Theo Công ước Viên 1980, im lặng và bất tác vi được xem là chấp nhận chào hàng.",
+    "title": "Theo Công ước Viên 1980, im lặng và bất tác vi được xem là chấp nhận chào hàng.",
     "content": "Theo Công ước Viên 1980, im lặng và bất tác vi được xem là chấp nhận chào hàng.",
     "correctBool": false,
     "legalGround": "Điều 18 Khoản 1 Công ước Viên 1980 (CISG)",
@@ -545,7 +548,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15 Khoản 2 Công ước Viên 1980 (CISG)",
-    "title": "Câu 21: Theo Công ước Viên 1980, một chào hàng cố định, dù là loại không hủy ngang, vẫn có thể được:",
+    "title": "Theo Công ước Viên 1980, một chào hàng cố định, dù là loại không hủy ngang, vẫn có thể được:",
     "content": "Theo Công ước Viên 1980, một chào hàng cố định, dù là loại không hủy ngang, vẫn có thể được:",
     "options": [
       "Hủy bỏ nếu thông báo hủy bỏ đến trước hoặc cùng lúc với chào hàng",
@@ -570,7 +573,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 15(2) & Điều 16(2) Công ước Viên 1980 (CISG)",
-    "title": "Câu 22: Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ nhưng vẫn có thể được thu hồi.",
+    "title": "Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ nhưng vẫn có thể được thu hồi.",
     "content": "Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ nhưng vẫn có thể được thu hồi.",
     "correctBool": true,
     "legalGround": "Điều 15(2) & Điều 16(2) Công ước Viên 1980 (CISG)",
@@ -589,7 +592,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 21 Công ước Viên 1980 (CISG)",
-    "title": "Câu 23: Theo Công ước Viên 1980, một chấp nhận chào hàng đến muộn vẫn có thể có hiệu lực.",
+    "title": "Theo Công ước Viên 1980, một chấp nhận chào hàng đến muộn vẫn có thể có hiệu lực.",
     "content": "Theo Công ước Viên 1980, một chấp nhận chào hàng đến muộn vẫn có thể có hiệu lực.",
     "correctBool": true,
     "legalGround": "Điều 21 Công ước Viên 1980 (CISG)",
@@ -608,7 +611,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 24: Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên bắt đầu có hiệu lực từ ngày:",
+    "title": "Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên bắt đầu có hiệu lực từ ngày:",
     "content": "Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên bắt đầu có hiệu lực từ ngày:",
     "options": [
       "1/10",
@@ -634,7 +637,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 25: Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
+    "title": "Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
     "content": "Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
     "options": [
       "Gia công",
@@ -660,7 +663,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Điều 16 Khoản 2 Công ước Viên 1980 (CISG)",
-    "title": "Câu 26: Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ dù thông báo hủy bỏ chào hàng tới trước khi bên được chào gửi đi chấp nhận chào hàng.",
+    "title": "Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ dù thông báo hủy bỏ chào hàng tới trước khi bên được chào gửi đi chấp nhận chào hàng.",
     "content": "Theo Công ước Viên 1980, chào hàng ghi rõ là không thể hủy ngang sẽ không thể được hủy bỏ dù thông báo hủy bỏ chào hàng tới trước khi bên được chào gửi đi chấp nhận chào hàng.",
     "correctBool": true,
     "legalGround": "Điều 16 Khoản 2 Công ước Viên 1980 (CISG)",
@@ -679,7 +682,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 19 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 27: Một trả lời chào hàng có khuynh hướng bổ sung, hoàn thiện cho chào hàng được đưa ra:",
+    "title": "Một trả lời chào hàng có khuynh hướng bổ sung, hoàn thiện cho chào hàng được đưa ra:",
     "content": "Một trả lời chào hàng có khuynh hướng bổ sung, hoàn thiện cho chào hàng được đưa ra:",
     "options": [
       "Sẽ cấu thành một chấp nhận chào hàng",
@@ -703,7 +706,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 17 Công ước Viên 1980 (CISG)",
-    "title": "Câu 28: Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên hết hiệu lực vào ngày:",
+    "title": "Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên hết hiệu lực vào ngày:",
     "content": "Chào hàng cố định, không hủy ngang có thời hạn chấp nhận là ngày 31/10 được gửi đi từ VN vào ngày 1/10; tới Trung Quốc vào ngày 2/10. Ngày 20/10 phía Trung Quốc gửi đi thông điệp từ chối chào hàng. Thông điệp này tới VN ngày 21/10. Chào hàng trên hết hiệu lực vào ngày:",
     "options": [
       "2/10",
@@ -729,7 +732,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 29: Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
+    "title": "Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
     "content": "Hoạt động mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 không bao gồm:",
     "options": [
       "Gia công",
@@ -755,7 +758,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "URC 522 (ICC) — Nhờ thu trơn (Clean Collection)",
-    "title": "Câu 30: Hình thức nhờ thu nào kém an toàn nhất đối với nhà xuất khẩu?",
+    "title": "Hình thức nhờ thu nào kém an toàn nhất đối với nhà xuất khẩu?",
     "content": "Hình thức nhờ thu nào kém an toàn nhất đối với nhà xuất khẩu?",
     "options": [
       "Nhờ thu trơn (Clean collection)",
@@ -781,7 +784,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình Giao dịch Thương mại Quốc tế — Giao dịch trực tiếp",
-    "title": "Câu 31: Đâu không phải là giao dịch trực tiếp trong TMQT:",
+    "title": "Đâu không phải là giao dịch trực tiếp trong TMQT:",
     "content": "Đâu không phải là giao dịch trực tiếp trong TMQT:",
     "options": [
       "Chào hàng, hỏi hàng, đặt hàng, chấp nhận",
@@ -807,7 +810,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân biệt Chào hàng cố định & Chào hàng tự do",
-    "title": "Câu 32: Phân biệt chào hàng tự do và chào hàng cố định căn cứ vào:",
+    "title": "Phân biệt chào hàng tự do và chào hàng cố định căn cứ vào:",
     "content": "Phân biệt chào hàng tự do và chào hàng cố định căn cứ vào:",
     "options": [
       "Tiêu đề chào hàng",
@@ -833,7 +836,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Chào hàng tự do & Chào hàng cố định",
-    "title": "Câu 33: Chào hàng tự do và chào hàng cố định khác nhau ở:",
+    "title": "Chào hàng tự do và chào hàng cố định khác nhau ở:",
     "content": "Chào hàng tự do và chào hàng cố định khác nhau ở:",
     "options": [
       "Chào hàng tự do được gửi cho 1 người, chào hàng cố định được gửi cho nhiều người",
@@ -859,7 +862,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặt hàng (Order)",
-    "title": "Câu 34: Đơn đặt hàng chỉ được gửi đi khi biết chắc:",
+    "title": "Đơn đặt hàng chỉ được gửi đi khi biết chắc:",
     "content": "Đơn đặt hàng chỉ được gửi đi khi biết chắc:",
     "options": [
       "Người bán có hàng",
@@ -885,7 +888,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT & Điều 17–19 CISG 1980",
-    "title": "Câu 35: Nếu người nhận chào hàng tự do đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
+    "title": "Nếu người nhận chào hàng tự do đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
     "content": "Nếu người nhận chào hàng tự do đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
     "options": [
       "Có",
@@ -909,7 +912,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 17 & Điều 19 CISG 1980",
-    "title": "Câu 36: Nếu người nhận chào hàng cố định đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
+    "title": "Nếu người nhận chào hàng cố định đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
     "content": "Nếu người nhận chào hàng cố định đã hoàn giá, sau đó lại thay đổi và chấp nhận chào hàng, người bán hàng có buộc phải bán hàng theo giá chào hàng nữa không?",
     "options": [
       "Có",
@@ -933,7 +936,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Free Offer (Chào hàng tự do)",
-    "title": "Câu 37: Free offer có ràng buộc trách nhiệm của người chào hàng, giá cả hàng hóa không được phép điều chỉnh sau khi đã gửi chào hàng, đúng hay sai?",
+    "title": "Free offer có ràng buộc trách nhiệm của người chào hàng, giá cả hàng hóa không được phép điều chỉnh sau khi đã gửi chào hàng, đúng hay sai?",
     "content": "Free offer có ràng buộc trách nhiệm của người chào hàng, giá cả hàng hóa không được phép điều chỉnh sau khi đã gửi chào hàng, đúng hay sai?",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Free Offer (Chào hàng tự do)",
@@ -952,7 +955,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ Tiếng Anh Thương mại Quốc tế",
-    "title": "Câu 38: Quotation là thuật ngữ tiếng Anh chỉ:",
+    "title": "Quotation là thuật ngữ tiếng Anh chỉ:",
     "content": "Quotation là thuật ngữ tiếng Anh chỉ:",
     "options": [
       "Báo giá",
@@ -978,7 +981,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 39: Theo Công ước Viên 1980, chào hàng cố định có hiệu lực khi:",
+    "title": "Theo Công ước Viên 1980, chào hàng cố định có hiệu lực khi:",
     "content": "Theo Công ước Viên 1980, chào hàng cố định có hiệu lực khi:",
     "options": [
       "Người chào hàng gửi chào hàng đi",
@@ -1004,7 +1007,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15(2) & Điều 16(1) Công ước Viên 1980 (CISG)",
-    "title": "Câu 40: Theo Công ước Viên 1980, một chào hàng cố định được thu hồi khi:",
+    "title": "Theo Công ước Viên 1980, một chào hàng cố định được thu hồi khi:",
     "content": "Theo Công ước Viên 1980, một chào hàng cố định được thu hồi khi:",
     "options": [
       "Hủy bỏ nếu thông báo hủy bỏ đến trước hoặc cùng lúc với chào hàng",
@@ -1030,7 +1033,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại chào hàng",
-    "title": "Câu 41: Là việc chào bán một lô hàng nhất định, trong đó nêu rõ thời gian mà người chào hàng bị ràng buộc trách nhiệm vào lời đề nghị của mình. Trong thời gian hiệu lực, nếu người mua chấp nhận hoàn toàn lời chào hàng đó thì hợp đồng coi như được ký kết.",
+    "title": "Là việc chào bán một lô hàng nhất định, trong đó nêu rõ thời gian mà người chào hàng bị ràng buộc trách nhiệm vào lời đề nghị của mình. Trong thời gian hiệu lực, nếu người mua chấp nhận hoàn toàn lời chào hàng đó thì hợp đồng coi như được ký kết.",
     "content": "Là việc chào bán một lô hàng nhất định, trong đó nêu rõ thời gian mà người chào hàng bị ràng buộc trách nhiệm vào lời đề nghị của mình. Trong thời gian hiệu lực, nếu người mua chấp nhận hoàn toàn lời chào hàng đó thì hợp đồng coi như được ký kết.",
     "options": [
       "Chào hàng tự do",
@@ -1056,7 +1059,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Thư hỏi hàng (Inquiry)",
-    "title": "Câu 42: Khi hỏi hàng chỉ (yêu cầu) một trong những nội dung sau:",
+    "title": "Khi hỏi hàng chỉ (yêu cầu) một trong những nội dung sau:",
     "content": "Khi hỏi hàng chỉ (yêu cầu) một trong những nội dung sau:",
     "options": [
       "Tất cả đều sai",
@@ -1082,7 +1085,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 43: Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Người lao động hoặc chủ sử dụng lao động:",
+    "title": "Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Người lao động hoặc chủ sử dụng lao động:",
     "content": "Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Người lao động hoặc chủ sử dụng lao động:",
     "options": [
       "Báo cáo Sở Lao động Thương binh và Xã hội tại nơi cư trú",
@@ -1108,7 +1111,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Hoàn giá (Counter-offer)",
-    "title": "Câu 44: Câu nào không đúng với Hoàn giá:",
+    "title": "Câu nào không đúng với Hoàn giá:",
     "content": "Câu nào không đúng với Hoàn giá:",
     "options": [
       "Bước Hoàn giá có thể không có",
@@ -1134,7 +1137,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Xuất khẩu lao động",
-    "title": "Câu 45: Trong các hình thức xuất khẩu lao động ra nước ngoài, hình thức nào sau đây phổ biến nhất hiện nay?",
+    "title": "Trong các hình thức xuất khẩu lao động ra nước ngoài, hình thức nào sau đây phổ biến nhất hiện nay?",
     "content": "Trong các hình thức xuất khẩu lao động ra nước ngoài, hình thức nào sau đây phổ biến nhất hiện nay?",
     "options": [
       "XKLĐ trực tiếp theo các yêu cầu của công ty nước ngoài thông qua hợp đồng cung ứng lao động",
@@ -1160,7 +1163,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động VN đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 46: Tổ chức xuất khẩu lao động có nghĩa vụ nào sau đây?",
+    "title": "Tổ chức xuất khẩu lao động có nghĩa vụ nào sau đây?",
     "content": "Tổ chức xuất khẩu lao động có nghĩa vụ nào sau đây?",
     "options": [
       "Thu phí, tổ chức bồi dưỡng kiến thức cần thiết, dạy nghề, bổ túc tay nghề, ngoại ngữ cho người lao động trước khi đi làm việc ở nước ngoài.",
@@ -1186,7 +1189,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Thâm nhập thị trường quốc tế",
-    "title": "Câu 47: Khi công ty Vinamilk xét thấy có những lợi thế về kinh tế, xã hội, tự nhiên khi so sánh với các điều kiện đó ở Việt Nam; tự mình không đủ vốn để khai thác lợi thế đó; xét thấy có nhiều rủi ro hơn. Với những đặc điểm đó phù hợp nhất là việc Vinamilk nên:",
+    "title": "Khi công ty Vinamilk xét thấy có những lợi thế về kinh tế, xã hội, tự nhiên khi so sánh với các điều kiện đó ở Việt Nam; tự mình không đủ vốn để khai thác lợi thế đó; xét thấy có nhiều rủi ro hơn. Với những đặc điểm đó phù hợp nhất là việc Vinamilk nên:",
     "content": "Khi công ty Vinamilk xét thấy có những lợi thế về kinh tế, xã hội, tự nhiên khi so sánh với các điều kiện đó ở Việt Nam; tự mình không đủ vốn để khai thác lợi thế đó; xét thấy có nhiều rủi ro hơn. Với những đặc điểm đó phù hợp nhất là việc Vinamilk nên:",
     "options": [
       "Thành lập công ty con ở nước ngoài",
@@ -1212,7 +1215,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ GDTMQT — Chào hàng tự do",
-    "title": "Câu 48: Trong thư chào hàng có ghi dòng chữ “Offer without engagement”, đó là:",
+    "title": "Trong thư chào hàng có ghi dòng chữ “Offer without engagement”, đó là:",
     "content": "Trong thư chào hàng có ghi dòng chữ “Offer without engagement”, đó là:",
     "options": [
       "Chào hàng cố định",
@@ -1238,7 +1241,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Thương mại Việt Nam 2005 — Chủ thể GDTMQT",
-    "title": "Câu 49: Chủ thể nào sau đây không phải là chủ thể của Giao dịch thương mại quốc tế?",
+    "title": "Chủ thể nào sau đây không phải là chủ thể của Giao dịch thương mại quốc tế?",
     "content": "Chủ thể nào sau đây không phải là chủ thể của Giao dịch thương mại quốc tế?",
     "options": [
       "Việt Nam và Trường Đại học Kinh tế - Luật",
@@ -1264,7 +1267,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại chào hàng",
-    "title": "Câu 50: Công ty A sử dụng các công cụ tìm kiếm người mua hàng hóa tiềm năng là công ty B, sau đó công ty A gửi chào hàng đến Công ty B và trong chào hàng có cố định giá bán và khối lượng bán. Trường hợp này công ty A sử dụng chào hàng gì?",
+    "title": "Công ty A sử dụng các công cụ tìm kiếm người mua hàng hóa tiềm năng là công ty B, sau đó công ty A gửi chào hàng đến Công ty B và trong chào hàng có cố định giá bán và khối lượng bán. Trường hợp này công ty A sử dụng chào hàng gì?",
     "content": "Công ty A sử dụng các công cụ tìm kiếm người mua hàng hóa tiềm năng là công ty B, sau đó công ty A gửi chào hàng đến Công ty B và trong chào hàng có cố định giá bán và khối lượng bán. Trường hợp này công ty A sử dụng chào hàng gì?",
     "options": [
       "Chào hàng tự do",
@@ -1290,7 +1293,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động VN đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 51: ........... là sự thỏa thuận bằng văn bản giữa doanh nghiệp xuất khẩu lao động với bên nước ngoài về điều kiện, nghĩa vụ của các bên trong tiếp nhận người lao động đi làm việc ở nước ngoài.",
+    "title": "........... là sự thỏa thuận bằng văn bản giữa doanh nghiệp xuất khẩu lao động với bên nước ngoài về điều kiện, nghĩa vụ của các bên trong tiếp nhận người lao động đi làm việc ở nước ngoài.",
     "content": "........... là sự thỏa thuận bằng văn bản giữa doanh nghiệp xuất khẩu lao động với bên nước ngoài về điều kiện, nghĩa vụ của các bên trong tiếp nhận người lao động đi làm việc ở nước ngoài.",
     "options": [
       "Hợp đồng cung ứng lao động",
@@ -1316,7 +1319,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động VN đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 52: Để thực hiện 1 hợp đồng cung ứng lao động ra nước ngoài, doanh nghiệp XKLĐ cần phải thực hiện thủ tục hành chính nào sau đây?",
+    "title": "Để thực hiện 1 hợp đồng cung ứng lao động ra nước ngoài, doanh nghiệp XKLĐ cần phải thực hiện thủ tục hành chính nào sau đây?",
     "content": "Để thực hiện 1 hợp đồng cung ứng lao động ra nước ngoài, doanh nghiệp XKLĐ cần phải thực hiện thủ tục hành chính nào sau đây?",
     "options": [
       "Đăng ký từng hợp đồng cung ứng lao động ra nước ngoài tại Cục Quản lý lao động ngoài nước.",
@@ -1342,7 +1345,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 15 Khoản 2 CISG 1980 & Điều 389 BLDS 2015",
-    "title": "Câu 53: Chào hàng cố định có thể thu hồi nếu:",
+    "title": "Chào hàng cố định có thể thu hồi nếu:",
     "content": "Chào hàng cố định có thể thu hồi nếu:",
     "options": [
       "Người phát thư chào hàng gửi thông báo thu hồi đến tay người nhận chào hàng cùng lúc với chào hàng",
@@ -1368,7 +1371,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 18 Luật Thương mại Việt Nam 2005 — Văn phòng đại diện",
-    "title": "Câu 54: Vai trò của văn phòng đại diện tại nước ngoài của công ty xuất khẩu là:",
+    "title": "Vai trò của văn phòng đại diện tại nước ngoài của công ty xuất khẩu là:",
     "content": "Vai trò của văn phòng đại diện tại nước ngoài của công ty xuất khẩu là:",
     "options": [
       "Trực tiếp tiến hành các hoạt động kinh doanh tại thị trường nước ngoài; và tập trung hơn vào việc nghiên cứu thị trường, tìm ra phương pháp hiệu quả nhất để củng cố vị trí của doanh nghiệp tại thị trường nước ngoài đó.",
@@ -1394,7 +1397,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Điều 14–23 CISG 1980 & Giáo trình GDTMQT",
-    "title": "Câu 55: Trường hợp nào sau đây thì hợp đồng xem như đã được người bán và người mua ký kết:",
+    "title": "Trường hợp nào sau đây thì hợp đồng xem như đã được người bán và người mua ký kết:",
     "content": "Trường hợp nào sau đây thì hợp đồng xem như đã được người bán và người mua ký kết:",
     "options": [
       "Chào hàng tự do của người bán và chấp nhận hoàn toàn của người mua",
@@ -1420,7 +1423,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Khái quát GDTMQT",
-    "title": "Câu 56: Những trở ngại trong Giao dịch thương mại quốc tế đó là:",
+    "title": "Những trở ngại trong Giao dịch thương mại quốc tế đó là:",
     "content": "Những trở ngại trong Giao dịch thương mại quốc tế đó là:",
     "options": [
       "Mục tiêu tham gia Giao dịch thương mại quốc tế của các bên đồng nhất",
@@ -1446,7 +1449,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát GDTMQT & Giao dịch trực tiếp (Hỏi hàng, Chào hàng, Hoàn giá, Chấp nhận)",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động VN đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 57: Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Đó là hợp đồng xuất khẩu lao động nào sau đây?",
+    "title": "Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Đó là hợp đồng xuất khẩu lao động nào sau đây?",
     "content": "Người lao động trực tiếp ký kết hợp đồng lao động với các công ty đa quốc gia, các tổ chức quốc tế, các tổ chức phi chính phủ trong hoặc ngoài nước với địa điểm làm việc ở nước ngoài. Đó là hợp đồng xuất khẩu lao động nào sau đây?",
     "options": [
       "Hợp đồng đưa người lao động đi làm việc nước ngoài theo hình thức thực tập nâng cao tay nghề và Hợp đồng cung ứng lao động đều đúng",
@@ -1472,7 +1475,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại đại lý thương mại",
-    "title": "Câu 58: Đại lý hoạt động dưới danh nghĩa và chi phí của chính mình, thù lao được trả là chênh lệch giữa giá mua và giá bán. Đây là loại đại lý gì?",
+    "title": "Đại lý hoạt động dưới danh nghĩa và chi phí của chính mình, thù lao được trả là chênh lệch giữa giá mua và giá bán. Đây là loại đại lý gì?",
     "content": "Đại lý hoạt động dưới danh nghĩa và chi phí của chính mình, thù lao được trả là chênh lệch giữa giá mua và giá bán. Đây là loại đại lý gì?",
     "options": [
       "Đại lý hoa hồng",
@@ -1497,7 +1500,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 170 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 59: Nhận định nào đúng:",
+    "title": "Nhận định nào đúng:",
     "content": "Nhận định nào đúng:",
     "options": [
       "Bên giao đại lý là chủ sở hữu đối với hàng hóa đã giao cho bên đại lý",
@@ -1523,7 +1526,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "true_false",
     "lawReference": "Điều 150–151 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 60: Trung gian môi giới không tham gia ký kết nhưng có tham gia thực hiện hợp đồng.",
+    "title": "Trung gian môi giới không tham gia ký kết nhưng có tham gia thực hiện hợp đồng.",
     "content": "Trung gian môi giới không tham gia ký kết nhưng có tham gia thực hiện hợp đồng.",
     "correctBool": false,
     "legalGround": "Điều 150–151 Luật Thương mại Việt Nam 2005",
@@ -1542,7 +1545,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 170 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 61: Theo Luật Thương mại VN 2005, quyền sở hữu hàng hóa trong đại lý thương mại:",
+    "title": "Theo Luật Thương mại VN 2005, quyền sở hữu hàng hóa trong đại lý thương mại:",
     "content": "Theo Luật Thương mại VN 2005, quyền sở hữu hàng hóa trong đại lý thương mại:",
     "options": [
       "Thuộc về bên giao đại lý",
@@ -1567,7 +1570,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại đại lý (Mandatary)",
-    "title": "Câu 62: Đại lý thụ ủy hoạt động với:",
+    "title": "Đại lý thụ ủy hoạt động với:",
     "content": "Đại lý thụ ủy hoạt động với:",
     "options": [
       "Danh nghĩa và chi phí của mình",
@@ -1592,7 +1595,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "true_false",
     "lawReference": "Điều 170 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 63: Theo Luật Thương mại Việt Nam 2005, đại lý thương mại có quyền sở hữu hàng hóa và tiền tệ của bên giao đại lý.",
+    "title": "Theo Luật Thương mại Việt Nam 2005, đại lý thương mại có quyền sở hữu hàng hóa và tiền tệ của bên giao đại lý.",
     "content": "Theo Luật Thương mại Việt Nam 2005, đại lý thương mại có quyền sở hữu hàng hóa và tiền tệ của bên giao đại lý.",
     "correctBool": false,
     "legalGround": "Điều 170 Luật Thương mại Việt Nam 2005",
@@ -1611,7 +1614,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 141 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 64: Loại hình đại lý thụ ủy có đặc điểm tương tự với hình thức trung gian thương mại nào theo Luật Thương mại Việt Nam 2005?",
+    "title": "Loại hình đại lý thụ ủy có đặc điểm tương tự với hình thức trung gian thương mại nào theo Luật Thương mại Việt Nam 2005?",
     "content": "Loại hình đại lý thụ ủy có đặc điểm tương tự với hình thức trung gian thương mại nào theo Luật Thương mại Việt Nam 2005?",
     "options": [
       "Đại diện cho thương nhân",
@@ -1637,7 +1640,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Khoản 11 Điều 3 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 65: Trung gian mua bán trên thị trường bao gồm:",
+    "title": "Trung gian mua bán trên thị trường bao gồm:",
     "content": "Trung gian mua bán trên thị trường bao gồm:",
     "options": [
       "Môi giới, đại lý",
@@ -1663,7 +1666,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Ưu nhược điểm của trung gian thương mại",
-    "title": "Câu 66: Đâu là nhược điểm của buôn bán trung gian?",
+    "title": "Đâu là nhược điểm của buôn bán trung gian?",
     "content": "Đâu là nhược điểm của buôn bán trung gian?",
     "options": [
       "Mất sự liên hệ trực tiếp với thị trường",
@@ -1689,7 +1692,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Nhập khẩu qua trung gian",
-    "title": "Câu 67: Đặc điểm chính của loại nhập khẩu thông qua trung gian là:",
+    "title": "Đặc điểm chính của loại nhập khẩu thông qua trung gian là:",
     "content": "Đặc điểm chính của loại nhập khẩu thông qua trung gian là:",
     "options": [
       "Lợi nhuận được chia sẻ giữa thương nhân kinh doanh dịch vụ trung gian thương mại và người ủy thác cho họ",
@@ -1715,7 +1718,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 150–153 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 68: Đâu là đặc điểm của hoạt động môi giới thương mại?",
+    "title": "Đâu là đặc điểm của hoạt động môi giới thương mại?",
     "content": "Đâu là đặc điểm của hoạt động môi giới thương mại?",
     "options": [
       "Hợp đồng môi giới phải tồn tại dưới dạng văn bản và có giá trị pháp lý tương đương",
@@ -1741,7 +1744,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 170 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 69: Theo Luật Thương mại 2005 của Việt Nam, quyền sở hữu hàng hóa trong đại lý thương mại:",
+    "title": "Theo Luật Thương mại 2005 của Việt Nam, quyền sở hữu hàng hóa trong đại lý thương mại:",
     "content": "Theo Luật Thương mại 2005 của Việt Nam, quyền sở hữu hàng hóa trong đại lý thương mại:",
     "options": [
       "Thuộc về bên giao đại lý",
@@ -1767,7 +1770,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đại lý thụ ủy",
-    "title": "Câu 70: Đại lý thụ ủy hoạt động với:",
+    "title": "Đại lý thụ ủy hoạt động với:",
     "content": "Đại lý thụ ủy hoạt động với:",
     "options": [
       "Danh nghĩa và chi phí của bên ủy thác",
@@ -1793,7 +1796,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại đại lý theo danh nghĩa & chi phí",
-    "title": "Câu 71: Đại lý nào thực hiện các công việc dưới danh nghĩa của người ủy thác còn chi phí của chính mình?",
+    "title": "Đại lý nào thực hiện các công việc dưới danh nghĩa của người ủy thác còn chi phí của chính mình?",
     "content": "Đại lý nào thực hiện các công việc dưới danh nghĩa của người ủy thác còn chi phí của chính mình?",
     "options": [
       "Đại lý thụ ủy",
@@ -1819,7 +1822,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đại lý kinh tiêu",
-    "title": "Câu 72: Đại lý nào thực hiện các công việc trên danh nghĩa và chi phí của chính mình?",
+    "title": "Đại lý nào thực hiện các công việc trên danh nghĩa và chi phí của chính mình?",
     "content": "Đại lý nào thực hiện các công việc trên danh nghĩa và chi phí của chính mình?",
     "options": [
       "Đại lý thụ ủy",
@@ -1845,7 +1848,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 166 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 73: Bản chất của hoạt động đại lý thương mại là:",
+    "title": "Bản chất của hoạt động đại lý thương mại là:",
     "content": "Bản chất của hoạt động đại lý thương mại là:",
     "options": [
       "Mua và bán lại hàng hóa",
@@ -1871,7 +1874,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua bán đối lưu (Countertrade)",
-    "title": "Câu 74: Đâu không phải đặc điểm của phương thức buôn bán đối lưu?",
+    "title": "Đâu không phải đặc điểm của phương thức buôn bán đối lưu?",
     "content": "Đâu không phải đặc điểm của phương thức buôn bán đối lưu?",
     "options": [
       "Hướng vào giá trị sử dụng",
@@ -1897,7 +1900,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua bán đối lưu (Countertrade)",
-    "title": "Câu 75: Đâu không phải đặc điểm của mua bán đối lưu?",
+    "title": "Đâu không phải đặc điểm của mua bán đối lưu?",
     "content": "Đâu không phải đặc điểm của mua bán đối lưu?",
     "options": [
       "Người bán cũng là người mua",
@@ -1923,7 +1926,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 141 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 76: ............. là việc một thương nhân nhận ủy nhiệm của thương nhân khác để thực hiện các hoạt động thương mại với danh nghĩa, theo sự chỉ dẫn của thương nhân đó và được hưởng thù lao về việc đó:",
+    "title": "............. là việc một thương nhân nhận ủy nhiệm của thương nhân khác để thực hiện các hoạt động thương mại với danh nghĩa, theo sự chỉ dẫn của thương nhân đó và được hưởng thù lao về việc đó:",
     "content": "............. là việc một thương nhân nhận ủy nhiệm của thương nhân khác để thực hiện các hoạt động thương mại với danh nghĩa, theo sự chỉ dẫn của thương nhân đó và được hưởng thù lao về việc đó:",
     "options": [
       "Xuất khẩu trung gian",
@@ -1949,7 +1952,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 155 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 77: Giao hàng hóa xuất khẩu hoặc nhận hàng hóa nhập khẩu thì nhà xuất khẩu/nhà nhập khẩu:",
+    "title": "Giao hàng hóa xuất khẩu hoặc nhận hàng hóa nhập khẩu thì nhà xuất khẩu/nhà nhập khẩu:",
     "content": "Giao hàng hóa xuất khẩu hoặc nhận hàng hóa nhập khẩu thì nhà xuất khẩu/nhà nhập khẩu:",
     "options": [
       "Tùy theo mặt hàng xuất khẩu, nhập khẩu mà bắt buộc hoặc không bắt buộc nhà xuất khẩu hoặc nhập khẩu phải làm",
@@ -1975,7 +1978,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Giao dịch qua trung gian thương mại (Môi giới, Đại lý, Ủy thác)",
     "type": "multiple_choice",
     "lawReference": "Điều 156 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 78: Tìm câu không đúng với các trung gian thương mại:",
+    "title": "Tìm câu không đúng với các trung gian thương mại:",
     "content": "Tìm câu không đúng với các trung gian thương mại:",
     "options": [
       "Bên nhận ủy thác thương mại có thể nhận ủy thác của nhiều bên ủy thác khác nhau",
@@ -2001,7 +2004,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 79: Câu nào sau đây là đúng?",
+    "title": "Câu nào sau đây là đúng?",
     "content": "Câu nào sau đây là đúng?",
     "options": [
       "Hoạt động mua bán hàng hóa quốc tế được thực hiện dưới các hình thức xuất khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập và đầu tư trực tiếp.",
@@ -2027,7 +2030,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Lưu ý áp dụng quy tắc DPU",
-    "title": "Câu 80: Một người mua theo điều kiện DPU Incoterms 2020 yêu cầu người bán dỡ hàng tại một địa điểm thiếu các cơ sở vật chất phù hợp. Người bán nên làm gì để tránh các rủi ro bổ sung, và điều kiện Incoterm thay thế nào có thể phù hợp hơn?",
+    "title": "Một người mua theo điều kiện DPU Incoterms 2020 yêu cầu người bán dỡ hàng tại một địa điểm thiếu các cơ sở vật chất phù hợp. Người bán nên làm gì để tránh các rủi ro bổ sung, và điều kiện Incoterm thay thế nào có thể phù hợp hơn?",
     "content": "Một người mua theo điều kiện DPU Incoterms 2020 yêu cầu người bán dỡ hàng tại một địa điểm thiếu các cơ sở vật chất phù hợp. Người bán nên làm gì để tránh các rủi ro bổ sung, và điều kiện Incoterm thay thế nào có thể phù hợp hơn?",
     "options": [
       "Tiếp tục với điều kiện Incoterm ban đầu nhưng sửa đổi hợp đồng mua bán hàng hóa.",
@@ -2053,7 +2056,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 27–30 Luật Thương mại 2005 — Phân biệt Chuyển tải & Chuyển khẩu/TNTX",
-    "title": "Câu 81: Một công ty Việt Nam và một công ty Hoa Kỳ ký hợp đồng mua bán cá basa. Hàng hóa được vận chuyển từ Việt Nam đến Singapore bằng tàu X, sau đó được chuyển sang tàu Y để vận chuyển đến Hoa Kỳ. Hình thức kinh doanh này được gọi là:",
+    "title": "Một công ty Việt Nam và một công ty Hoa Kỳ ký hợp đồng mua bán cá basa. Hàng hóa được vận chuyển từ Việt Nam đến Singapore bằng tàu X, sau đó được chuyển sang tàu Y để vận chuyển đến Hoa Kỳ. Hình thức kinh doanh này được gọi là:",
     "content": "Một công ty Việt Nam và một công ty Hoa Kỳ ký hợp đồng mua bán cá basa. Hàng hóa được vận chuyển từ Việt Nam đến Singapore bằng tàu X, sau đó được chuyển sang tàu Y để vận chuyển đến Hoa Kỳ. Hình thức kinh doanh này được gọi là:",
     "options": [
       "Chuyển khẩu",
@@ -2079,7 +2082,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Số lượng & Dung sai (Tolerance) trong HĐMBHHQT",
-    "title": "Câu 82: Hợp đồng mua bán mặt hàng phân bón. Số lượng là 10.000 MT ± 10% at buyer's option. Tại thời điểm giao hàng, giá thị trường của hàng hóa tăng so với giá hợp đồng. Hỏi người bán sẽ giao số lượng bao nhiêu?",
+    "title": "Hợp đồng mua bán mặt hàng phân bón. Số lượng là 10.000 MT ± 10% at buyer's option. Tại thời điểm giao hàng, giá thị trường của hàng hóa tăng so với giá hợp đồng. Hỏi người bán sẽ giao số lượng bao nhiêu?",
     "content": "Hợp đồng mua bán mặt hàng phân bón. Số lượng là 10.000 MT ± 10% at buyer's option. Tại thời điểm giao hàng, giá thị trường của hàng hóa tăng so với giá hợp đồng. Hỏi người bán sẽ giao số lượng bao nhiêu?",
     "options": [
       "Tùy người mua quy định",
@@ -2104,7 +2107,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 27–30 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 83: Doanh nghiệp Việt Nam và Hoa Kỳ ký hợp đồng mua bán mặt hàng cá basa. Hàng hóa được vận chuyển từ Việt Nam sang Singapore bằng con tàu X. Sau đó, hàng được đưa lên con tàu Y để vận chuyển sang Hoa Kỳ. Đây là hình thức kinh doanh:",
+    "title": "Doanh nghiệp Việt Nam và Hoa Kỳ ký hợp đồng mua bán mặt hàng cá basa. Hàng hóa được vận chuyển từ Việt Nam sang Singapore bằng con tàu X. Sau đó, hàng được đưa lên con tàu Y để vận chuyển sang Hoa Kỳ. Đây là hình thức kinh doanh:",
     "content": "Doanh nghiệp Việt Nam và Hoa Kỳ ký hợp đồng mua bán mặt hàng cá basa. Hàng hóa được vận chuyển từ Việt Nam sang Singapore bằng con tàu X. Sau đó, hàng được đưa lên con tàu Y để vận chuyển sang Hoa Kỳ. Đây là hình thức kinh doanh:",
     "options": [
       "Chuyển khẩu",
@@ -2130,7 +2133,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 (FCA) & Điều khoản Dung sai",
-    "title": "Câu 84: Hợp đồng mua bán quy định 350 USD/MT FCA Hai Phong Port Incoterms 2020. Số lượng là 20 MT ± 10% at seller's option. Người bán đã giao 19 MT. Trong quá trình vận chuyển, hàng hóa bị thiệt hại do tàu bị mất tích. Nhà nhập khẩu không nhận được hàng. Số tiền mà nhà nhập khẩu phải thanh toán cho người bán là:",
+    "title": "Hợp đồng mua bán quy định 350 USD/MT FCA Hai Phong Port Incoterms 2020. Số lượng là 20 MT ± 10% at seller's option. Người bán đã giao 19 MT. Trong quá trình vận chuyển, hàng hóa bị thiệt hại do tàu bị mất tích. Nhà nhập khẩu không nhận được hàng. Số tiền mà nhà nhập khẩu phải thanh toán cho người bán là:",
     "content": "Hợp đồng mua bán quy định 350 USD/MT FCA Hai Phong Port Incoterms 2020. Số lượng là 20 MT ± 10% at seller's option. Người bán đã giao 19 MT. Trong quá trình vận chuyển, hàng hóa bị thiệt hại do tàu bị mất tích. Nhà nhập khẩu không nhận được hàng. Số tiền mà nhà nhập khẩu phải thanh toán cho người bán là:",
     "options": [
       "6.650 USD",
@@ -2155,7 +2158,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Kinh doanh Tái xuất (Re-export)",
-    "title": "Câu 85: Trong kinh doanh tái xuất, người kinh doanh tái xuất có thể chế biến lại hàng hóa để thêm giá trị gia tăng cho hàng hóa.",
+    "title": "Trong kinh doanh tái xuất, người kinh doanh tái xuất có thể chế biến lại hàng hóa để thêm giá trị gia tăng cho hàng hóa.",
     "content": "Trong kinh doanh tái xuất, người kinh doanh tái xuất có thể chế biến lại hàng hóa để thêm giá trị gia tăng cho hàng hóa.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Kinh doanh Tái xuất (Re-export)",
@@ -2174,7 +2177,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Số lượng & Dung sai — At Seller's Option",
-    "title": "Câu 86: Một hợp đồng xuất khẩu cà phê điều khoản số lượng quy định \"Quantity: 3,000 MTS, more or less 10%, at seller's option\". Người bán giao 2.850 mét tấn, như vậy:",
+    "title": "Một hợp đồng xuất khẩu cà phê điều khoản số lượng quy định \"Quantity: 3,000 MTS, more or less 10%, at seller's option\". Người bán giao 2.850 mét tấn, như vậy:",
     "content": "Một hợp đồng xuất khẩu cà phê điều khoản số lượng quy định \"Quantity: 3,000 MTS, more or less 10%, at seller's option\". Người bán giao 2.850 mét tấn, như vậy:",
     "options": [
       "Trước khi giao hàng, người bán phải hỏi ý kiến người mua vì người mua được quyền chọn dung sai",
@@ -2200,7 +2203,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Các hình thức Mua bán đối lưu (Buy-back)",
-    "title": "Câu 87: Một bên giao dây chuyền sản xuất và cam kết với bên kia mua lại các sản phẩm do dây chuyền đó sản xuất ra, đây là hình thức giao dịch:",
+    "title": "Một bên giao dây chuyền sản xuất và cam kết với bên kia mua lại các sản phẩm do dây chuyền đó sản xuất ra, đây là hình thức giao dịch:",
     "content": "Một bên giao dây chuyền sản xuất và cam kết với bên kia mua lại các sản phẩm do dây chuyền đó sản xuất ra, đây là hình thức giao dịch:",
     "options": [
       "Mua đối lưu (Counter purchase)",
@@ -2226,7 +2229,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 29 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 88: Hàng hóa được vận chuyển từ nước A vào nước B, sau đó vận chuyển sang nước C. Hàng hóa có làm thủ tục nhập khẩu vào và xuất khẩu ra khỏi nước B. Đây là hình thức giao dịch:",
+    "title": "Hàng hóa được vận chuyển từ nước A vào nước B, sau đó vận chuyển sang nước C. Hàng hóa có làm thủ tục nhập khẩu vào và xuất khẩu ra khỏi nước B. Đây là hình thức giao dịch:",
     "content": "Hàng hóa được vận chuyển từ nước A vào nước B, sau đó vận chuyển sang nước C. Hàng hóa có làm thủ tục nhập khẩu vào và xuất khẩu ra khỏi nước B. Đây là hình thức giao dịch:",
     "options": [
       "Tạm nhập tái xuất",
@@ -2252,7 +2255,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 13 Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 89: Công ty A làm thủ tục nhập khẩu lô hàng máy đóng gói vào Việt Nam và chờ xuất cho đối tác ở nước ngoài. Vậy lô hàng này theo quy định được lưu lại tại Việt Nam bao lâu? (tạm nhập tái xuất)",
+    "title": "Công ty A làm thủ tục nhập khẩu lô hàng máy đóng gói vào Việt Nam và chờ xuất cho đối tác ở nước ngoài. Vậy lô hàng này theo quy định được lưu lại tại Việt Nam bao lâu? (tạm nhập tái xuất)",
     "content": "Công ty A làm thủ tục nhập khẩu lô hàng máy đóng gói vào Việt Nam và chờ xuất cho đối tác ở nước ngoài. Vậy lô hàng này theo quy định được lưu lại tại Việt Nam bao lâu? (tạm nhập tái xuất)",
     "options": [
       "Không quá 30 ngày kể từ ngày hoàn thành thủ tục nhập khẩu",
@@ -2278,7 +2281,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 61 Luật Hải quan 2014",
-    "title": "Câu 90: Đối với hình thức chuyển khẩu mà hàng hóa được vận chuyển đi qua lãnh thổ Việt Nam thì thời hạn tối đa lưu ở kho ngoại quan là:",
+    "title": "Đối với hình thức chuyển khẩu mà hàng hóa được vận chuyển đi qua lãnh thổ Việt Nam thì thời hạn tối đa lưu ở kho ngoại quan là:",
     "content": "Đối với hình thức chuyển khẩu mà hàng hóa được vận chuyển đi qua lãnh thổ Việt Nam thì thời hạn tối đa lưu ở kho ngoại quan là:",
     "options": [
       "3 tháng kể từ ngày đưa hàng vào kho",
@@ -2304,7 +2307,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Dung sai — At Buyer's Option",
-    "title": "Câu 91: Hợp đồng xuất khẩu gạo quy định \"Quantity: 500 MTS +/- 10% at the Buyer's option\". Lúc thực hiện hợp đồng, giá thị trường của hàng hóa đang giảm so với giá hợp đồng. Người bán giao bao nhiêu hàng để được lợi nhất?",
+    "title": "Hợp đồng xuất khẩu gạo quy định \"Quantity: 500 MTS +/- 10% at the Buyer's option\". Lúc thực hiện hợp đồng, giá thị trường của hàng hóa đang giảm so với giá hợp đồng. Người bán giao bao nhiêu hàng để được lợi nhất?",
     "content": "Hợp đồng xuất khẩu gạo quy định \"Quantity: 500 MTS +/- 10% at the Buyer's option\". Lúc thực hiện hợp đồng, giá thị trường của hàng hóa đang giảm so với giá hợp đồng. Người bán giao bao nhiêu hàng để được lợi nhất?",
     "options": [
       "500 MTS",
@@ -2330,7 +2333,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Nghiệp vụ Sở giao dịch hàng hóa",
-    "title": "Câu 92: Tại sở giao dịch hàng hóa, ông A ký hợp đồng bán 100 MTS cà phê với giá 500 USD/MT, giao hàng và thanh toán vào 3 tháng sau. Đây là nghiệp vụ:",
+    "title": "Tại sở giao dịch hàng hóa, ông A ký hợp đồng bán 100 MTS cà phê với giá 500 USD/MT, giao hàng và thanh toán vào 3 tháng sau. Đây là nghiệp vụ:",
     "content": "Tại sở giao dịch hàng hóa, ông A ký hợp đồng bán 100 MTS cà phê với giá 500 USD/MT, giao hàng và thanh toán vào 3 tháng sau. Đây là nghiệp vụ:",
     "options": [
       "Giao ngay",
@@ -2356,7 +2359,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua bán đối lưu (Offset)",
-    "title": "Câu 93: Nghiệp vụ một bên dùng hàng hóa hoặc dịch vụ để đổi lấy những ưu đãi hoặc ân huệ là nghiệp vụ gì?",
+    "title": "Nghiệp vụ một bên dùng hàng hóa hoặc dịch vụ để đổi lấy những ưu đãi hoặc ân huệ là nghiệp vụ gì?",
     "content": "Nghiệp vụ một bên dùng hàng hóa hoặc dịch vụ để đổi lấy những ưu đãi hoặc ân huệ là nghiệp vụ gì?",
     "options": [
       "Hàng đổi hàng (Barter)",
@@ -2382,7 +2385,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 43 Nghị định 69/2018/NĐ-CP — Gia công chuyển tiếp",
-    "title": "Câu 94: Trường hợp nào sau đây được xem là gia công chuyển tiếp theo quy định của pháp luật Việt Nam:",
+    "title": "Trường hợp nào sau đây được xem là gia công chuyển tiếp theo quy định của pháp luật Việt Nam:",
     "content": "Trường hợp nào sau đây được xem là gia công chuyển tiếp theo quy định của pháp luật Việt Nam:",
     "options": [
       "Sản phẩm gia công của hợp đồng gia công này được sử dụng làm nguyên liệu gia công cho hợp đồng gia công khác tại Việt Nam",
@@ -2408,7 +2411,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Luật Thuế XNK 2016 & Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 95: Đâu là đặc điểm của kinh doanh tái xuất theo quy định của pháp luật Việt Nam:",
+    "title": "Đâu là đặc điểm của kinh doanh tái xuất theo quy định của pháp luật Việt Nam:",
     "content": "Đâu là đặc điểm của kinh doanh tái xuất theo quy định của pháp luật Việt Nam:",
     "options": [
       "Không nộp thuế khi tạm nhập và tái xuất",
@@ -2434,7 +2437,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Giao dịch bồi hoàn (Offset)",
-    "title": "Câu 96: Việt Nam mua máy bay của Hoa Kỳ với điều kiện một số linh kiện nhất định của máy bay này phải được cung cấp từ Việt Nam. Đây là hình thức giao dịch:",
+    "title": "Việt Nam mua máy bay của Hoa Kỳ với điều kiện một số linh kiện nhất định của máy bay này phải được cung cấp từ Việt Nam. Đây là hình thức giao dịch:",
     "content": "Việt Nam mua máy bay của Hoa Kỳ với điều kiện một số linh kiện nhất định của máy bay này phải được cung cấp từ Việt Nam. Đây là hình thức giao dịch:",
     "options": [
       "Mua đối lưu (Counter-purchase)",
@@ -2460,7 +2463,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Biện pháp bảo đảm trong Mua bán đối lưu",
-    "title": "Câu 97: Loại L/C được sử dụng trong mua bán đối lưu:",
+    "title": "Loại L/C được sử dụng trong mua bán đối lưu:",
     "content": "Loại L/C được sử dụng trong mua bán đối lưu:",
     "options": [
       "L/C giáp lưng",
@@ -2486,7 +2489,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặc điểm Mua bán đối lưu",
-    "title": "Câu 98: Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
+    "title": "Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
     "content": "Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
     "options": [
       "Người bán đồng thời là người mua",
@@ -2512,7 +2515,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 29 Luật Thương mại 2005 — Kinh doanh Tạm nhập tái xuất",
-    "title": "Câu 99: Tạm nhập tái xuất đúng thực nghĩa là giao dịch:",
+    "title": "Tạm nhập tái xuất đúng thực nghĩa là giao dịch:",
     "content": "Tạm nhập tái xuất đúng thực nghĩa là giao dịch:",
     "options": [
       "3 bên, 2 hợp đồng",
@@ -2538,7 +2541,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Điều 43 Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 100: Công ty Nhật Bản đặt hai công ty Việt Nam gia công, công ty thứ nhất làm phần thô, công ty thứ hai hoàn thiện sản phẩm. Đây được gọi là gia công chuyển tiếp.",
+    "title": "Công ty Nhật Bản đặt hai công ty Việt Nam gia công, công ty thứ nhất làm phần thô, công ty thứ hai hoàn thiện sản phẩm. Đây được gọi là gia công chuyển tiếp.",
     "content": "Công ty Nhật Bản đặt hai công ty Việt Nam gia công, công ty thứ nhất làm phần thô, công ty thứ hai hoàn thiện sản phẩm. Đây được gọi là gia công chuyển tiếp.",
     "correctBool": true,
     "legalGround": "Điều 43 Nghị định 69/2018/NĐ-CP",
@@ -2557,7 +2560,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Luật Đấu thầu Việt Nam — Phương thức 1 giai đoạn 2 túi hồ sơ",
-    "title": "Câu 101: Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
+    "title": "Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "content": "Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "options": [
       "Kỹ thuật",
@@ -2582,7 +2585,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Luật Đấu thầu Việt Nam — Nguyên tắc lựa chọn nhà thầu",
-    "title": "Câu 102: Trong giao dịch đấu thầu, bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất sẽ được lựa chọn.",
+    "title": "Trong giao dịch đấu thầu, bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất sẽ được lựa chọn.",
     "content": "Trong giao dịch đấu thầu, bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất sẽ được lựa chọn.",
     "correctBool": false,
     "legalGround": "Luật Đấu thầu Việt Nam — Nguyên tắc lựa chọn nhà thầu",
@@ -2601,7 +2604,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Sở giao dịch hàng hóa (Giao dịch kỳ hạn)",
-    "title": "Câu 103: Trong giao dịch kỳ hạn, người bán sẽ thiệt hại nếu trong tương lai giá thị trường giảm xuống so với thời điểm ký kết hợp đồng.",
+    "title": "Trong giao dịch kỳ hạn, người bán sẽ thiệt hại nếu trong tương lai giá thị trường giảm xuống so với thời điểm ký kết hợp đồng.",
     "content": "Trong giao dịch kỳ hạn, người bán sẽ thiệt hại nếu trong tương lai giá thị trường giảm xuống so với thời điểm ký kết hợp đồng.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Sở giao dịch hàng hóa (Giao dịch kỳ hạn)",
@@ -2620,7 +2623,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Nghiệp vụ Tự bảo hiểm (Hedging)",
-    "title": "Câu 104: Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
+    "title": "Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
     "content": "Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
     "options": [
       "Mua ngoài thị trường thực tế, Bán tại Sở giao dịch",
@@ -2646,7 +2649,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 105: Mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 bao gồm:",
+    "title": "Mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 bao gồm:",
     "content": "Mua bán hàng hóa quốc tế theo Luật Thương mại Việt Nam 2005 bao gồm:",
     "options": [
       "Chuyển cửa khẩu",
@@ -2672,7 +2675,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Kinh doanh Tái xuất",
-    "title": "Câu 106: Trong kinh doanh tái xuất, hàng hóa không được trải qua quá trình gia công chế biến thêm nào.",
+    "title": "Trong kinh doanh tái xuất, hàng hóa không được trải qua quá trình gia công chế biến thêm nào.",
     "content": "Trong kinh doanh tái xuất, hàng hóa không được trải qua quá trình gia công chế biến thêm nào.",
     "correctBool": true,
     "legalGround": "Giáo trình GDTMQT — Kinh doanh Tái xuất",
@@ -2691,7 +2694,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Đấu giá quốc tế",
-    "title": "Câu 107: Giao dịch đấu giá thường tiến hành với hàng hóa hữu hình.",
+    "title": "Giao dịch đấu giá thường tiến hành với hàng hóa hữu hình.",
     "content": "Giao dịch đấu giá thường tiến hành với hàng hóa hữu hình.",
     "correctBool": true,
     "legalGround": "Giáo trình GDTMQT — Đấu giá quốc tế",
@@ -2710,7 +2713,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Thanh toán trong Gia công quốc tế",
-    "title": "Câu 108: Trong gia công quốc tế, Master L/C và Baby L/C có đặc điểm gì?",
+    "title": "Trong gia công quốc tế, Master L/C và Baby L/C có đặc điểm gì?",
     "content": "Trong gia công quốc tế, Master L/C và Baby L/C có đặc điểm gì?",
     "options": [
       "Giá trị của Master L/C nhỏ hơn Baby L/C",
@@ -2736,7 +2739,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặc điểm Mua bán đối lưu",
-    "title": "Câu 109: Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
+    "title": "Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
     "content": "Đặc điểm nào sau đây không chính xác khi nói về mua bán đối lưu?",
     "options": [
       "Người bán đồng thời là người mua",
@@ -2762,7 +2765,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 30 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 110: Chuyển khẩu hàng hóa là giao dịch được tiến hành giữa:",
+    "title": "Chuyển khẩu hàng hóa là giao dịch được tiến hành giữa:",
     "content": "Chuyển khẩu hàng hóa là giao dịch được tiến hành giữa:",
     "options": [
       "3 bên, 2 hợp đồng",
@@ -2788,7 +2791,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Điều 43 Nghị định 69/2018/NĐ-CP — Gia công chuyển tiếp vs Thuê gia công lại",
-    "title": "Câu 111: Công ty A ở Nhật Bản đặt công ty B ở Việt Nam gia công, công ty B lại thuê công ty C cũng ở Việt Nam gia công 1/3 số nguyên vật liệu được A giao. Đây là gia công chuyển tiếp.",
+    "title": "Công ty A ở Nhật Bản đặt công ty B ở Việt Nam gia công, công ty B lại thuê công ty C cũng ở Việt Nam gia công 1/3 số nguyên vật liệu được A giao. Đây là gia công chuyển tiếp.",
     "content": "Công ty A ở Nhật Bản đặt công ty B ở Việt Nam gia công, công ty B lại thuê công ty C cũng ở Việt Nam gia công 1/3 số nguyên vật liệu được A giao. Đây là gia công chuyển tiếp.",
     "correctBool": false,
     "legalGround": "Điều 43 Nghị định 69/2018/NĐ-CP — Gia công chuyển tiếp vs Thuê gia công lại",
@@ -2807,7 +2810,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Luật Đấu thầu Việt Nam — Đấu thầu 1 giai đoạn 2 túi hồ sơ",
-    "title": "Câu 112: Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
+    "title": "Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "content": "Trong đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "options": [
       "Kỹ thuật",
@@ -2832,7 +2835,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Giao dịch Đấu thầu",
-    "title": "Câu 113: Trong giao dịch đấu thầu, thị trường thuộc về phía người mua, cho nên người mua sẽ chọn người bán ra giá thấp nhất.",
+    "title": "Trong giao dịch đấu thầu, thị trường thuộc về phía người mua, cho nên người mua sẽ chọn người bán ra giá thấp nhất.",
     "content": "Trong giao dịch đấu thầu, thị trường thuộc về phía người mua, cho nên người mua sẽ chọn người bán ra giá thấp nhất.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Giao dịch Đấu thầu",
@@ -2851,7 +2854,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Giao dịch kỳ hạn tại Sở giao dịch",
-    "title": "Câu 114: Trong giao dịch kỳ hạn, nếu như người bán ký hợp đồng với mức giá 400; tới thời điểm thực hiện hợp đồng, giá thị trường tăng lên 500. Khi đó:",
+    "title": "Trong giao dịch kỳ hạn, nếu như người bán ký hợp đồng với mức giá 400; tới thời điểm thực hiện hợp đồng, giá thị trường tăng lên 500. Khi đó:",
     "content": "Trong giao dịch kỳ hạn, nếu như người bán ký hợp đồng với mức giá 400; tới thời điểm thực hiện hợp đồng, giá thị trường tăng lên 500. Khi đó:",
     "options": [
       "Người bán sẽ thu được 100",
@@ -2875,7 +2878,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Nghiệp vụ Tự bảo hiểm (Hedging)",
-    "title": "Câu 115: Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
+    "title": "Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
     "content": "Nghiệp vụ tự bảo hiểm được tiến hành bằng cách kết hợp:",
     "options": [
       "Mua ngoài thị trường thực tế, Bán tại Sở giao dịch",
@@ -2901,7 +2904,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Luật Đấu thầu — 1 giai đoạn 2 túi hồ sơ",
-    "title": "Câu 116: Khi tiến hành đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
+    "title": "Khi tiến hành đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "content": "Khi tiến hành đấu thầu 1 giai đoạn, 2 túi hồ sơ, đề xuất nào sẽ được xem xét trước?",
     "options": [
       "Kỹ thuật",
@@ -2926,7 +2929,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Đấu giá quốc tế",
-    "title": "Câu 117: Đấu giá là phương thức giao dịch đặc biệt, theo đó bên tổ chức đấu giá sẽ lựa chọn người mua nào trả mức giá cao nhất.",
+    "title": "Đấu giá là phương thức giao dịch đặc biệt, theo đó bên tổ chức đấu giá sẽ lựa chọn người mua nào trả mức giá cao nhất.",
     "content": "Đấu giá là phương thức giao dịch đặc biệt, theo đó bên tổ chức đấu giá sẽ lựa chọn người mua nào trả mức giá cao nhất.",
     "correctBool": true,
     "legalGround": "Giáo trình GDTMQT — Đấu giá quốc tế",
@@ -2945,7 +2948,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Tự bảo hiểm (Hedging)",
-    "title": "Câu 118: Để thực hiện nghiệp vụ tự bảo hiểm, thương nhân sẽ tiến hành bán ra tại Sở giao dịch và mua vào ngoài thị trường thực tế hoặc ngược lại.",
+    "title": "Để thực hiện nghiệp vụ tự bảo hiểm, thương nhân sẽ tiến hành bán ra tại Sở giao dịch và mua vào ngoài thị trường thực tế hoặc ngược lại.",
     "content": "Để thực hiện nghiệp vụ tự bảo hiểm, thương nhân sẽ tiến hành bán ra tại Sở giao dịch và mua vào ngoài thị trường thực tế hoặc ngược lại.",
     "correctBool": true,
     "legalGround": "Giáo trình GDTMQT — Tự bảo hiểm (Hedging)",
@@ -2964,7 +2967,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Bảo đảm thực hiện HĐ Mua bán đối lưu",
-    "title": "Câu 119: Loại L/C được sử dụng trong mua bán đối lưu (countertrade) là:",
+    "title": "Loại L/C được sử dụng trong mua bán đối lưu (countertrade) là:",
     "content": "Loại L/C được sử dụng trong mua bán đối lưu (countertrade) là:",
     "options": [
       "L/C tuần hoàn (Revolving L/C)",
@@ -2990,7 +2993,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Sở giao dịch hàng hóa (Bull vs Bear)",
-    "title": "Câu 120: Người bán trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
+    "title": "Người bán trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
     "content": "Người bán trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Sở giao dịch hàng hóa (Bull vs Bear)",
@@ -3009,7 +3012,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại Mua bán đối lưu",
-    "title": "Câu 121: Công ty A ở Nhật bán cho công ty B ở Thái Lan một số xe máy và cam kết mua lại một số nông sản do công ty B cung cấp. Đây là hình thức nào trong mua bán đối lưu?",
+    "title": "Công ty A ở Nhật bán cho công ty B ở Thái Lan một số xe máy và cam kết mua lại một số nông sản do công ty B cung cấp. Đây là hình thức nào trong mua bán đối lưu?",
     "content": "Công ty A ở Nhật bán cho công ty B ở Thái Lan một số xe máy và cam kết mua lại một số nông sản do công ty B cung cấp. Đây là hình thức nào trong mua bán đối lưu?",
     "options": [
       "Bồi hoàn",
@@ -3035,7 +3038,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại Đấu giá",
-    "title": "Câu 122: Đấu giá hoa Hà Lan là hình thức đấu giá:",
+    "title": "Đấu giá hoa Hà Lan là hình thức đấu giá:",
     "content": "Đấu giá hoa Hà Lan là hình thức đấu giá:",
     "options": [
       "Thương nghiệp",
@@ -3060,7 +3063,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Đấu thầu quốc tế",
-    "title": "Câu 123: Đấu thầu là phương thức giao dịch đặc biệt, trong đó bên mời thầu sẽ lựa chọn bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất.",
+    "title": "Đấu thầu là phương thức giao dịch đặc biệt, trong đó bên mời thầu sẽ lựa chọn bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất.",
     "content": "Đấu thầu là phương thức giao dịch đặc biệt, trong đó bên mời thầu sẽ lựa chọn bên dự thầu nào cung cấp hàng hóa/dịch vụ với mức giá thấp nhất.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Đấu thầu quốc tế",
@@ -3079,7 +3082,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Mục đích nghiệp vụ Tự bảo hiểm (Hedging)",
-    "title": "Câu 124: Nghiệp vụ tự bảo hiểm giúp cho thương nhân hưởng lợi từ sự biến động giá.",
+    "title": "Nghiệp vụ tự bảo hiểm giúp cho thương nhân hưởng lợi từ sự biến động giá.",
     "content": "Nghiệp vụ tự bảo hiểm giúp cho thương nhân hưởng lợi từ sự biến động giá.",
     "correctBool": false,
     "legalGround": "Giáo trình GDTMQT — Mục đích nghiệp vụ Tự bảo hiểm (Hedging)",
@@ -3098,7 +3101,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Điều 43 Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 125: Công ty A tại Nhật Bản đặt gia công tại công ty B ở VN. Do khối lượng công việc lớn nên công ty B thuê công ty C gia công 1/2 số nguyên vật liệu được giao. Đây là hình thức gia công chuyển tiếp.",
+    "title": "Công ty A tại Nhật Bản đặt gia công tại công ty B ở VN. Do khối lượng công việc lớn nên công ty B thuê công ty C gia công 1/2 số nguyên vật liệu được giao. Đây là hình thức gia công chuyển tiếp.",
     "content": "Công ty A tại Nhật Bản đặt gia công tại công ty B ở VN. Do khối lượng công việc lớn nên công ty B thuê công ty C gia công 1/2 số nguyên vật liệu được giao. Đây là hình thức gia công chuyển tiếp.",
     "correctBool": false,
     "legalGround": "Điều 43 Nghị định 69/2018/NĐ-CP",
@@ -3117,7 +3120,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Thanh toán trong Kinh doanh tái xuất",
-    "title": "Câu 126: Trong kinh doanh tái xuất (re-exportation), loại L/C được sử dụng là:",
+    "title": "Trong kinh doanh tái xuất (re-exportation), loại L/C được sử dụng là:",
     "content": "Trong kinh doanh tái xuất (re-exportation), loại L/C được sử dụng là:",
     "options": [
       "L/C tuần hoàn",
@@ -3143,7 +3146,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "true_false",
     "lawReference": "Giáo trình GDTMQT — Sở giao dịch hàng hóa",
-    "title": "Câu 127: Người mua trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
+    "title": "Người mua trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
     "content": "Người mua trong giao dịch kỳ hạn tại Sở giao dịch hàng hóa là người đầu cơ giá lên.",
     "correctBool": true,
     "legalGround": "Giáo trình GDTMQT — Sở giao dịch hàng hóa",
@@ -3162,7 +3165,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Các hình thức Mua bán đối lưu",
-    "title": "Câu 128: Công ty A ở Việt Nam bán cho công ty B ở Lào một số máy móc thiết bị chế biến gỗ và cam kết mua lại toàn bộ sản phẩm đồ gỗ do công ty B chế tạo ra từ số máy móc trên. Đây là hình thức nào trong mua bán đối lưu?",
+    "title": "Công ty A ở Việt Nam bán cho công ty B ở Lào một số máy móc thiết bị chế biến gỗ và cam kết mua lại toàn bộ sản phẩm đồ gỗ do công ty B chế tạo ra từ số máy móc trên. Đây là hình thức nào trong mua bán đối lưu?",
     "content": "Công ty A ở Việt Nam bán cho công ty B ở Lào một số máy móc thiết bị chế biến gỗ và cam kết mua lại toàn bộ sản phẩm đồ gỗ do công ty B chế tạo ra từ số máy móc trên. Đây là hình thức nào trong mua bán đối lưu?",
     "options": [
       "Bồi hoàn (Offset)",
@@ -3188,7 +3191,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua bán đối lưu",
-    "title": "Câu 129: Mua bán đối lưu tập trung vào ... của hàng hóa:",
+    "title": "Mua bán đối lưu tập trung vào ... của hàng hóa:",
     "content": "Mua bán đối lưu tập trung vào ... của hàng hóa:",
     "options": [
       "Giá trị trao đổi",
@@ -3214,7 +3217,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Các hình thức Mua bán đối lưu",
-    "title": "Câu 130: Đâu không phải hình thức của buôn bán đối lưu?",
+    "title": "Đâu không phải hình thức của buôn bán đối lưu?",
     "content": "Đâu không phải hình thức của buôn bán đối lưu?",
     "options": [
       "Đổi hàng, bồi hoàn",
@@ -3240,7 +3243,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua bán đối lưu",
-    "title": "Câu 131: Mua bán đối lưu sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
+    "title": "Mua bán đối lưu sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
     "content": "Mua bán đối lưu sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
     "options": [
       "L/C giáp lưng (Back-to-back L/C)",
@@ -3266,7 +3269,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Mua đối ứng (Counter-purchase)",
-    "title": "Câu 132: Việc mua bán hàng hóa hay dịch vụ từ quốc gia này với cam kết sẽ mua lại hàng hóa cụ thể từ quốc gia đó là loại hình buôn bán đối lưu nào?",
+    "title": "Việc mua bán hàng hóa hay dịch vụ từ quốc gia này với cam kết sẽ mua lại hàng hóa cụ thể từ quốc gia đó là loại hình buôn bán đối lưu nào?",
     "content": "Việc mua bán hàng hóa hay dịch vụ từ quốc gia này với cam kết sẽ mua lại hàng hóa cụ thể từ quốc gia đó là loại hình buôn bán đối lưu nào?",
     "options": [
       "Hàng đổi hàng",
@@ -3292,7 +3295,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Giao dịch chuyển nợ (Switch trading)",
-    "title": "Câu 133: Bên nhận hàng chuyển khoản nợ tiền hàng về cho bên thứ ba để bên này trả tiền là loại hình buôn bán đối lưu nào?",
+    "title": "Bên nhận hàng chuyển khoản nợ tiền hàng về cho bên thứ ba để bên này trả tiền là loại hình buôn bán đối lưu nào?",
     "content": "Bên nhận hàng chuyển khoản nợ tiền hàng về cho bên thứ ba để bên này trả tiền là loại hình buôn bán đối lưu nào?",
     "options": [
       "Bù trừ",
@@ -3318,7 +3321,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Các phương thức giao dịch đặc biệt",
-    "title": "Câu 134: Đâu là phương thức giao dịch đặc biệt?",
+    "title": "Đâu là phương thức giao dịch đặc biệt?",
     "content": "Đâu là phương thức giao dịch đặc biệt?",
     "options": [
       "Đấu thầu, đấu giá",
@@ -3344,7 +3347,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Nguyên tắc Đấu giá quốc tế",
-    "title": "Câu 135: Người mua trong đấu giá quốc tế không có quyền:",
+    "title": "Người mua trong đấu giá quốc tế không có quyền:",
     "content": "Người mua trong đấu giá quốc tế không có quyền:",
     "options": [
       "Cạnh tranh về giá",
@@ -3370,7 +3373,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Quy trình Đấu giá quốc tế",
-    "title": "Câu 136: Đây là bước quan trọng nhất trong quy trình đấu giá:",
+    "title": "Đây là bước quan trọng nhất trong quy trình đấu giá:",
     "content": "Đây là bước quan trọng nhất trong quy trình đấu giá:",
     "options": [
       "Chuẩn bị đấu giá",
@@ -3396,7 +3399,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân biệt Đấu giá & Đấu thầu",
-    "title": "Câu 137: Phương thức đấu giá không nhằm mục đích:",
+    "title": "Phương thức đấu giá không nhằm mục đích:",
     "content": "Phương thức đấu giá không nhằm mục đích:",
     "options": [
       "Thanh lý vật vô thừa nhận",
@@ -3422,7 +3425,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Lợi ích của Gia công quốc tế",
-    "title": "Câu 138: Trong gia công quốc tế, bên đặt gia công:",
+    "title": "Trong gia công quốc tế, bên đặt gia công:",
     "content": "Trong gia công quốc tế, bên đặt gia công:",
     "options": [
       "Lợi dụng được giá rẻ về nguyên liệu phụ và nhân công",
@@ -3448,7 +3451,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 178–181 Luật Thương mại 2005 — Gia công thương mại",
-    "title": "Câu 139: Trong gia công quốc tế, quyền sở hữu hàng hóa:",
+    "title": "Trong gia công quốc tế, quyền sở hữu hàng hóa:",
     "content": "Trong gia công quốc tế, quyền sở hữu hàng hóa:",
     "options": [
       "Chuyển từ bên đặt gia công sang bên nhận gia công",
@@ -3474,7 +3477,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Bảo đảm thực hiện HĐ Gia công quốc tế",
-    "title": "Câu 140: Gia công quốc tế sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
+    "title": "Gia công quốc tế sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
     "content": "Gia công quốc tế sử dụng biện pháp nào dưới đây để đảm bảo thực hiện hợp đồng giữa các bên:",
     "options": [
       "L/C giáp lưng (Back-to-back L/C)",
@@ -3500,7 +3503,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặc điểm Đấu giá quốc tế",
-    "title": "Câu 141: Đấu giá quốc tế có những đặc điểm nào sau đây:",
+    "title": "Đấu giá quốc tế có những đặc điểm nào sau đây:",
     "content": "Đấu giá quốc tế có những đặc điểm nào sau đây:",
     "options": [
       "Hàng hóa có dấu hiệu đặc thù; việc mua bán được thực hiện tại một điểm cố định; điều kiện đấu giá do người bán quy định sẵn; hàng hóa đấu giá đã được xem trước; bán cho ai trả giá cao.",
@@ -3526,7 +3529,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Điều 29–30 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 142: Hợp đồng kinh doanh tái xuất là:",
+    "title": "Hợp đồng kinh doanh tái xuất là:",
     "content": "Hợp đồng kinh doanh tái xuất là:",
     "options": [
       "Một hợp đồng được ký kết giữa bên cung ứng hàng hóa (xuất khẩu) và bên kinh doanh tái xuất",
@@ -3552,7 +3555,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phân loại Đấu giá quốc tế",
-    "title": "Câu 143: Phương thức đấu giá quốc tế có lợi nhất cho người bán và được áp dụng nhiều nhất trên thế giới đó là:",
+    "title": "Phương thức đấu giá quốc tế có lợi nhất cho người bán và được áp dụng nhiều nhất trên thế giới đó là:",
     "content": "Phương thức đấu giá quốc tế có lợi nhất cho người bán và được áp dụng nhiều nhất trên thế giới đó là:",
     "options": [
       "Đấu giá xuống",
@@ -3578,7 +3581,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Giao dịch kỳ hạn tại Sở GDHH",
-    "title": "Câu 144: Giao dịch kỳ hạn tại sở giao dịch hàng hóa là:",
+    "title": "Giao dịch kỳ hạn tại sở giao dịch hàng hóa là:",
     "content": "Giao dịch kỳ hạn tại sở giao dịch hàng hóa là:",
     "options": [
       "Một giao dịch mà trong đó người mua có quyền mua quyền chọn mua và phải trả một khoản tiền nhất định để mua quyền chọn mua.",
@@ -3604,7 +3607,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Hàng hóa tại Sở giao dịch hàng hóa",
-    "title": "Câu 145: Hàng hóa là đậu tương, lúa mì, ngô, cao su, cà phê với chất lượng được tiêu chuẩn hóa, tiêu chuẩn hóa về khối lượng, phù hợp với phương thức mua bán:",
+    "title": "Hàng hóa là đậu tương, lúa mì, ngô, cao su, cà phê với chất lượng được tiêu chuẩn hóa, tiêu chuẩn hóa về khối lượng, phù hợp với phương thức mua bán:",
     "content": "Hàng hóa là đậu tương, lúa mì, ngô, cao su, cà phê với chất lượng được tiêu chuẩn hóa, tiêu chuẩn hóa về khối lượng, phù hợp với phương thức mua bán:",
     "options": [
       "Mua bán hàng hóa qua sở giao dịch hàng hóa quốc tế",
@@ -3630,7 +3633,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các phương thức giao dịch đặc biệt (Đối lưu, Tái xuất/Chuyển khẩu, Gia công, Đấu giá, Đấu thầu, Sở giao dịch hàng hóa)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Ưu điểm Gia công xuất khẩu",
-    "title": "Câu 146: Phương thức giao dịch này có những ưu điểm chính như: (i) thị trường tiêu thụ sẵn có, không phải bỏ chi phí cho hoạt động bán sản phẩm xuất khẩu; (ii) vốn đầu tư ít; (iii) giải quyết công ăn việc làm cho người lao động trong nước; (iv) học kinh nghiệm sản xuất. Đây là ưu điểm của phương thức giao dịch nào sau đây?",
+    "title": "Phương thức giao dịch này có những ưu điểm chính như: (i) thị trường tiêu thụ sẵn có, không phải bỏ chi phí cho hoạt động bán sản phẩm xuất khẩu; (ii) vốn đầu tư ít; (iii) giải quyết công ăn việc làm cho người lao động trong nước; (iv) học kinh nghiệm sản xuất. Đây là ưu điểm của phương thức giao dịch nào sau đây?",
     "content": "Phương thức giao dịch này có những ưu điểm chính như: (i) thị trường tiêu thụ sẵn có, không phải bỏ chi phí cho hoạt động bán sản phẩm xuất khẩu; (ii) vốn đầu tư ít; (iii) giải quyết công ăn việc làm cho người lao động trong nước; (iv) học kinh nghiệm sản xuất. Đây là ưu điểm của phương thức giao dịch nào sau đây?",
     "options": [
       "Mua bán qua trung gian",
@@ -3656,7 +3659,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 1 — Giao dịch trực tiếp (Slide tr. 9)",
-    "title": "Câu 147: Hỏi hàng (Inquiry): Nội dung chính của thư hỏi hàng gồm những gì? Hỏi hàng có sự ràng buộc về mặt pháp lý đối với người mua và người bán không?",
+    "title": "Hỏi hàng (Inquiry): Nội dung chính của thư hỏi hàng gồm những gì? Hỏi hàng có sự ràng buộc về mặt pháp lý đối với người mua và người bán không?",
     "content": "**Hỏi hàng (Inquiry):** Nội dung chính của thư hỏi hàng gồm những gì? Hỏi hàng có sự ràng buộc về mặt pháp lý đối với người mua và người bán không?",
     "legalGround": "Giáo trình GDTMQT Chương 1 — Giao dịch trực tiếp (Slide tr. 9)",
     "explanation": "Khẳng định hỏi hàng không tạo nghĩa vụ ràng buộc pháp lý cho cả hai bên.",
@@ -3680,7 +3683,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 18(1) CISG 1980; Điều 393(2) Bộ luật Dân sự 2015",
-    "title": "Câu 148: Hình thức chấp nhận chào hàng: Sự im lặng hoặc không hành động có được xem là chấp nhận chào hàng không? So sánh quy định tại Điều 18.1 CISG 1980 và Điều 391.2 Bộ luật Dân sự 2015.",
+    "title": "Hình thức chấp nhận chào hàng: Sự im lặng hoặc không hành động có được xem là chấp nhận chào hàng không? So sánh quy định tại Điều 18.1 CISG 1980 và Điều 391.2 Bộ luật Dân sự 2015.",
     "content": "**Hình thức chấp nhận chào hàng:** Sự im lặng hoặc không hành động có được xem là chấp nhận chào hàng không? So sánh quy định tại Điều 18.1 CISG 1980 và Điều 391.2 Bộ luật Dân sự 2015.",
     "legalGround": "Điều 18(1) CISG 1980; Điều 393(2) Bộ luật Dân sự 2015",
     "explanation": "Rút ra lưu ý thực tiễn: bên chào hàng không thể đơn phương ghi điều khoản \"sau X ngày không trả lời coi như đồng ý\".",
@@ -3704,7 +3707,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 150–154 Luật Thương mại 2005; pháp luật chuyên ngành",
-    "title": "Câu 149: Hợp đồng môi giới thương mại: Vì sao Luật Thương mại 2005 không quy định bắt buộc hình thức cụ thể đối với hợp đồng môi giới thương mại? Khi nào hợp đồng môi giới phải tuân thủ hình thức riêng theo pháp luật chuyên ngành?",
+    "title": "Hợp đồng môi giới thương mại: Vì sao Luật Thương mại 2005 không quy định bắt buộc hình thức cụ thể đối với hợp đồng môi giới thương mại? Khi nào hợp đồng môi giới phải tuân thủ hình thức riêng theo pháp luật chuyên ngành?",
     "content": "**Hợp đồng môi giới thương mại:** Vì sao Luật Thương mại 2005 không quy định bắt buộc hình thức cụ thể đối với hợp đồng môi giới thương mại? Khi nào hợp đồng môi giới phải tuân thủ hình thức riêng theo pháp luật chuyên ngành?",
     "legalGround": "Điều 150–154 Luật Thương mại 2005; pháp luật chuyên ngành",
     "explanation": "Trong thực tiễn TMQT vẫn nên lập hợp đồng môi giới bằng văn bản để làm căn cứ chứng minh quyền hưởng hoa hồng.",
@@ -3728,7 +3731,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 150–154 & Điều 166–177 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 150: Thảo luận — So sánh Đại lý thương mại và Môi giới thương mại: Phân tích điểm giống và khác nhau theo các tiêu chí: (a) Quyền chiếm hữu hàng hóa/dịch vụ (phân biệt với quyền sở hữu); (b) Thời hạn đại lý/môi giới; (c) Ký kết và thực hiện hợp đồng với khách hàng/bên được môi giới; (d) Hình thức hợp đồng; (e) Thù lao.",
+    "title": "Thảo luận — So sánh Đại lý thương mại và Môi giới thương mại: Phân tích điểm giống và khác nhau theo các tiêu chí: (a) Quyền chiếm hữu hàng hóa/dịch vụ (phân biệt với quyền sở hữu); (b) Thời hạn đại lý/môi giới; (c) Ký kết và thực hiện hợp đồng với khách hàng/bên được môi giới; (d) Hình thức hợp đồng; (e) Thù lao.",
     "content": "**Thảo luận — So sánh Đại lý thương mại và Môi giới thương mại:** Phân tích điểm giống và khác nhau theo các tiêu chí: (a) Quyền chiếm hữu hàng hóa/dịch vụ (phân biệt với quyền sở hữu); (b) Thời hạn đại lý/môi giới; (c) Ký kết và thực hiện hợp đồng với khách hàng/bên được môi giới; (d) Hình thức hợp đồng; (e) Thù lao.",
     "legalGround": "Điều 150–154 & Điều 166–177 Luật Thương mại Việt Nam 2005",
     "explanation": "Chốt bản chất: đại lý tham gia trực tiếp chuỗi phân phối lâu dài, môi giới chỉ làm cầu nối thông tin.",
@@ -3752,7 +3755,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 1 — Mua bán đối lưu (Slide tr. 51)",
-    "title": "Câu 151: Mua bán đối lưu (Counter-trade): Phân tích ưu điểm và nhược điểm của phương thức mua bán đối lưu đối với doanh nghiệp xuất nhập khẩu.",
+    "title": "Mua bán đối lưu (Counter-trade): Phân tích ưu điểm và nhược điểm của phương thức mua bán đối lưu đối với doanh nghiệp xuất nhập khẩu.",
     "content": "**Mua bán đối lưu (Counter-trade):** Phân tích ưu điểm và nhược điểm của phương thức mua bán đối lưu đối với doanh nghiệp xuất nhập khẩu.",
     "legalGround": "Giáo trình GDTMQT Chương 1 — Mua bán đối lưu (Slide tr. 51)",
     "explanation": "Khuyến nghị dùng L/C đối ứng (Reciprocal L/C) hoặc tài khoản bảo chứng để hạn chế rủi ro.",
@@ -3776,7 +3779,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 1 — Hàng đổi hàng (Slide tr. 54)",
-    "title": "Câu 152: Hàng đổi hàng (Barter): Phân biệt sự khác nhau giữa hàng đổi hàng cổ điển và hàng đổi hàng hiện đại. Đồng tiền đóng vai trò gì trong hàng đổi hàng hiện đại?",
+    "title": "Hàng đổi hàng (Barter): Phân biệt sự khác nhau giữa hàng đổi hàng cổ điển và hàng đổi hàng hiện đại. Đồng tiền đóng vai trò gì trong hàng đổi hàng hiện đại?",
     "content": "**Hàng đổi hàng (Barter):** Phân biệt sự khác nhau giữa hàng đổi hàng cổ điển và hàng đổi hàng hiện đại. Đồng tiền đóng vai trò gì trong hàng đổi hàng hiện đại?",
     "legalGround": "Giáo trình GDTMQT Chương 1 — Hàng đổi hàng (Slide tr. 54)",
     "explanation": "Tiền tệ trong hàng đổi hàng hiện đại chỉ tính toán, không thanh toán.",
@@ -3800,7 +3803,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Khoản 4 Điều 13 Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 153: Tạm nhập, tái xuất (Re-export): Theo quy định hiện hành tại Việt Nam (Nghị định 69/2018/NĐ-CP), hàng hóa tạm nhập tái xuất được lưu giữ tối đa 60 ngày và được gia hạn tối đa bao nhiêu lần, mỗi lần bao nhiêu ngày?",
+    "title": "Tạm nhập, tái xuất (Re-export): Theo quy định hiện hành tại Việt Nam (Nghị định 69/2018/NĐ-CP), hàng hóa tạm nhập tái xuất được lưu giữ tối đa 60 ngày và được gia hạn tối đa bao nhiêu lần, mỗi lần bao nhiêu ngày?",
     "content": "**Tạm nhập, tái xuất (Re-export):** Theo quy định hiện hành tại Việt Nam (Nghị định 69/2018/NĐ-CP), hàng hóa tạm nhập tái xuất được lưu giữ tối đa 60 ngày và được gia hạn tối đa bao nhiêu lần, mỗi lần bao nhiêu ngày?",
     "legalGround": "Khoản 4 Điều 13 Nghị định 69/2018/NĐ-CP",
     "explanation": "Tổng thời gian lưu giữ tối đa sau gia hạn là 120 ngày.",
@@ -3824,7 +3827,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 29 & Điều 178–184 Luật Thương mại 2005; Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 154: Gia công quốc tế: Phân biệt phương thức gia công quốc tế với phương thức tạm nhập, tái xuất.",
+    "title": "Gia công quốc tế: Phân biệt phương thức gia công quốc tế với phương thức tạm nhập, tái xuất.",
     "content": "**Gia công quốc tế:** Phân biệt phương thức gia công quốc tế với phương thức tạm nhập, tái xuất.",
     "legalGround": "Điều 29 & Điều 178–184 Luật Thương mại 2005; Nghị định 69/2018/NĐ-CP",
     "explanation": "Làm nổi bật ranh giới gia tăng giá trị sản xuất vs chênh lệch giá thương mại.",
@@ -3848,7 +3851,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 199, Điều 204, Điều 205 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 155: Đấu giá hàng hóa: Theo Điều 199 Luật Thương mại 2005, mức tối đa và chức năng của tiền đặt trước khi tham gia đấu giá là gì? Phân tích hệ quả pháp lý khi rút lại giá đã trả (Điều 204) và từ chối mua (Điều 205).",
+    "title": "Đấu giá hàng hóa: Theo Điều 199 Luật Thương mại 2005, mức tối đa và chức năng của tiền đặt trước khi tham gia đấu giá là gì? Phân tích hệ quả pháp lý khi rút lại giá đã trả (Điều 204) và từ chối mua (Điều 205).",
     "content": "**Đấu giá hàng hóa:** Theo Điều 199 Luật Thương mại 2005, mức tối đa và chức năng của tiền đặt trước khi tham gia đấu giá là gì? Phân tích hệ quả pháp lý khi rút lại giá đã trả (Điều 204) và từ chối mua (Điều 205).",
     "legalGround": "Điều 199, Điều 204, Điều 205 Luật Thương mại Việt Nam 2005",
     "explanation": "Khẳng định cơ chế bảo vệ tính nghiêm minh và quyền lợi người bán trong đấu giá.",
@@ -3872,7 +3875,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Điều 15 Luật Đấu thầu 2013 & Giáo trình GDTMQT (Slide tr. 90–91)",
-    "title": "Câu 156: Đấu thầu quốc tế: Phân biệt đấu thầu với đấu giá. Việt Nam có khuyến khích tổ chức đấu thầu quốc tế không (tham chiếu Điều 15 Luật Đấu thầu 2013)?",
+    "title": "Đấu thầu quốc tế: Phân biệt đấu thầu với đấu giá. Việt Nam có khuyến khích tổ chức đấu thầu quốc tế không (tham chiếu Điều 15 Luật Đấu thầu 2013)?",
     "content": "**Đấu thầu quốc tế:** Phân biệt đấu thầu với đấu giá. Việt Nam có khuyến khích tổ chức đấu thầu quốc tế không (tham chiếu Điều 15 Luật Đấu thầu 2013)?",
     "legalGround": "Điều 15 Luật Đấu thầu 2013 & Giáo trình GDTMQT (Slide tr. 90–91)",
     "explanation": "Ưu tiên bảo hộ và phát triển năng lực nhà thầu trong nước trước khi mở đấu thầu quốc tế.",
@@ -3896,7 +3899,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 1)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 1 — Sở giao dịch hàng hóa (Slide tr. 102–103)",
-    "title": "Câu 157: Bài tập minh họa Sở giao dịch hàng hóa (Giao dịch kỳ hạn & Tự bảo hiểm — Hedging):\nGiao dịch kỳ hạn: Ngày 1/10 ký hợp đồng kỳ hạn 1 tháng bán 10 MT hàng hóa X với giá 500 USD/MT. Đến ngày 30/10, giá hàng hóa X trên thị trường giảm xuống còn 400 USD/MT. Tính lãi/lỗ của người bán (Bear) và người mua (Bull).\nNghiệp vụ tự bảo hiểm (Hedging): Phân tích cơ chế phòng ngừa rủi ro biến động giá khi kết hợp giao dịch thực tế với giao dịch khống đối ứng tại Sở giao dịch hàng hóa.",
+    "title": "Bài tập minh họa Sở giao dịch hàng hóa (Giao dịch kỳ hạn & Tự bảo hiểm — Hedging):\nGiao dịch kỳ hạn: Ngày 1/10 ký hợp đồng kỳ hạn 1 tháng bán 10 MT hàng hóa X với giá 500 USD/MT. Đến ngày 30/10, giá hàng hóa X trên thị trường giảm xuống còn 400 USD/MT. Tính lãi/lỗ của người bán (Bear) và người mua (Bull).\nNghiệp vụ tự bảo hiểm (Hedging): Phân tích cơ chế phòng ngừa rủi ro biến động giá khi kết hợp giao dịch thực tế với giao dịch khống đối ứng tại Sở giao dịch hàng hóa.",
     "content": "**Bài tập minh họa Sở giao dịch hàng hóa (Giao dịch kỳ hạn & Tự bảo hiểm — Hedging):**\n* *Giao dịch kỳ hạn:* Ngày 1/10 ký hợp đồng kỳ hạn 1 tháng bán 10 MT hàng hóa X với giá 500 USD/MT. Đến ngày 30/10, giá hàng hóa X trên thị trường giảm xuống còn 400 USD/MT. Tính lãi/lỗ của người bán (Bear) và người mua (Bull).\n* *Nghiệp vụ tự bảo hiểm (Hedging):* Phân tích cơ chế phòng ngừa rủi ro biến động giá khi kết hợp giao dịch thực tế với giao dịch khống đối ứng tại Sở giao dịch hàng hóa.",
     "legalGround": "Giáo trình GDTMQT Chương 1 — Sở giao dịch hàng hóa (Slide tr. 102–103)",
     "explanation": "Hedging giúp phòng ngừa rủi ro biến động giá, không nhằm mục đích đầu cơ.",
@@ -3913,6 +3916,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
       "Slide bài giảng CH1 — Câu 11"
     ]
   },
+  ...GDTMQT_REVIEW_CH1_QUESTIONS,
   {
     "id": "q-gdtmqt-163",
     "chapterId": "ch2",
@@ -3920,7 +3924,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhóm quy tắc vận tải biển & thủy nội địa",
-    "title": "Câu 158: Những quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa.",
+    "title": "Những quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa.",
     "content": "Những quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa.",
     "options": [
       "FAS, CFR, CIF",
@@ -3946,7 +3950,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phạm vi điều chỉnh",
-    "title": "Câu 159: Các quy tắc Incoterms đề cập đến vấn đề nào sau đây?",
+    "title": "Các quy tắc Incoterms đề cập đến vấn đề nào sau đây?",
     "content": "Các quy tắc Incoterms đề cập đến vấn đề nào sau đây?",
     "options": [
       "Quyền sở hữu đối với hàng hóa được bán",
@@ -3972,7 +3976,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Nguyên tắc dẫn chiếu phiên bản",
-    "title": "Câu 160: Việc sử dụng các quy tắc Incoterms mà không ghi năm ngụ ý rằng phiên bản Incoterms mới nhất sẽ được ưu tiên áp dụng.",
+    "title": "Việc sử dụng các quy tắc Incoterms mà không ghi năm ngụ ý rằng phiên bản Incoterms mới nhất sẽ được ưu tiên áp dụng.",
     "content": "Việc sử dụng các quy tắc Incoterms mà không ghi năm ngụ ý rằng phiên bản Incoterms mới nhất sẽ được ưu tiên áp dụng.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Nguyên tắc dẫn chiếu phiên bản",
@@ -3991,7 +3995,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Phạm vi điều chỉnh",
-    "title": "Câu 161: Các quy tắc Incoterms có thể được gọi là \"điều khoản giao hàng\", \"điều khoản vận chuyển\" và \"điều khoản thanh toán\" một cách hoán đổi cho nhau.",
+    "title": "Các quy tắc Incoterms có thể được gọi là \"điều khoản giao hàng\", \"điều khoản vận chuyển\" và \"điều khoản thanh toán\" một cách hoán đổi cho nhau.",
     "content": "Các quy tắc Incoterms có thể được gọi là \"điều khoản giao hàng\", \"điều khoản vận chuyển\" và \"điều khoản thanh toán\" một cách hoán đổi cho nhau.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Phạm vi điều chỉnh",
@@ -4010,7 +4014,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Quy tắc CFR",
-    "title": "Câu 162: Quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được xếp lên tàu do người bán chỉ định.",
+    "title": "Quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được xếp lên tàu do người bán chỉ định.",
     "content": "Quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được xếp lên tàu do người bán chỉ định.",
     "clozeTemplate": "Quy tắc này chỉ được sử dụng cho vận tải đường biển hoặc đường thủy nội địa. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được xếp lên tàu do người bán chỉ định: {{1}}.",
     "clozeBlanks": [
@@ -4041,7 +4045,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nguyên tắc chung",
-    "title": "Câu 163: Câu nào sau đây là ĐÚNG?",
+    "title": "Câu nào sau đây là ĐÚNG?",
     "content": "Câu nào sau đây là ĐÚNG?",
     "options": [
       "Việc sử dụng các quy tắc Incoterms không ghi năm ngụ ý rằng phiên bản Incoterms mới nhất sẽ được ưu tiên áp dụng.",
@@ -4067,7 +4071,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phạm vi điều chỉnh",
-    "title": "Câu 164: Các quy tắc Incoterms® đề cập đến vấn đề nào sau đây?",
+    "title": "Các quy tắc Incoterms® đề cập đến vấn đề nào sau đây?",
     "content": "Các quy tắc Incoterms® đề cập đến vấn đề nào sau đây?",
     "options": [
       "Ai là người xin giấy phép xuất khẩu hoặc nhập khẩu giữa người bán và người mua",
@@ -4093,7 +4097,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Hiệu lực song song của các phiên bản",
-    "title": "Câu 165: Câu nào sau đây là ĐÚNG?",
+    "title": "Câu nào sau đây là ĐÚNG?",
     "content": "Câu nào sau đây là ĐÚNG?",
     "options": [
       "Các quy tắc Incoterms® thường được sử dụng trong các hợp đồng GAFTA (Hiệp hội Thương mại Ngũ cốc & Thức ăn chăn nuôi).",
@@ -4119,7 +4123,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Vai trò của Incoterms",
-    "title": "Câu 166: Nhận định nào sau đây ĐÚNG:",
+    "title": "Nhận định nào sau đây ĐÚNG:",
     "content": "Nhận định nào sau đây ĐÚNG:",
     "options": [
       "Incoterms quy định thời điểm chuyển quyền sở hữu từ người bán sang người mua",
@@ -4145,7 +4149,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Lịch sử phát triển Incoterms (ICC)",
-    "title": "Câu 167: Từ khi ra đời đến nay, Incoterms đã qua bao nhiêu lần sửa đổi:",
+    "title": "Từ khi ra đời đến nay, Incoterms đã qua bao nhiêu lần sửa đổi:",
     "content": "Từ khi ra đời đến nay, Incoterms đã qua bao nhiêu lần sửa đổi:",
     "options": [
       "5 lần",
@@ -4170,7 +4174,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc CFR",
-    "title": "Câu 168: Điều kiện CFR — Tiền hàng và cước phí:",
+    "title": "Điều kiện CFR — Tiền hàng và cước phí:",
     "content": "Điều kiện CFR — Tiền hàng và cước phí:",
     "options": [
       "Người bán chịu rủi ro cho đến khi hàng hóa đã về đến cảng dỡ hàng",
@@ -4195,7 +4199,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — So sánh DDP và CIF",
-    "title": "Câu 169: So với CIF, điều kiện DDP Incoterms 2020:",
+    "title": "So với CIF, điều kiện DDP Incoterms 2020:",
     "content": "So với CIF, điều kiện DDP Incoterms 2020:",
     "options": [
       "Người bán không bắt buộc phải mua bảo hiểm hàng hóa",
@@ -4221,7 +4225,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Bản chất pháp lý",
-    "title": "Câu 170: Nhận định nào sau đây là sai:",
+    "title": "Nhận định nào sau đây là sai:",
     "content": "Nhận định nào sau đây là sai:",
     "options": [
       "Incoterms chỉ áp dụng cho giao dịch hàng hóa hữu hình",
@@ -4247,7 +4251,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "true_false",
     "lawReference": "So sánh FOB Incoterms 2010 & Incoterms 2020",
-    "title": "Câu 171: FOB Incoterms 2010 và 2020 là quy định như nhau về nghĩa vụ, trách nhiệm của người bán và người mua.",
+    "title": "FOB Incoterms 2010 và 2020 là quy định như nhau về nghĩa vụ, trách nhiệm của người bán và người mua.",
     "content": "FOB Incoterms 2010 và 2020 là quy định như nhau về nghĩa vụ, trách nhiệm của người bán và người mua.",
     "correctBool": true,
     "legalGround": "So sánh FOB Incoterms 2010 & Incoterms 2020",
@@ -4266,7 +4270,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "true_false",
     "lawReference": "Incoterms® 2010 & 2020 — Phạm vi áp dụng",
-    "title": "Câu 172: Có thể sử dụng Incoterms 2010 và 2020 để quy định trong hợp đồng mua bán hàng hóa trong nước.",
+    "title": "Có thể sử dụng Incoterms 2010 và 2020 để quy định trong hợp đồng mua bán hàng hóa trong nước.",
     "content": "Có thể sử dụng Incoterms 2010 và 2020 để quy định trong hợp đồng mua bán hàng hóa trong nước.",
     "correctBool": true,
     "legalGround": "Incoterms® 2010 & 2020 — Phạm vi áp dụng",
@@ -4285,7 +4289,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Hiệu lực của các phiên bản cũ",
-    "title": "Câu 173: Nhận định nào sau đây Đúng:",
+    "title": "Nhận định nào sau đây Đúng:",
     "content": "Nhận định nào sau đây Đúng:",
     "options": [
       "Incoterms được sử dụng rộng rãi trong các hợp đồng của GAFTA (Grain & Feed Trade Ass'n)",
@@ -4311,7 +4315,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Giới hạn phạm vi điều chỉnh",
-    "title": "Câu 174: Điều khoản luật áp dụng trong hợp đồng mua bán có nội dung như sau: \"All other conditions, which not stated in this contract, will refer to Incoterms 2020\". Điều này không được khuyến khích áp dụng vì:",
+    "title": "Điều khoản luật áp dụng trong hợp đồng mua bán có nội dung như sau: \"All other conditions, which not stated in this contract, will refer to Incoterms 2020\". Điều này không được khuyến khích áp dụng vì:",
     "content": "Điều khoản luật áp dụng trong hợp đồng mua bán có nội dung như sau: \"All other conditions, which not stated in this contract, will refer to Incoterms 2020\". Điều này không được khuyến khích áp dụng vì:",
     "options": [
       "Incoterms 2020 chưa được doanh nghiệp áp dụng rộng rãi như các phiên bản cũ",
@@ -4337,7 +4341,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Đối tượng hàng hóa áp dụng",
-    "title": "Câu 175: Nhận định nào chưa đúng về Incoterms:",
+    "title": "Nhận định nào chưa đúng về Incoterms:",
     "content": "Nhận định nào chưa đúng về Incoterms:",
     "options": [
       "Phù hợp với các giao dịch quốc tế mua bán khí hóa lỏng, sử dụng đường ống để vận chuyển",
@@ -4363,7 +4367,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc FOB & So sánh",
-    "title": "Câu 176: Hãy chỉ ra phát biểu chính xác trong các phát biểu sau đây:",
+    "title": "Hãy chỉ ra phát biểu chính xác trong các phát biểu sau đây:",
     "content": "Hãy chỉ ra phát biểu chính xác trong các phát biểu sau đây:",
     "options": [
       "Giá CFR luôn cao hơn giá CPT",
@@ -4389,7 +4393,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chứng từ điện tử",
-    "title": "Câu 177: Theo Incoterms 2010:",
+    "title": "Theo Incoterms 2010:",
     "content": "Theo Incoterms 2010:",
     "options": [
       "Chỉ một số loại chứng từ được phép phát hành dưới dạng điện tử",
@@ -4414,7 +4418,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Nghĩa vụ bảo hiểm trong CIF",
-    "title": "Câu 178: Nếu hàng hóa được nhập theo điều kiện CIF, khi mua bảo hiểm cho hàng, nhà xuất khẩu bắt buộc phải mua bảo hiểm với số tiền bảo hiểm:",
+    "title": "Nếu hàng hóa được nhập theo điều kiện CIF, khi mua bảo hiểm cho hàng, nhà xuất khẩu bắt buộc phải mua bảo hiểm với số tiền bảo hiểm:",
     "content": "Nếu hàng hóa được nhập theo điều kiện CIF, khi mua bảo hiểm cho hàng, nhà xuất khẩu bắt buộc phải mua bảo hiểm với số tiền bảo hiểm:",
     "options": [
       "A = 100% CIF",
@@ -4440,7 +4444,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Cơ quan ban hành",
-    "title": "Câu 179: Incoterms là gì?",
+    "title": "Incoterms là gì?",
     "content": "Incoterms là gì?",
     "options": [
       "Quy tắc của Tổ chức Thương mại Thế giới",
@@ -4466,7 +4470,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Những vấn đề không giải quyết",
-    "title": "Câu 180: Incoterms không giải quyết vấn đề liên quan đến:",
+    "title": "Incoterms không giải quyết vấn đề liên quan đến:",
     "content": "Incoterms không giải quyết vấn đề liên quan đến:",
     "options": [
       "Thời điểm chuyển rủi ro",
@@ -4492,7 +4496,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Tính chất tùy ý áp dụng",
-    "title": "Câu 181: Incoterms:",
+    "title": "Incoterms:",
     "content": "Incoterms:",
     "options": [
       "Được sử dụng trong mua bán tất cả các loại hàng hóa",
@@ -4518,7 +4522,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Nghĩa vụ mua bảo hiểm của người mua",
-    "title": "Câu 182: Điều khoản nào trong Incoterms quy định người mua phải mua bảo hiểm?",
+    "title": "Điều khoản nào trong Incoterms quy định người mua phải mua bảo hiểm?",
     "content": "Điều khoản nào trong Incoterms quy định người mua phải mua bảo hiểm?",
     "options": [
       "CIP",
@@ -4544,7 +4548,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "So sánh CIP Incoterms 2020 vs CIP Incoterms 2010",
-    "title": "Câu 183: Điểm khác nhau giữa CIP phiên bản Incoterms 2020 và CIP phiên bản Incoterms 2010 đó là:",
+    "title": "Điểm khác nhau giữa CIP phiên bản Incoterms 2020 và CIP phiên bản Incoterms 2010 đó là:",
     "content": "Điểm khác nhau giữa CIP phiên bản Incoterms 2020 và CIP phiên bản Incoterms 2010 đó là:",
     "options": [
       "Tất cả các câu đều đúng",
@@ -4570,7 +4574,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Bản chất nghĩa vụ bảo hiểm trong CIF & CIP",
-    "title": "Câu 184: Điều kiện CIF, CIP theo Incoterms 2020:",
+    "title": "Điều kiện CIF, CIP theo Incoterms 2020:",
     "content": "Điều kiện CIF, CIP theo Incoterms 2020:",
     "options": [
       "Người mua mua bảo hiểm và nhờ người bán mua hộ",
@@ -4596,7 +4600,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 (DPU/DAT) & Quy trình nhập khẩu",
-    "title": "Câu 185: Trong hợp đồng nhập khẩu có điều khoản thanh toán là trả trước 100% bằng điện TTR, giá 25 USD theo DAT Incoterms 2020 (DPU), hàng hóa này thuộc danh mục kiểm dịch động vật. Thứ tự những công việc mà nhà nhập khẩu phải làm:",
+    "title": "Trong hợp đồng nhập khẩu có điều khoản thanh toán là trả trước 100% bằng điện TTR, giá 25 USD theo DAT Incoterms 2020 (DPU), hàng hóa này thuộc danh mục kiểm dịch động vật. Thứ tự những công việc mà nhà nhập khẩu phải làm:",
     "content": "Trong hợp đồng nhập khẩu có điều khoản thanh toán là trả trước 100% bằng điện TTR, giá 25 USD theo DAT Incoterms 2020 (DPU), hàng hóa này thuộc danh mục kiểm dịch động vật. Thứ tự những công việc mà nhà nhập khẩu phải làm:",
     "options": [
       "Thanh toán tiền trước 100% + thủ tục hải quan nhập khẩu + kiểm dịch động vật + nhận hàng",
@@ -4622,7 +4626,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Thuật ngữ",
-    "title": "Câu 186: Incoterm là chữ viết tắt của:",
+    "title": "Incoterm là chữ viết tắt của:",
     "content": "Incoterm là chữ viết tắt của:",
     "options": [
       "International Commercial Terms",
@@ -4648,7 +4652,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Tổ chức ban hành",
-    "title": "Câu 187: Incoterms là bộ quy tắc do ai phát hành để giải thích các điều kiện thương mại quốc tế:",
+    "title": "Incoterms là bộ quy tắc do ai phát hành để giải thích các điều kiện thương mại quốc tế:",
     "content": "Incoterms là bộ quy tắc do ai phát hành để giải thích các điều kiện thương mại quốc tế:",
     "options": [
       "Phòng thương mại",
@@ -4674,7 +4678,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Căn cứ lựa chọn điều kiện Incoterms",
-    "title": "Câu 188: Những yếu tố cần tham khảo khi quyết định lựa chọn điều kiện Incoterms nào?",
+    "title": "Những yếu tố cần tham khảo khi quyết định lựa chọn điều kiện Incoterms nào?",
     "content": "Những yếu tố cần tham khảo khi quyết định lựa chọn điều kiện Incoterms nào?",
     "options": [
       "Tình hình thị trường",
@@ -4702,7 +4706,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Giới hạn phạm vi điều chỉnh",
-    "title": "Câu 189: Những vấn đề Incoterms không giải quyết:",
+    "title": "Những vấn đề Incoterms không giải quyết:",
     "content": "Những vấn đề Incoterms không giải quyết:",
     "options": [
       "Chuyển giao quyền sở hữu hàng hóa",
@@ -4728,7 +4732,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Lịch sử Incoterms (1936–2020)",
-    "title": "Câu 190: Incoterms đã sửa đổi bao nhiêu lần?",
+    "title": "Incoterms đã sửa đổi bao nhiêu lần?",
     "content": "Incoterms đã sửa đổi bao nhiêu lần?",
     "options": [
       "7",
@@ -4754,7 +4758,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "essay",
     "lawReference": "Phân loại 4 nhóm E-F-C-D trong Incoterms 2000/2010/2020",
-    "title": "Câu 191: Các nhóm điều kiện Incoterms đề cập nội dung gì?\nNhóm E: Nghĩa vụ tối thiểu của người bán — chuẩn bị hàng tại cơ sở của mình (EXW).\nNhóm F: Tăng nghĩa vụ của người bán — chuyển giao hàng hóa cho người vận tải do người mua chỉ định (FCA, FAS, FOB).\nNhóm C: Nghĩa vụ người bán tăng thêm — ký hợp đồng vận tải và trả cước phí (CFR, CPT) và mua bảo hiểm (CIF, CIP).\nNhóm D: Nghĩa vụ lớn nhất của người bán — giao hàng đến đích (DAF, DES, DEQ, DDU, DDP theo Incoterms 2000).",
+    "title": "Các nhóm điều kiện Incoterms đề cập nội dung gì?\nNhóm E: Nghĩa vụ tối thiểu của người bán — chuẩn bị hàng tại cơ sở của mình (EXW).\nNhóm F: Tăng nghĩa vụ của người bán — chuyển giao hàng hóa cho người vận tải do người mua chỉ định (FCA, FAS, FOB).\nNhóm C: Nghĩa vụ người bán tăng thêm — ký hợp đồng vận tải và trả cước phí (CFR, CPT) và mua bảo hiểm (CIF, CIP).\nNhóm D: Nghĩa vụ lớn nhất của người bán — giao hàng đến đích (DAF, DES, DEQ, DDU, DDP theo Incoterms 2000).",
     "content": "Các nhóm điều kiện Incoterms đề cập nội dung gì?\n* Nhóm E: Nghĩa vụ tối thiểu của người bán — chuẩn bị hàng tại cơ sở của mình (EXW).\n* Nhóm F: Tăng nghĩa vụ của người bán — chuyển giao hàng hóa cho người vận tải do người mua chỉ định (FCA, FAS, FOB).\n* Nhóm C: Nghĩa vụ người bán tăng thêm — ký hợp đồng vận tải và trả cước phí (CFR, CPT) và mua bảo hiểm (CIF, CIP).\n* Nhóm D: Nghĩa vụ lớn nhất của người bán — giao hàng đến đích (DAF, DES, DEQ, DDU, DDP theo Incoterms 2000).",
     "legalGround": "Phân loại 4 nhóm E-F-C-D trong Incoterms 2000/2010/2020",
     "explanation": "Làm rõ sự tách biệt giữa điểm chuyển rủi ro và điểm chuyển chi phí ở nhóm C.",
@@ -4778,7 +4782,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms 1990 & Incoterms 2000",
-    "title": "Câu 192: Incoterms 1990 và 2000 có bao nhiêu điều kiện và bao nhiêu nhóm?",
+    "title": "Incoterms 1990 và 2000 có bao nhiêu điều kiện và bao nhiêu nhóm?",
     "content": "Incoterms 1990 và 2000 có bao nhiêu điều kiện và bao nhiêu nhóm?",
     "options": [
       "12 điều kiện - 4 nhóm",
@@ -4804,7 +4808,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms 2000 — Nhóm quy tắc vận tải thủy",
-    "title": "Câu 193: Điều kiện Incoterms nào chỉ áp dụng cho phương tiện vận tải thủy (Incoterms 2000)?",
+    "title": "Điều kiện Incoterms nào chỉ áp dụng cho phương tiện vận tải thủy (Incoterms 2000)?",
     "content": "Điều kiện Incoterms nào chỉ áp dụng cho phương tiện vận tải thủy (Incoterms 2000)?",
     "clozeTemplate": "Trong Incoterms 2000, các điều kiện chỉ áp dụng cho vận tải đường thủy gồm: {{1}}.",
     "clozeBlanks": [
@@ -4834,7 +4838,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Nhóm F",
-    "title": "Câu 194: Nhóm điều kiện Incoterms nào mà người bán có nhiệm vụ giao hàng cho người chuyên chở do người mua chỉ định?",
+    "title": "Nhóm điều kiện Incoterms nào mà người bán có nhiệm vụ giao hàng cho người chuyên chở do người mua chỉ định?",
     "content": "Nhóm điều kiện Incoterms nào mà người bán có nhiệm vụ giao hàng cho người chuyên chở do người mua chỉ định?",
     "options": [
       "Nhóm C",
@@ -4860,7 +4864,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms 2000 — Quy tắc DAF",
-    "title": "Câu 195: Điều kiện Incoterms nào chỉ áp dụng cho phương tiện đường bộ, đường sắt?",
+    "title": "Điều kiện Incoterms nào chỉ áp dụng cho phương tiện đường bộ, đường sắt?",
     "content": "Điều kiện Incoterms nào chỉ áp dụng cho phương tiện đường bộ, đường sắt?",
     "clozeTemplate": "Trong Incoterms 2000, điều kiện thường chỉ áp dụng cho vận tải đường bộ và đường sắt giao tại biên giới là: {{1}}.",
     "clozeBlanks": [
@@ -4889,7 +4893,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® — Phân chia nghĩa vụ vận tải",
-    "title": "Câu 196: Trách nhiệm thuê phương tiện vận tải thuộc về người mua ở nhóm điều khoản nào?",
+    "title": "Trách nhiệm thuê phương tiện vận tải thuộc về người mua ở nhóm điều khoản nào?",
     "content": "Trách nhiệm thuê phương tiện vận tải thuộc về người mua ở nhóm điều khoản nào?",
     "clozeTemplate": "Trách nhiệm thuê phương tiện vận tải chặng chính thuộc về người mua ở nhóm điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -4920,7 +4924,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® — Phân chia nghĩa vụ vận tải",
-    "title": "Câu 197: Trách nhiệm thuê phương tiện vận tải thuộc về người bán ở nhóm điều khoản nào?",
+    "title": "Trách nhiệm thuê phương tiện vận tải thuộc về người bán ở nhóm điều khoản nào?",
     "content": "Trách nhiệm thuê phương tiện vận tải thuộc về người bán ở nhóm điều khoản nào?",
     "clozeTemplate": "Trách nhiệm thuê phương tiện vận tải chặng chính thuộc về người bán ở nhóm điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -4951,7 +4955,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® — Nghĩa vụ bảo hiểm",
-    "title": "Câu 198: Trách nhiệm mua bảo hiểm thuộc về người bán ở nhóm điều khoản nào?",
+    "title": "Trách nhiệm mua bảo hiểm thuộc về người bán ở nhóm điều khoản nào?",
     "content": "Trách nhiệm mua bảo hiểm thuộc về người bán ở nhóm điều khoản nào?",
     "clozeTemplate": "Trách nhiệm/lợi ích mua bảo hiểm thuộc về người bán ở các điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -4982,7 +4986,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® — Rủi ro và bảo hiểm của người mua",
-    "title": "Câu 199: Trách nhiệm mua bảo hiểm thuộc về người mua ở nhóm điều khoản nào?",
+    "title": "Trách nhiệm mua bảo hiểm thuộc về người mua ở nhóm điều khoản nào?",
     "content": "Trách nhiệm mua bảo hiểm thuộc về người mua ở nhóm điều khoản nào?",
     "clozeTemplate": "Người mua chịu rủi ro vận tải (nên tự mua bảo hiểm nếu muốn bảo vệ hàng hóa) ở nhóm điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -5012,7 +5016,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Quy tắc EXW",
-    "title": "Câu 200: Trách nhiệm làm thủ tục hải quan đối với hàng hóa XK thuộc về người mua ở điều khoản nào?",
+    "title": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa XK thuộc về người mua ở điều khoản nào?",
     "content": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa XK thuộc về người mua ở điều khoản nào?",
     "clozeTemplate": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa xuất khẩu thuộc về người mua ở điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -5041,7 +5045,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổng quan, Phạm vi, Lịch sử & So sánh các phiên bản Incoterms",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Quy tắc DDP",
-    "title": "Câu 201: Trách nhiệm làm thủ tục hải quan đối với hàng hóa NK thuộc về người bán ở điều khoản nào?",
+    "title": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa NK thuộc về người bán ở điều khoản nào?",
     "content": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa NK thuộc về người bán ở điều khoản nào?",
     "clozeTemplate": "Trách nhiệm làm thủ tục hải quan đối với hàng hóa nhập khẩu thuộc về người bán ở điều khoản: {{1}}.",
     "clozeBlanks": [
@@ -5070,7 +5074,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Quy tắc EXW (A2)",
-    "title": "Câu 202: Theo (...), người bán phải giao hàng bằng cách đặt hàng hóa dưới sự định đoạt của người mua tại điểm đã thỏa thuận, nếu có, tại địa điểm giao hàng đã nêu, không được chất lên bất kỳ phương tiện nhận hàng nào.",
+    "title": "Theo (...), người bán phải giao hàng bằng cách đặt hàng hóa dưới sự định đoạt của người mua tại điểm đã thỏa thuận, nếu có, tại địa điểm giao hàng đã nêu, không được chất lên bất kỳ phương tiện nhận hàng nào.",
     "content": "Theo (...), người bán phải giao hàng bằng cách đặt hàng hóa dưới sự định đoạt của người mua tại điểm đã thỏa thuận, nếu có, tại địa điểm giao hàng đã nêu, không được chất lên bất kỳ phương tiện nhận hàng nào.",
     "clozeTemplate": "Theo {{1}}, người bán phải giao hàng bằng cách đặt hàng hóa dưới sự định đoạt của người mua tại điểm đã thỏa thuận, không được chất lên bất kỳ phương tiện nhận hàng nào.",
     "clozeBlanks": [
@@ -5099,7 +5103,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA",
-    "title": "Câu 203: (...) có nghĩa là người bán giao hàng cho người vận chuyển hoặc một người khác do người mua chỉ định tại cảng Yokohama, Nhật Bản và người mua chịu mọi rủi ro để đưa hàng đến nơi đến (kho của người mua tại Vũng Tàu, Việt Nam).",
+    "title": "(...) có nghĩa là người bán giao hàng cho người vận chuyển hoặc một người khác do người mua chỉ định tại cảng Yokohama, Nhật Bản và người mua chịu mọi rủi ro để đưa hàng đến nơi đến (kho của người mua tại Vũng Tàu, Việt Nam).",
     "content": "(...) có nghĩa là người bán giao hàng cho người vận chuyển hoặc một người khác do người mua chỉ định tại cảng Yokohama, Nhật Bản và người mua chịu mọi rủi ro để đưa hàng đến nơi đến (kho của người mua tại Vũng Tàu, Việt Nam).",
     "options": [
       "DDP CY Yokohama, Japan, Incoterms 2020",
@@ -5125,7 +5129,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc CIP",
-    "title": "Câu 204: \"Cước phí vận chuyển và bảo hiểm trả cho - CIP\" có nghĩa là (...) giao hàng và chuyển rủi ro cho người mua bằng cách giao hàng cho bên vận chuyển do bên bán ký hợp đồng và (...) ký hợp đồng bảo hiểm cho hàng hóa.",
+    "title": "\"Cước phí vận chuyển và bảo hiểm trả cho - CIP\" có nghĩa là (...) giao hàng và chuyển rủi ro cho người mua bằng cách giao hàng cho bên vận chuyển do bên bán ký hợp đồng và (...) ký hợp đồng bảo hiểm cho hàng hóa.",
     "content": "\"Cước phí vận chuyển và bảo hiểm trả cho - CIP\" có nghĩa là (...) giao hàng và chuyển rủi ro cho người mua bằng cách giao hàng cho bên vận chuyển do bên bán ký hợp đồng và (...) ký hợp đồng bảo hiểm cho hàng hóa.",
     "options": [
       "người mua - người mua",
@@ -5151,7 +5155,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DPU",
-    "title": "Câu 205: \".....\" là quy tắc duy nhất của Incoterms® 2020 yêu cầu người bán phải dỡ hàng tại điểm đến.",
+    "title": "\".....\" là quy tắc duy nhất của Incoterms® 2020 yêu cầu người bán phải dỡ hàng tại điểm đến.",
     "content": "\".....\" là quy tắc duy nhất của Incoterms® 2020 yêu cầu người bán phải dỡ hàng tại điểm đến.",
     "options": [
       "DAP",
@@ -5177,7 +5181,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DDP",
-    "title": "Câu 206: Người mua không có nghĩa vụ phải thông quan hàng hóa nhập khẩu theo quy tắc Incoterms® 2020 sau đây:",
+    "title": "Người mua không có nghĩa vụ phải thông quan hàng hóa nhập khẩu theo quy tắc Incoterms® 2020 sau đây:",
     "content": "Người mua không có nghĩa vụ phải thông quan hàng hóa nhập khẩu theo quy tắc Incoterms® 2020 sau đây:",
     "options": [
       "DPU",
@@ -5203,7 +5207,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Hai điểm tới hạn của Nhóm C",
-    "title": "Câu 207: Nhóm C của các quy tắc Incoterms 2020 có hai điểm quan trọng vì rủi ro và chi phí được chuyển giao ở nhiều nơi khác nhau, trong đó rủi ro kết thúc tại nơi khởi hành và chi phí kết thúc tại nơi đến.",
+    "title": "Nhóm C của các quy tắc Incoterms 2020 có hai điểm quan trọng vì rủi ro và chi phí được chuyển giao ở nhiều nơi khác nhau, trong đó rủi ro kết thúc tại nơi khởi hành và chi phí kết thúc tại nơi đến.",
     "content": "Nhóm C của các quy tắc Incoterms 2020 có hai điểm quan trọng vì rủi ro và chi phí được chuyển giao ở nhiều nơi khác nhau, trong đó rủi ro kết thúc tại nơi khởi hành và chi phí kết thúc tại nơi đến.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 — Hai điểm tới hạn của Nhóm C",
@@ -5222,7 +5226,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc CFR vs FOB",
-    "title": "Câu 208: (...) nghĩa là người bán giao hàng cho người mua trên tàu. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được đưa lên tàu, do đó người bán được coi là đã hoàn thành nghĩa vụ giao hàng cho dù hàng hóa có thực sự đến đích trong tình trạng tốt, đúng số lượng đã nêu hay không. Người bán không có nghĩa vụ mua bảo hiểm cho người mua; do đó, người mua nên tự mua bảo hiểm cho mình.",
+    "title": "(...) nghĩa là người bán giao hàng cho người mua trên tàu. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được đưa lên tàu, do đó người bán được coi là đã hoàn thành nghĩa vụ giao hàng cho dù hàng hóa có thực sự đến đích trong tình trạng tốt, đúng số lượng đã nêu hay không. Người bán không có nghĩa vụ mua bảo hiểm cho người mua; do đó, người mua nên tự mua bảo hiểm cho mình.",
     "content": "(...) nghĩa là người bán giao hàng cho người mua trên tàu. Rủi ro mất mát hoặc hư hỏng hàng hóa được chuyển giao khi hàng hóa đã được đưa lên tàu, do đó người bán được coi là đã hoàn thành nghĩa vụ giao hàng cho dù hàng hóa có thực sự đến đích trong tình trạng tốt, đúng số lượng đã nêu hay không. Người bán không có nghĩa vụ mua bảo hiểm cho người mua; do đó, người mua nên tự mua bảo hiểm cho mình.",
     "options": [
       "FOB",
@@ -5248,7 +5252,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Chuyển giao rủi ro cho người chuyên chở đầu tiên",
-    "title": "Câu 209: Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo quy tắc:",
+    "title": "Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo quy tắc:",
     "content": "Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo quy tắc:",
     "options": [
       "FCA, CPT, CIP",
@@ -5274,7 +5278,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Nhóm đường biển (FOB, CFR, CIF)",
-    "title": "Câu 210: Rủi ro được chuyển giao khi hàng hóa được xếp lên tàu tại cảng giao hàng theo các điều kiện FOB, CFR và CIP.",
+    "title": "Rủi ro được chuyển giao khi hàng hóa được xếp lên tàu tại cảng giao hàng theo các điều kiện FOB, CFR và CIP.",
     "content": "Rủi ro được chuyển giao khi hàng hóa được xếp lên tàu tại cảng giao hàng theo các điều kiện FOB, CFR và CIP.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Nhóm đường biển (FOB, CFR, CIF)",
@@ -5293,7 +5297,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — EXW-loaded vs FCA",
-    "title": "Câu 211: Nghĩa vụ của người bán theo hợp đồng 'EXW-loaded ABC Co., Ltd Incoterms 2020' tương đương với nghĩa vụ theo hợp đồng 'FCA ABC Co., Ltd Incoterms 2020'.",
+    "title": "Nghĩa vụ của người bán theo hợp đồng 'EXW-loaded ABC Co., Ltd Incoterms 2020' tương đương với nghĩa vụ theo hợp đồng 'FCA ABC Co., Ltd Incoterms 2020'.",
     "content": "Nghĩa vụ của người bán theo hợp đồng 'EXW-loaded ABC Co., Ltd Incoterms 2020' tương đương với nghĩa vụ theo hợp đồng 'FCA ABC Co., Ltd Incoterms 2020'.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — EXW-loaded vs FCA",
@@ -5312,7 +5316,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA (A2)",
-    "title": "Câu 212: Theo quy định của FCA, nếu người mua không thông báo điểm giao hàng cụ thể nào tại địa điểm giao hàng đã nêu, và nếu có nhiều điểm giao hàng khả dụng, người bán có thể chọn điểm giao hàng phù hợp nhất với mục đích của mình.",
+    "title": "Theo quy định của FCA, nếu người mua không thông báo điểm giao hàng cụ thể nào tại địa điểm giao hàng đã nêu, và nếu có nhiều điểm giao hàng khả dụng, người bán có thể chọn điểm giao hàng phù hợp nhất với mục đích của mình.",
     "content": "Theo quy định của FCA, nếu người mua không thông báo điểm giao hàng cụ thể nào tại địa điểm giao hàng đã nêu, và nếu có nhiều điểm giao hàng khả dụng, người bán có thể chọn điểm giao hàng phù hợp nhất với mục đích của mình.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 — Quy tắc FCA (A2)",
@@ -5331,7 +5335,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Vận chuyển bằng phương tiện tự có (Own Transport)",
-    "title": "Câu 213: Theo các điều kiện DAP, DPU và DDP, người bán phải ký hợp đồng vận chuyển, việc vận chuyển này có thể được thực hiện bằng phương tiện vận chuyển riêng của người bán thay vì sử dụng một hãng vận tải bên ngoài.",
+    "title": "Theo các điều kiện DAP, DPU và DDP, người bán phải ký hợp đồng vận chuyển, việc vận chuyển này có thể được thực hiện bằng phương tiện vận chuyển riêng của người bán thay vì sử dụng một hãng vận tải bên ngoài.",
     "content": "Theo các điều kiện DAP, DPU và DDP, người bán phải ký hợp đồng vận chuyển, việc vận chuyển này có thể được thực hiện bằng phương tiện vận chuyển riêng của người bán thay vì sử dụng một hãng vận tải bên ngoài.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 — Vận chuyển bằng phương tiện tự có (Own Transport)",
@@ -5350,7 +5354,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA (Giao hàng ngoài cơ sở người bán)",
-    "title": "Câu 214: Khi địa điểm được chỉ định là một địa điểm khác, không phải là cơ sở của người bán, hàng hóa được giao: (1) khi đã được chất lên phương tiện vận tải của người bán, (2) hàng hóa đến địa điểm được chỉ định khác, (3) sẵn sàng để dỡ khỏi phương tiện vận tải của người bán đó và (4) đặt dưới quyền định đoạt của người vận tải hoặc một người khác do người mua chỉ định. Điều khoản Incoterms 2020 nào được tham chiếu?",
+    "title": "Khi địa điểm được chỉ định là một địa điểm khác, không phải là cơ sở của người bán, hàng hóa được giao: (1) khi đã được chất lên phương tiện vận tải của người bán, (2) hàng hóa đến địa điểm được chỉ định khác, (3) sẵn sàng để dỡ khỏi phương tiện vận tải của người bán đó và (4) đặt dưới quyền định đoạt của người vận tải hoặc một người khác do người mua chỉ định. Điều khoản Incoterms 2020 nào được tham chiếu?",
     "content": "Khi địa điểm được chỉ định là một địa điểm khác, không phải là cơ sở của người bán, hàng hóa được giao: (1) khi đã được chất lên phương tiện vận tải của người bán, (2) hàng hóa đến địa điểm được chỉ định khác, (3) sẵn sàng để dỡ khỏi phương tiện vận tải của người bán đó và (4) đặt dưới quyền định đoạt của người vận tải hoặc một người khác do người mua chỉ định. Điều khoản Incoterms 2020 nào được tham chiếu?",
     "options": [
       "EXW-loaded",
@@ -5376,7 +5380,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Chi phí dỡ hàng trong CIP (A9/B9)",
-    "title": "Câu 215: Khi sử dụng điều kiện CIP, nếu người bán phát sinh các chi phí theo hợp đồng vận tải liên quan đến việc dỡ hàng tại nơi đến quy định, người bán có quyền thu hồi lại các chi phí này từ người mua.",
+    "title": "Khi sử dụng điều kiện CIP, nếu người bán phát sinh các chi phí theo hợp đồng vận tải liên quan đến việc dỡ hàng tại nơi đến quy định, người bán có quyền thu hồi lại các chi phí này từ người mua.",
     "content": "Khi sử dụng điều kiện CIP, nếu người bán phát sinh các chi phí theo hợp đồng vận tải liên quan đến việc dỡ hàng tại nơi đến quy định, người bán có quyền thu hồi lại các chi phí này từ người mua.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Chi phí dỡ hàng trong CIP (A9/B9)",
@@ -5395,7 +5399,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 (CFR) & Ghi chú Vận đơn",
-    "title": "Câu 216: Vận đơn đường biển (B/L) có ghi chú \"đã trả cước\" (\"freight paid\") và \"miễn dỡ\" (\"free out\") sẽ được chấp nhận cho lô hàng giao theo điều kiện CFR.",
+    "title": "Vận đơn đường biển (B/L) có ghi chú \"đã trả cước\" (\"freight paid\") và \"miễn dỡ\" (\"free out\") sẽ được chấp nhận cho lô hàng giao theo điều kiện CFR.",
     "content": "Vận đơn đường biển (B/L) có ghi chú \"đã trả cước\" (\"freight paid\") và \"miễn dỡ\" (\"free out\") sẽ được chấp nhận cho lô hàng giao theo điều kiện CFR.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 (CFR) & Ghi chú Vận đơn",
@@ -5414,7 +5418,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Quy tắc FOB",
-    "title": "Câu 217: (...) có nghĩa là \"giao hàng lên tàu\" tại cảng bốc hàng, trong đó người bán không có nghĩa vụ cung cấp chứng từ bảo hiểm.",
+    "title": "(...) có nghĩa là \"giao hàng lên tàu\" tại cảng bốc hàng, trong đó người bán không có nghĩa vụ cung cấp chứng từ bảo hiểm.",
     "content": "(...) có nghĩa là \"giao hàng lên tàu\" tại cảng bốc hàng, trong đó người bán không có nghĩa vụ cung cấp chứng từ bảo hiểm.",
     "clozeTemplate": "{{1}} có nghĩa là \"giao hàng lên tàu\" tại cảng bốc hàng, trong đó người bán không có nghĩa vụ cung cấp chứng từ bảo hiểm.",
     "clozeBlanks": [
@@ -5444,7 +5448,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phạm vi chủ thể",
-    "title": "Câu 218: Các quy tắc Incoterms® điều chỉnh một số trách nhiệm giữa:",
+    "title": "Các quy tắc Incoterms® điều chỉnh một số trách nhiệm giữa:",
     "content": "Các quy tắc Incoterms® điều chỉnh một số trách nhiệm giữa:",
     "options": [
       "người bán và người mua & người vận chuyển",
@@ -5470,7 +5474,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — FOB, CFR, CIF",
-    "title": "Câu 219: Việc chuyển giao rủi ro xảy ra khi hàng hóa được đặt lên tàu tại cảng bốc hàng với:",
+    "title": "Việc chuyển giao rủi ro xảy ra khi hàng hóa được đặt lên tàu tại cảng bốc hàng với:",
     "content": "Việc chuyển giao rủi ro xảy ra khi hàng hóa được đặt lên tàu tại cảng bốc hàng với:",
     "options": [
       "FOB, CIP, CIF",
@@ -5496,7 +5500,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc CIF (Tình huống Vinamilk)",
-    "title": "Câu 220: Dưới đây là điều khoản giao hàng được quy định trong hợp đồng mua bán sữa bột được ký kết giữa Vinamilk Việt Nam và một người mua Iran. Hãy quyết định câu nào sau đây là ĐÚNG?\n\nĐIỀU 3 - GIAO HÀNG: CIF Umm Qasr, Iraq / Showaikh, Kuwait / Mersin, Thổ Nhĩ Kỳ / Aqaba, Jordan / Jebel Ali, UAE hoặc cảng biển khác ở Trung Đông, áp dụng Incoterms 2010, quá cảnh đến Iraq do Người mua chịu rủi ro và chi phí.",
+    "title": "Dưới đây là điều khoản giao hàng được quy định trong hợp đồng mua bán sữa bột được ký kết giữa Vinamilk Việt Nam và một người mua Iran. Hãy quyết định câu nào sau đây là ĐÚNG?\n\nĐIỀU 3 - GIAO HÀNG: CIF Umm Qasr, Iraq / Showaikh, Kuwait / Mersin, Thổ Nhĩ Kỳ / Aqaba, Jordan / Jebel Ali, UAE hoặc cảng biển khác ở Trung Đông, áp dụng Incoterms 2010, quá cảnh đến Iraq do Người mua chịu rủi ro và chi phí.",
     "content": "Dưới đây là điều khoản giao hàng được quy định trong hợp đồng mua bán sữa bột được ký kết giữa Vinamilk Việt Nam và một người mua Iran. Hãy quyết định câu nào sau đây là ĐÚNG?\n\nĐIỀU 3 - GIAO HÀNG: CIF Umm Qasr, Iraq / Showaikh, Kuwait / Mersin, Thổ Nhĩ Kỳ / Aqaba, Jordan / Jebel Ali, UAE hoặc cảng biển khác ở Trung Đông, áp dụng Incoterms 2010, quá cảnh đến Iraq do Người mua chịu rủi ro và chi phí.",
     "options": [
       "Vinamilk chịu mọi rủi ro và chi phí cho đến khi hàng hóa được giao tại cảng biển ở Trung Đông",
@@ -5522,7 +5526,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — FCA, CPT, CIP",
-    "title": "Câu 221: Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo:",
+    "title": "Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo:",
     "content": "Việc chuyển giao rủi ro có thể xảy ra khi người bán giao hàng cho người vận chuyển đầu tiên theo:",
     "options": [
       "EXW",
@@ -5548,7 +5552,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — DAT đổi thành DPU",
-    "title": "Câu 222: Theo Incoterms® 2020, quy tắc ba chữ cái nào thay thế cho DAT (Incoterms® 2010)?",
+    "title": "Theo Incoterms® 2020, quy tắc ba chữ cái nào thay thế cho DAT (Incoterms® 2010)?",
     "content": "Theo Incoterms® 2020, quy tắc ba chữ cái nào thay thế cho DAT (Incoterms® 2010)?",
     "clozeTemplate": "Trong Incoterms® 2020, quy tắc ba chữ cái thay thế cho DAT (Incoterms® 2010) là {{1}}.",
     "clozeBlanks": [
@@ -5577,7 +5581,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DAP",
-    "title": "Câu 223: Người bán trả cước phí vận chuyển và chịu mọi rủi ro cho đến khi hàng hóa được giao đến tay người mua để người mua có thể dỡ hàng và làm thủ tục nhập khẩu. Điều khoản nào trong Incoterms 2020 đáp ứng được các trách nhiệm này?",
+    "title": "Người bán trả cước phí vận chuyển và chịu mọi rủi ro cho đến khi hàng hóa được giao đến tay người mua để người mua có thể dỡ hàng và làm thủ tục nhập khẩu. Điều khoản nào trong Incoterms 2020 đáp ứng được các trách nhiệm này?",
     "content": "Người bán trả cước phí vận chuyển và chịu mọi rủi ro cho đến khi hàng hóa được giao đến tay người mua để người mua có thể dỡ hàng và làm thủ tục nhập khẩu. Điều khoản nào trong Incoterms 2020 đáp ứng được các trách nhiệm này?",
     "options": [
       "DAT",
@@ -5603,7 +5607,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nghĩa vụ bảo hiểm trong CIP",
-    "title": "Câu 224: Câu nào sau đây là đúng về nghĩa vụ bảo hiểm của người bán theo CIP ICT 2020?",
+    "title": "Câu nào sau đây là đúng về nghĩa vụ bảo hiểm của người bán theo CIP ICT 2020?",
     "content": "Câu nào sau đây là đúng về nghĩa vụ bảo hiểm của người bán theo CIP ICT 2020?",
     "options": [
       "Bảo hiểm sẽ bao gồm tối thiểu là giá quy định trong hợp đồng cộng thêm 10%",
@@ -5629,7 +5633,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA",
-    "title": "Câu 225: Khi nào người bán hoàn thành nghĩa vụ giao hàng của mình theo FCA ICT 2020?",
+    "title": "Khi nào người bán hoàn thành nghĩa vụ giao hàng của mình theo FCA ICT 2020?",
     "content": "Khi nào người bán hoàn thành nghĩa vụ giao hàng của mình theo FCA ICT 2020?",
     "options": [
       "Hàng hóa đã sẵn sàng để bốc lên phương tiện vận tải do người mua sắp xếp",
@@ -5655,7 +5659,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DPU",
-    "title": "Câu 226: Câu nào sau đây là ĐÚNG?",
+    "title": "Câu nào sau đây là ĐÚNG?",
     "content": "Câu nào sau đây là ĐÚNG?",
     "options": [
       "Theo hợp đồng CIP, nếu người bán chịu chi phí dỡ hàng theo hợp đồng vận tải tại địa điểm đến được chỉ định, người bán có quyền đòi lại chi phí đó từ người mua.",
@@ -5681,7 +5685,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — CIP Insurance Obligation",
-    "title": "Câu 227: Theo điều kiện CIP, người bán có nghĩa vụ mua bảo hiểm cho hàng hóa trong quá trình vận chuyển.",
+    "title": "Theo điều kiện CIP, người bán có nghĩa vụ mua bảo hiểm cho hàng hóa trong quá trình vận chuyển.",
     "content": "Theo điều kiện CIP, người bán có nghĩa vụ mua bảo hiểm cho hàng hóa trong quá trình vận chuyển.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 — CIP Insurance Obligation",
@@ -5700,7 +5704,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — CFR Ocean Carrier",
-    "title": "Câu 228: Trong điều kiện ….., người bán phải thuê người chuyên chở đường biển:",
+    "title": "Trong điều kiện ….., người bán phải thuê người chuyên chở đường biển:",
     "content": "Trong điều kiện ….., người bán phải thuê người chuyên chở đường biển:",
     "options": [
       "FOB",
@@ -5726,7 +5730,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Quy tắc CIF (Chuyển giao rủi ro)",
-    "title": "Câu 229: CIF Southampton Incoterms 2020 — Hàng hóa được xếp lên tàu hỏa để chở đến cảng sông, sau đó đi sà lan tới một cảng biển ở Hà Lan. Điểm chuyển giao rủi ro diễn ra tại cảng sông.",
+    "title": "CIF Southampton Incoterms 2020 — Hàng hóa được xếp lên tàu hỏa để chở đến cảng sông, sau đó đi sà lan tới một cảng biển ở Hà Lan. Điểm chuyển giao rủi ro diễn ra tại cảng sông.",
     "content": "CIF Southampton Incoterms 2020 — Hàng hóa được xếp lên tàu hỏa để chở đến cảng sông, sau đó đi sà lan tới một cảng biển ở Hà Lan. Điểm chuyển giao rủi ro diễn ra tại cảng sông.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Quy tắc CIF (Chuyển giao rủi ro)",
@@ -5745,7 +5749,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Giao hàng cho người chuyên chở",
-    "title": "Câu 230: Trong quy tắc Incoterms nào sau đây, người bán giao hàng cho người mua bằng cách bàn giao hàng hóa cho người chuyên chở?",
+    "title": "Trong quy tắc Incoterms nào sau đây, người bán giao hàng cho người mua bằng cách bàn giao hàng hóa cho người chuyên chở?",
     "content": "Trong quy tắc Incoterms nào sau đây, người bán giao hàng cho người mua bằng cách bàn giao hàng hóa cho người chuyên chở?",
     "options": [
       "CIP",
@@ -5771,7 +5775,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Đổi tên DAT thành DPU",
-    "title": "Câu 231: DAT nay được đổi tên thành DPU, nhằm nhấn mạnh rằng nơi đến có thể là bất kỳ địa điểm nào chứ không chỉ giới hạn ở \"bến bãi/nhà ga\" (terminal).",
+    "title": "DAT nay được đổi tên thành DPU, nhằm nhấn mạnh rằng nơi đến có thể là bất kỳ địa điểm nào chứ không chỉ giới hạn ở \"bến bãi/nhà ga\" (terminal).",
     "content": "DAT nay được đổi tên thành DPU, nhằm nhấn mạnh rằng nơi đến có thể là bất kỳ địa điểm nào chứ không chỉ giới hạn ở \"bến bãi/nhà ga\" (terminal).",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 — Đổi tên DAT thành DPU",
@@ -5790,7 +5794,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc EXW (Thủ tục & Giấy phép xuất khẩu)",
-    "title": "Câu 232: NB Canada & NM VN: EXW Seller’s Factory, Toronto Incoterms 2020. Hàng hóa chịu sự kiểm soát xuất khẩu. Theo Incoterms, ai chịu trách nhiệm nộp tờ khai xuất khẩu B13 cho Chính phủ Canada và ai chịu trách nhiệm xin giấy phép xuất khẩu?",
+    "title": "NB Canada & NM VN: EXW Seller’s Factory, Toronto Incoterms 2020. Hàng hóa chịu sự kiểm soát xuất khẩu. Theo Incoterms, ai chịu trách nhiệm nộp tờ khai xuất khẩu B13 cho Chính phủ Canada và ai chịu trách nhiệm xin giấy phép xuất khẩu?",
     "content": "NB Canada & NM VN: EXW Seller’s Factory, Toronto Incoterms 2020. Hàng hóa chịu sự kiểm soát xuất khẩu. Theo Incoterms, ai chịu trách nhiệm nộp tờ khai xuất khẩu B13 cho Chính phủ Canada và ai chịu trách nhiệm xin giấy phép xuất khẩu?",
     "options": [
       "Người bán chịu trách nhiệm cho cả hai",
@@ -5816,7 +5820,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DPU",
-    "title": "Câu 233: Chọn nhận định ĐÚNG:",
+    "title": "Chọn nhận định ĐÚNG:",
     "content": "Chọn nhận định ĐÚNG:",
     "options": [
       "Trong các quy tắc nhóm F, Incoterms 2020, người bán phải trả cước vận tải chặng chính",
@@ -5842,7 +5846,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Lịch sử Incoterms (ICC)",
-    "title": "Câu 234: Phòng Thương mại quốc tế (ICC) đã xây dựng các điều kiện thương mại quốc tế Incoterms lần đầu tiên vào năm:",
+    "title": "Phòng Thương mại quốc tế (ICC) đã xây dựng các điều kiện thương mại quốc tế Incoterms lần đầu tiên vào năm:",
     "content": "Phòng Thương mại quốc tế (ICC) đã xây dựng các điều kiện thương mại quốc tế Incoterms lần đầu tiên vào năm:",
     "options": [
       "1930",
@@ -5867,7 +5871,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Lý do áp dụng rộng rãi",
-    "title": "Câu 235: Incoterms được thương nhân của nhiều nước thừa nhận và áp dụng vì:",
+    "title": "Incoterms được thương nhân của nhiều nước thừa nhận và áp dụng vì:",
     "content": "Incoterms được thương nhân của nhiều nước thừa nhận và áp dụng vì:",
     "options": [
       "Incoterms mang tính ràng buộc pháp lý",
@@ -5892,7 +5896,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Cơ sở xác định giá cả ngoại thương",
-    "title": "Câu 236: Tại sao Incoterms lại là cơ sở quan trọng để xác định giá cả hàng hóa ngoại thương?",
+    "title": "Tại sao Incoterms lại là cơ sở quan trọng để xác định giá cả hàng hóa ngoại thương?",
     "content": "Tại sao Incoterms lại là cơ sở quan trọng để xác định giá cả hàng hóa ngoại thương?",
     "options": [
       "Vì Incoterms đưa ra mức giá của hàng hóa",
@@ -5917,7 +5921,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Số lượng quy tắc",
-    "title": "Câu 237: Incoterms 2010 có bao nhiêu điều khoản:",
+    "title": "Incoterms 2010 có bao nhiêu điều khoản:",
     "content": "Incoterms 2010 có bao nhiêu điều khoản:",
     "options": [
       "9 điều",
@@ -5942,7 +5946,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc EXW",
-    "title": "Câu 238: Với điều kiện EXW — Giao hàng tại xưởng:",
+    "title": "Với điều kiện EXW — Giao hàng tại xưởng:",
     "content": "Với điều kiện EXW — Giao hàng tại xưởng:",
     "options": [
       "Người bán giao hàng tại cơ sở của người bán",
@@ -5967,7 +5971,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc FCA",
-    "title": "Câu 239: Với điều kiện FCA — Giao hàng cho người vận tải:",
+    "title": "Với điều kiện FCA — Giao hàng cho người vận tải:",
     "content": "Với điều kiện FCA — Giao hàng cho người vận tải:",
     "options": [
       "Người bán hết trách nhiệm khi giao hàng lên tàu",
@@ -5992,7 +5996,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc FAS",
-    "title": "Câu 240: Với điều kiện FAS — Giao hàng dọc mạn tàu:",
+    "title": "Với điều kiện FAS — Giao hàng dọc mạn tàu:",
     "content": "Với điều kiện FAS — Giao hàng dọc mạn tàu:",
     "options": [
       "Người bán hết trách nhiệm khi giao hàng cho người vận tải",
@@ -6017,7 +6021,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc FOB",
-    "title": "Câu 241: Với điều kiện FOB — Giao hàng lên tàu:",
+    "title": "Với điều kiện FOB — Giao hàng lên tàu:",
     "content": "Với điều kiện FOB — Giao hàng lên tàu:",
     "options": [
       "Người bán hết trách nhiệm khi giao hàng cho người vận tải",
@@ -6042,7 +6046,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Phương thức vận tải của FOB",
-    "title": "Câu 242: Điều kiện FOB áp dụng cho loại hình vận tải:",
+    "title": "Điều kiện FOB áp dụng cho loại hình vận tải:",
     "content": "Điều kiện FOB áp dụng cho loại hình vận tải:",
     "options": [
       "Vận tải đường bộ",
@@ -6067,7 +6071,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thứ tự tăng dần nghĩa vụ người bán",
-    "title": "Câu 243: Sắp xếp theo thứ tự tăng dần nghĩa vụ của người bán theo các điều kiện cơ sở giao hàng trong Incoterms 2020:",
+    "title": "Sắp xếp theo thứ tự tăng dần nghĩa vụ của người bán theo các điều kiện cơ sở giao hàng trong Incoterms 2020:",
     "content": "Sắp xếp theo thứ tự tăng dần nghĩa vụ của người bán theo các điều kiện cơ sở giao hàng trong Incoterms 2020:",
     "options": [
       "FAS, FCA, FOB, CIF",
@@ -6093,7 +6097,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Quản trị rủi ro lựa chọn Incoterms®",
-    "title": "Câu 244: Trong trường hợp bán hàng cho nhà nhập khẩu ở quốc gia nhiều rủi ro chính trị như chiến tranh, bạo động, người bán không nên lựa chọn điều kiện nào sau đây:",
+    "title": "Trong trường hợp bán hàng cho nhà nhập khẩu ở quốc gia nhiều rủi ro chính trị như chiến tranh, bạo động, người bán không nên lựa chọn điều kiện nào sau đây:",
     "content": "Trong trường hợp bán hàng cho nhà nhập khẩu ở quốc gia nhiều rủi ro chính trị như chiến tranh, bạo động, người bán không nên lựa chọn điều kiện nào sau đây:",
     "options": [
       "Nhóm E và nhóm F",
@@ -6119,7 +6123,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Cơ cấu giá FOB trong Ngoại thương",
-    "title": "Câu 245: Cách tính giá FOB nào dưới đây là chính xác?",
+    "title": "Cách tính giá FOB nào dưới đây là chính xác?",
     "content": "Cách tính giá FOB nào dưới đây là chính xác?",
     "options": [
       "EXW + vận chuyển nội địa đến cảng giao hàng + bốc hàng",
@@ -6145,7 +6149,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điểm chuyển giao rủi ro",
-    "title": "Câu 246: Những điều kiện nào sau đây khác nhau về điểm chuyển giao rủi ro:",
+    "title": "Những điều kiện nào sau đây khác nhau về điểm chuyển giao rủi ro:",
     "content": "Những điều kiện nào sau đây khác nhau về điểm chuyển giao rủi ro:",
     "options": [
       "FCA, CIP, CPT",
@@ -6171,7 +6175,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thứ tự giảm dần chi phí người mua",
-    "title": "Câu 247: Sắp xếp theo thứ tự giảm dần chi phí của người mua trong các điều kiện giao hàng theo Incoterms 2020:",
+    "title": "Sắp xếp theo thứ tự giảm dần chi phí của người mua trong các điều kiện giao hàng theo Incoterms 2020:",
     "content": "Sắp xếp theo thứ tự giảm dần chi phí của người mua trong các điều kiện giao hàng theo Incoterms 2020:",
     "options": [
       "CIF, CFR, FOB",
@@ -6197,7 +6201,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quyền vận tải",
-    "title": "Câu 248: Người mua giành quyền vận tải trong các điều kiện:",
+    "title": "Người mua giành quyền vận tải trong các điều kiện:",
     "content": "Người mua giành quyền vận tải trong các điều kiện:",
     "options": [
       "Nhóm E và nhóm F",
@@ -6223,7 +6227,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phân bổ chi phí trong CIP",
-    "title": "Câu 249: Trong điều kiện CIP, người bán không trả chi phí nào sau đây:",
+    "title": "Trong điều kiện CIP, người bán không trả chi phí nào sau đây:",
     "content": "Trong điều kiện CIP, người bán không trả chi phí nào sau đây:",
     "options": [
       "Dỡ hàng nếu chi phí dỡ hàng không thuộc hợp đồng vận tải",
@@ -6249,7 +6253,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Địa điểm ghi sau CIP",
-    "title": "Câu 250: Trong điều kiện CIP Taichung Port, Taiwan, Incoterms 2020, cảng Taichung là nơi:",
+    "title": "Trong điều kiện CIP Taichung Port, Taiwan, Incoterms 2020, cảng Taichung là nơi:",
     "content": "Trong điều kiện CIP Taichung Port, Taiwan, Incoterms 2020, cảng Taichung là nơi:",
     "options": [
       "Người bán chuyển giao rủi ro cho người mua",
@@ -6275,7 +6279,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® & Thẩm quyền trọng tài ICC",
-    "title": "Câu 251: Incoterms do Phòng Thương mại Quốc tế (ICC) phát hành. Việc dẫn chiếu áp dụng Incoterms trong hợp đồng mua bán quốc tế nghĩa là khi có tranh chấp xảy ra sẽ giải quyết theo Quy tắc Trọng tài quốc tế của ICC.",
+    "title": "Incoterms do Phòng Thương mại Quốc tế (ICC) phát hành. Việc dẫn chiếu áp dụng Incoterms trong hợp đồng mua bán quốc tế nghĩa là khi có tranh chấp xảy ra sẽ giải quyết theo Quy tắc Trọng tài quốc tế của ICC.",
     "content": "Incoterms do Phòng Thương mại Quốc tế (ICC) phát hành. Việc dẫn chiếu áp dụng Incoterms trong hợp đồng mua bán quốc tế nghĩa là khi có tranh chấp xảy ra sẽ giải quyết theo Quy tắc Trọng tài quốc tế của ICC.",
     "correctBool": false,
     "legalGround": "Incoterms® & Thẩm quyền trọng tài ICC",
@@ -6294,7 +6298,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Rủi ro trên đường vận chuyển theo CIP",
-    "title": "Câu 252: Hợp đồng mua bán quy định điều kiện cơ sở giao hàng là CIP. Trên đường vận chuyển do tránh bão, tàu phải đi đường vòng mất nhiều ngày nên hàng bị giảm chất lượng. Người mua có quyền từ chối nhận hàng.",
+    "title": "Hợp đồng mua bán quy định điều kiện cơ sở giao hàng là CIP. Trên đường vận chuyển do tránh bão, tàu phải đi đường vòng mất nhiều ngày nên hàng bị giảm chất lượng. Người mua có quyền từ chối nhận hàng.",
     "content": "Hợp đồng mua bán quy định điều kiện cơ sở giao hàng là CIP. Trên đường vận chuyển do tránh bão, tàu phải đi đường vòng mất nhiều ngày nên hàng bị giảm chất lượng. Người mua có quyền từ chối nhận hàng.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Rủi ro trên đường vận chuyển theo CIP",
@@ -6313,7 +6317,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nghĩa vụ thông báo tàu/người chuyên chở",
-    "title": "Câu 253: Điều kiện giao hàng nào sau đây sẽ có thông báo của người mua cho người bán về thông tin người chuyên chở?",
+    "title": "Điều kiện giao hàng nào sau đây sẽ có thông báo của người mua cho người bán về thông tin người chuyên chở?",
     "content": "Điều kiện giao hàng nào sau đây sẽ có thông báo của người mua cho người bán về thông tin người chuyên chở?",
     "options": [
       "EXW, FCA, FAS, FOB",
@@ -6339,7 +6343,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nghĩa vụ dỡ hàng trong DPU",
-    "title": "Câu 254: Điều kiện DPU Incoterms 2020, ai sẽ dỡ hàng tại nơi đến?",
+    "title": "Điều kiện DPU Incoterms 2020, ai sẽ dỡ hàng tại nơi đến?",
     "content": "Điều kiện DPU Incoterms 2020, ai sẽ dỡ hàng tại nơi đến?",
     "options": [
       "Người bán",
@@ -6364,7 +6368,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc dùng cho vận tải hàng không",
-    "title": "Câu 255: Khi giao hàng bằng đường hàng không, các bên trong hợp đồng mua bán hàng hóa có thể chọn điều kiện nào trong Incoterms 2020?",
+    "title": "Khi giao hàng bằng đường hàng không, các bên trong hợp đồng mua bán hàng hóa có thể chọn điều kiện nào trong Incoterms 2020?",
     "content": "Khi giao hàng bằng đường hàng không, các bên trong hợp đồng mua bán hàng hóa có thể chọn điều kiện nào trong Incoterms 2020?",
     "options": [
       "CPT, DAP, DDP",
@@ -6390,7 +6394,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Sự tách biệt điểm rủi ro & chi phí Nhóm C",
-    "title": "Câu 256: Trong các điều kiện của Incoterms 2020, điều kiện nào thể hiện đường mô tả chi phí người bán chịu dài hơn đường mô tả rủi ro?",
+    "title": "Trong các điều kiện của Incoterms 2020, điều kiện nào thể hiện đường mô tả chi phí người bán chịu dài hơn đường mô tả rủi ro?",
     "content": "Trong các điều kiện của Incoterms 2020, điều kiện nào thể hiện đường mô tả chi phí người bán chịu dài hơn đường mô tả rủi ro?",
     "options": [
       "DAP, DPU, DDP",
@@ -6416,7 +6420,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Chi phí kiểm tra bắt buộc xuất khẩu trong EXW (B7/B9)",
-    "title": "Câu 257: Khi hàng được mua bán theo điều kiện EXW, Incoterms 2020. Theo quy định của nước xuất khẩu, hàng hóa phải được kiểm tra trước khi gửi đi. Hỏi chi phí này ai chịu?",
+    "title": "Khi hàng được mua bán theo điều kiện EXW, Incoterms 2020. Theo quy định của nước xuất khẩu, hàng hóa phải được kiểm tra trước khi gửi đi. Hỏi chi phí này ai chịu?",
     "content": "Khi hàng được mua bán theo điều kiện EXW, Incoterms 2020. Theo quy định của nước xuất khẩu, hàng hóa phải được kiểm tra trước khi gửi đi. Hỏi chi phí này ai chịu?",
     "options": [
       "Người mua",
@@ -6440,7 +6444,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phân biệt EXW và FCA tại kho người bán",
-    "title": "Câu 258: Người mua nhận hàng tại kho của người bán, thuê phương tiện vận tải để chở hàng đến kho của mình. Thủ tục hải quan ở nước nhập khẩu do người mua tự lo.",
+    "title": "Người mua nhận hàng tại kho của người bán, thuê phương tiện vận tải để chở hàng đến kho của mình. Thủ tục hải quan ở nước nhập khẩu do người mua tự lo.",
     "content": "Người mua nhận hàng tại kho của người bán, thuê phương tiện vận tải để chở hàng đến kho của mình. Thủ tục hải quan ở nước nhập khẩu do người mua tự lo.",
     "options": [
       "FCA kho người mua, Incoterms 2020",
@@ -6466,7 +6470,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Vận tải đường biển",
-    "title": "Câu 259: Nếu vận tải bằng đường biển thì chọn điều kiện:",
+    "title": "Nếu vận tải bằng đường biển thì chọn điều kiện:",
     "content": "Nếu vận tải bằng đường biển thì chọn điều kiện:",
     "options": [
       "FOB",
@@ -6492,7 +6496,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nghĩa vụ người bán theo FOB",
-    "title": "Câu 260: Theo điều kiện FOB Incoterms 2020 thì:",
+    "title": "Theo điều kiện FOB Incoterms 2020 thì:",
     "content": "Theo điều kiện FOB Incoterms 2020 thì:",
     "options": [
       "Người bán làm thủ tục thông quan xuất khẩu, bốc hàng lên tàu tại cảng đi",
@@ -6518,7 +6522,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Các quy tắc chuyển rủi ro tại nơi đến",
-    "title": "Câu 261: Có bao nhiêu điều kiện giao hàng Incoterms 2010 có rủi ro chuyển giao tại nơi đến?",
+    "title": "Có bao nhiêu điều kiện giao hàng Incoterms 2010 có rủi ro chuyển giao tại nơi đến?",
     "content": "Có bao nhiêu điều kiện giao hàng Incoterms 2010 có rủi ro chuyển giao tại nơi đến?",
     "options": [
       "3 (DDP, DAP, DAT)",
@@ -6544,7 +6548,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Đánh giá rủi ro Nhóm C",
-    "title": "Câu 262: Điều kiện CFR và CIF Incoterms 2020 sẽ đảm bảo an toàn cho người mua.",
+    "title": "Điều kiện CFR và CIF Incoterms 2020 sẽ đảm bảo an toàn cho người mua.",
     "content": "Điều kiện CFR và CIF Incoterms 2020 sẽ đảm bảo an toàn cho người mua.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Đánh giá rủi ro Nhóm C",
@@ -6563,7 +6567,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Mức bảo hiểm tối thiểu trong CIF",
-    "title": "Câu 263: Nếu hợp đồng mua bán không quy định gì thêm thì theo điều kiện CIF, Incoterms 2010, người bán sẽ mua bảo hiểm:",
+    "title": "Nếu hợp đồng mua bán không quy định gì thêm thì theo điều kiện CIF, Incoterms 2010, người bán sẽ mua bảo hiểm:",
     "content": "Nếu hợp đồng mua bán không quy định gì thêm thì theo điều kiện CIF, Incoterms 2010, người bán sẽ mua bảo hiểm:",
     "options": [
       "Tối đa 110% CIF, điều kiện A",
@@ -6589,7 +6593,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 — Vi phạm thời hạn giao hàng",
-    "title": "Câu 264: Theo quy định của Incoterms 2020, nếu người bán giao hàng muộn hơn thời hạn quy định để giao hàng thì người mua có quyền từ chối nhận hàng.",
+    "title": "Theo quy định của Incoterms 2020, nếu người bán giao hàng muộn hơn thời hạn quy định để giao hàng thì người mua có quyền từ chối nhận hàng.",
     "content": "Theo quy định của Incoterms 2020, nếu người bán giao hàng muộn hơn thời hạn quy định để giao hàng thì người mua có quyền từ chối nhận hàng.",
     "correctBool": false,
     "legalGround": "Incoterms® 2020 — Vi phạm thời hạn giao hàng",
@@ -6608,7 +6612,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc CFR",
-    "title": "Câu 265: Người bán thuê phương tiện vận tải, trả cước, làm thủ tục hải quan cho hàng hóa. Người mua chịu rủi ro từ khi hàng xếp lên tàu tại cảng đi. Điều kiện Incoterms 2020 phù hợp là:",
+    "title": "Người bán thuê phương tiện vận tải, trả cước, làm thủ tục hải quan cho hàng hóa. Người mua chịu rủi ro từ khi hàng xếp lên tàu tại cảng đi. Điều kiện Incoterms 2020 phù hợp là:",
     "content": "Người bán thuê phương tiện vận tải, trả cước, làm thủ tục hải quan cho hàng hóa. Người mua chịu rủi ro từ khi hàng xếp lên tàu tại cảng đi. Điều kiện Incoterms 2020 phù hợp là:",
     "options": [
       "CFR",
@@ -6634,7 +6638,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — FCA tại kho người bán cho hàng không",
-    "title": "Câu 266: Hàng hóa vận chuyển từ sân bay Narita đến sân bay Tân Sơn Nhất. Người bán làm thủ tục hải quan xuất khẩu, giao hàng tại kho của người bán là hết nghĩa vụ. Điều kiện phù hợp là:",
+    "title": "Hàng hóa vận chuyển từ sân bay Narita đến sân bay Tân Sơn Nhất. Người bán làm thủ tục hải quan xuất khẩu, giao hàng tại kho của người bán là hết nghĩa vụ. Điều kiện phù hợp là:",
     "content": "Hàng hóa vận chuyển từ sân bay Narita đến sân bay Tân Sơn Nhất. Người bán làm thủ tục hải quan xuất khẩu, giao hàng tại kho của người bán là hết nghĩa vụ. Điều kiện phù hợp là:",
     "options": [
       "FCA kho người bán, Incoterms 2020",
@@ -6660,7 +6664,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc DPU",
-    "title": "Câu 267: Người bán chịu chi phí và rủi ro đưa hàng đến nơi đến. Người mua chịu trách nhiệm với hàng hóa từ khi hàng được đưa vào CFS cảng đến. Điều kiện Incoterms 2020 phù hợp là:",
+    "title": "Người bán chịu chi phí và rủi ro đưa hàng đến nơi đến. Người mua chịu trách nhiệm với hàng hóa từ khi hàng được đưa vào CFS cảng đến. Điều kiện Incoterms 2020 phù hợp là:",
     "content": "Người bán chịu chi phí và rủi ro đưa hàng đến nơi đến. Người mua chịu trách nhiệm với hàng hóa từ khi hàng được đưa vào CFS cảng đến. Điều kiện Incoterms 2020 phù hợp là:",
     "options": [
       "DDP",
@@ -6686,7 +6690,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc DAT (2020 là DPU)",
-    "title": "Câu 268: Theo điều kiện DAT Incoterms 2010 thì nghĩa vụ dỡ hàng khỏi phương tiện vận tải tại nơi đến thuộc về: (2020: DPU)",
+    "title": "Theo điều kiện DAT Incoterms 2010 thì nghĩa vụ dỡ hàng khỏi phương tiện vận tải tại nơi đến thuộc về: (2020: DPU)",
     "content": "Theo điều kiện DAT Incoterms 2010 thì nghĩa vụ dỡ hàng khỏi phương tiện vận tải tại nơi đến thuộc về: (2020: DPU)",
     "options": [
       "Người bán",
@@ -6712,7 +6716,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro chặng chính trong CIF",
-    "title": "Câu 269: Hợp đồng dẫn chiếu điều kiện CIF Incoterms 2020, trên đường vận chuyển hàng bị hư hỏng do nước tràn vào hầm tàu, rủi ro này ai chịu?",
+    "title": "Hợp đồng dẫn chiếu điều kiện CIF Incoterms 2020, trên đường vận chuyển hàng bị hư hỏng do nước tràn vào hầm tàu, rủi ro này ai chịu?",
     "content": "Hợp đồng dẫn chiếu điều kiện CIF Incoterms 2020, trên đường vận chuyển hàng bị hư hỏng do nước tràn vào hầm tàu, rủi ro này ai chịu?",
     "options": [
       "Người bán",
@@ -6738,7 +6742,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Kiểm tra, đóng gói trong EXW (A8)",
-    "title": "Câu 270: Theo điều kiện EXW Incoterms 2020, chi phí kiểm tra hàng hóa, đóng gói bao bì thuộc về bên nào?",
+    "title": "Theo điều kiện EXW Incoterms 2020, chi phí kiểm tra hàng hóa, đóng gói bao bì thuộc về bên nào?",
     "content": "Theo điều kiện EXW Incoterms 2020, chi phí kiểm tra hàng hóa, đóng gói bao bì thuộc về bên nào?",
     "options": [
       "Bên bán",
@@ -6763,7 +6767,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc FOB",
-    "title": "Câu 271: Hàng hóa là gạo đóng trong bao đay xếp vào hầm tàu. Người mua thuê tàu trả cước, mua bảo hiểm cho hàng hóa. Rủi ro được chuyển từ người bán sang người mua khi hàng xếp lên tàu. Điều kiện Incoterms 2020 phù hợp là:",
+    "title": "Hàng hóa là gạo đóng trong bao đay xếp vào hầm tàu. Người mua thuê tàu trả cước, mua bảo hiểm cho hàng hóa. Rủi ro được chuyển từ người bán sang người mua khi hàng xếp lên tàu. Điều kiện Incoterms 2020 phù hợp là:",
     "content": "Hàng hóa là gạo đóng trong bao đay xếp vào hầm tàu. Người mua thuê tàu trả cước, mua bảo hiểm cho hàng hóa. Rủi ro được chuyển từ người bán sang người mua khi hàng xếp lên tàu. Điều kiện Incoterms 2020 phù hợp là:",
     "options": [
       "CFR",
@@ -6789,7 +6793,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thông quan XNK trong EXW",
-    "title": "Câu 272: Theo điều kiện EXW Incoterms 2020 thì bên nào sẽ phải làm thủ tục thông quan xuất khẩu và nhập khẩu (nếu có)?",
+    "title": "Theo điều kiện EXW Incoterms 2020 thì bên nào sẽ phải làm thủ tục thông quan xuất khẩu và nhập khẩu (nếu có)?",
     "content": "Theo điều kiện EXW Incoterms 2020 thì bên nào sẽ phải làm thủ tục thông quan xuất khẩu và nhập khẩu (nếu có)?",
     "options": [
       "Bên bán làm thủ tục xuất khẩu, bên mua làm thủ tục nhập khẩu.",
@@ -6815,7 +6819,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Mục đích dẫn chiếu vào hợp đồng",
-    "title": "Câu 273: Việc dẫn chiếu Incoterms trong hợp đồng mua bán hàng hóa quốc tế nhằm mục đích gì?",
+    "title": "Việc dẫn chiếu Incoterms trong hợp đồng mua bán hàng hóa quốc tế nhằm mục đích gì?",
     "content": "Việc dẫn chiếu Incoterms trong hợp đồng mua bán hàng hóa quốc tế nhằm mục đích gì?",
     "options": [
       "Để áp dụng khi pháp luật quốc gia của hai bên không có bất kỳ quy định nào về vấn đề đó.",
@@ -6841,7 +6845,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thủ tục thông quan xuất khẩu",
-    "title": "Câu 274: Bên bán không phải làm thủ tục thông quan xuất khẩu trong điều kiện nào của Incoterms?",
+    "title": "Bên bán không phải làm thủ tục thông quan xuất khẩu trong điều kiện nào của Incoterms?",
     "content": "Bên bán không phải làm thủ tục thông quan xuất khẩu trong điều kiện nào của Incoterms?",
     "options": [
       "EXW",
@@ -6867,7 +6871,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FAS",
-    "title": "Câu 275: Nội dung nào đúng theo điều kiện FAS Incoterms 2020?",
+    "title": "Nội dung nào đúng theo điều kiện FAS Incoterms 2020?",
     "content": "Nội dung nào đúng theo điều kiện FAS Incoterms 2020?",
     "options": [
       "Bên bán sẽ chịu chi phí và rủi ro về hàng hóa tới cảng đến quy định.",
@@ -6893,7 +6897,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Tính chất không bắt buộc",
-    "title": "Câu 276: Nhận định nào sau đây là sai?",
+    "title": "Nhận định nào sau đây là sai?",
     "content": "Nhận định nào sau đây là sai?",
     "options": [
       "Incoterms có thể được áp dụng trong mọi hợp đồng mua bán hàng hóa quốc tế.",
@@ -6919,7 +6923,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phạm vi không điều chỉnh",
-    "title": "Câu 277: Vấn đề nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Incoterms?",
+    "title": "Vấn đề nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Incoterms?",
     "content": "Vấn đề nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Incoterms?",
     "options": [
       "Trách nhiệm chịu chi phí của mỗi bên",
@@ -6945,7 +6949,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Cú pháp dẫn chiếu EXW & FCA",
-    "title": "Câu 278: Điền nội dung phù hợp vào chỗ trống: EXW/FCA (_____) Incoterms 2020.",
+    "title": "Điền nội dung phù hợp vào chỗ trống: EXW/FCA (_____) Incoterms 2020.",
     "content": "Điền nội dung phù hợp vào chỗ trống: EXW/FCA (_____) Incoterms 2020.",
     "options": [
       "Cảng đến quy định",
@@ -6971,7 +6975,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Đối tượng áp dụng",
-    "title": "Câu 279: Incoterms được sử dụng/áp dụng cho hợp đồng có đối tượng nào sau đây?",
+    "title": "Incoterms được sử dụng/áp dụng cho hợp đồng có đối tượng nào sau đây?",
     "content": "Incoterms được sử dụng/áp dụng cho hợp đồng có đối tượng nào sau đây?",
     "options": [
       "Mọi loại hàng hóa",
@@ -6997,7 +7001,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Cơ quan soạn thảo & ban hành",
-    "title": "Câu 280: Các quy tắc Incoterms do tổ chức nào ban hành?",
+    "title": "Các quy tắc Incoterms do tổ chức nào ban hành?",
     "content": "Các quy tắc Incoterms do tổ chức nào ban hành?",
     "options": [
       "Tổ chức Thương mại Thế giới (WTO)",
@@ -7023,7 +7027,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Cú pháp dẫn chiếu CFR & CIF",
-    "title": "Câu 281: Điền nội dung phù hợp vào chỗ trống: CFR/CIF (...) Incoterms 2020.",
+    "title": "Điền nội dung phù hợp vào chỗ trống: CFR/CIF (...) Incoterms 2020.",
     "content": "Điền nội dung phù hợp vào chỗ trống: CFR/CIF (...) Incoterms 2020.",
     "options": [
       "Tên địa điểm giao hàng ở cảng đi",
@@ -7049,7 +7053,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Quy tắc FCA tại xưởng người bán",
-    "title": "Câu 282: Điều kiện FCA của Incoterms 2010 quy định nếu người mua yêu cầu giao hàng tại xưởng của người bán thì ai có trách nhiệm xếp hàng lên phương tiện vận tải?",
+    "title": "Điều kiện FCA của Incoterms 2010 quy định nếu người mua yêu cầu giao hàng tại xưởng của người bán thì ai có trách nhiệm xếp hàng lên phương tiện vận tải?",
     "content": "Điều kiện FCA của Incoterms 2010 quy định nếu người mua yêu cầu giao hàng tại xưởng của người bán thì ai có trách nhiệm xếp hàng lên phương tiện vận tải?",
     "options": [
       "Người mua",
@@ -7075,7 +7079,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Vận đơn \"On Board\" trong FCA (A6/B6)",
-    "title": "Câu 283: Người bán và người mua thỏa thuận điều kiện FCA Incoterms 2020. Người vận chuyển sau khi nhận hàng tại cơ sở sản xuất đã vận chuyển hàng đến cảng đi để xếp hàng lên tàu. Chọn đáp án “không đúng” trong trường hợp này:",
+    "title": "Người bán và người mua thỏa thuận điều kiện FCA Incoterms 2020. Người vận chuyển sau khi nhận hàng tại cơ sở sản xuất đã vận chuyển hàng đến cảng đi để xếp hàng lên tàu. Chọn đáp án “không đúng” trong trường hợp này:",
     "content": "Người bán và người mua thỏa thuận điều kiện FCA Incoterms 2020. Người vận chuyển sau khi nhận hàng tại cơ sở sản xuất đã vận chuyển hàng đến cảng đi để xếp hàng lên tàu. Chọn đáp án “không đúng” trong trường hợp này:",
     "options": [
       "Người mua phải chỉ định người vận chuyển phát hành B/L ghi chú “on board” nếu người bán và người mua có thỏa thuận trong hợp đồng mua bán hàng hóa.",
@@ -7101,7 +7105,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — So sánh CIP và CPT",
-    "title": "Câu 284: Sự khác biệt giữa CIP và CPT trong Incoterms 2010 là gì?",
+    "title": "Sự khác biệt giữa CIP và CPT trong Incoterms 2010 là gì?",
     "content": "Sự khác biệt giữa CIP và CPT trong Incoterms 2010 là gì?",
     "options": [
       "Người mua ký hợp đồng bảo hiểm cho rủi ro mất mát hoặc hư hỏng hàng hóa của mình.",
@@ -7127,7 +7131,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Bảo hiểm trong CIP",
-    "title": "Câu 285: Người bán và người mua thỏa thuận điều kiện CIP Incoterms 2020. Chọn đáp án đúng:",
+    "title": "Người bán và người mua thỏa thuận điều kiện CIP Incoterms 2020. Chọn đáp án đúng:",
     "content": "Người bán và người mua thỏa thuận điều kiện CIP Incoterms 2020. Chọn đáp án đúng:",
     "options": [
       "Người bán phải mua bảo hiểm tối thiểu loại C.",
@@ -7153,7 +7157,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA (A2)",
-    "title": "Câu 286: Người bán hoàn thành nghĩa vụ giao hàng theo điều kiện FCA Incoterms 2020 khi:",
+    "title": "Người bán hoàn thành nghĩa vụ giao hàng theo điều kiện FCA Incoterms 2020 khi:",
     "content": "Người bán hoàn thành nghĩa vụ giao hàng theo điều kiện FCA Incoterms 2020 khi:",
     "options": [
       "Hàng sẵn sàng để bốc lên xe tải do người mua chỉ định tại xưởng của người bán",
@@ -7179,7 +7183,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nghĩa vụ bảo hiểm trong CIP",
-    "title": "Câu 287: Nghĩa vụ mua bảo hiểm của người bán theo CIP 2020:",
+    "title": "Nghĩa vụ mua bảo hiểm của người bán theo CIP 2020:",
     "content": "Nghĩa vụ mua bảo hiểm của người bán theo CIP 2020:",
     "options": [
       "Giá trị bảo hiểm tối thiểu = 110% tổng giá HĐ",
@@ -7205,7 +7209,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc DDP (không bao gồm dỡ hàng)",
-    "title": "Câu 288: Nhận định nào sau đây là chưa chính xác theo DDP 2020:",
+    "title": "Nhận định nào sau đây là chưa chính xác theo DDP 2020:",
     "content": "Nhận định nào sau đây là chưa chính xác theo DDP 2020:",
     "options": [
       "Người bán làm thủ tục thông quan xuất khẩu",
@@ -7231,7 +7235,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ thuê PTVT (Nhóm F vs Nhóm E)",
-    "title": "Câu 289: Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
+    "title": "Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
     "content": "Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
     "options": [
       "Nhóm E",
@@ -7257,7 +7261,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm ghi sau CFR",
-    "title": "Câu 290: Hãy chỉ ra một phát biểu không chính xác trong các phát biểu dưới đây:",
+    "title": "Hãy chỉ ra một phát biểu không chính xác trong các phát biểu dưới đây:",
     "content": "Hãy chỉ ra một phát biểu không chính xác trong các phát biểu dưới đây:",
     "options": [
       "Trong Incoterms 2010, có 10 điều kiện trong đó người bán làm thủ tục hải quan xuất khẩu",
@@ -7283,7 +7287,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chứng từ giao hàng trong FCA",
-    "title": "Câu 291: Nếu không có thỏa thuận nào khác, việc người bán trong điều kiện FCA, Incoterms 2010 lấy được một biên lai nhận hàng để xếp chứng tỏ:",
+    "title": "Nếu không có thỏa thuận nào khác, việc người bán trong điều kiện FCA, Incoterms 2010 lấy được một biên lai nhận hàng để xếp chứng tỏ:",
     "content": "Nếu không có thỏa thuận nào khác, việc người bán trong điều kiện FCA, Incoterms 2010 lấy được một biên lai nhận hàng để xếp chứng tỏ:",
     "options": [
       "Người bán đã hoàn thành nghĩa vụ giao hàng",
@@ -7307,7 +7311,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Phân chia chi phí dỡ hàng trong CIF",
-    "title": "Câu 292: Chi phí xếp và dỡ hàng trong điều kiện CIF, Incoterms 2010 được phân chia như thế nào?",
+    "title": "Chi phí xếp và dỡ hàng trong điều kiện CIF, Incoterms 2010 được phân chia như thế nào?",
     "content": "Chi phí xếp và dỡ hàng trong điều kiện CIF, Incoterms 2010 được phân chia như thế nào?",
     "options": [
       "Người bán trả chi phí xếp hàng và dỡ hàng",
@@ -7332,7 +7336,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc CPT",
-    "title": "Câu 293: Bán hàng theo điều kiện CPT, Incoterms 2010 đồng nghĩa với việc:",
+    "title": "Bán hàng theo điều kiện CPT, Incoterms 2010 đồng nghĩa với việc:",
     "content": "Bán hàng theo điều kiện CPT, Incoterms 2010 đồng nghĩa với việc:",
     "options": [
       "Địa điểm giao hàng nằm ở nước nhập khẩu",
@@ -7358,7 +7362,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "So sánh Incoterms 2010 và Incoterms 2000 — DAT thay thế DEQ",
-    "title": "Câu 294: Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào của Incoterms 2000?",
+    "title": "Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào của Incoterms 2000?",
     "content": "Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào của Incoterms 2000?",
     "options": [
       "DES",
@@ -7384,7 +7388,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2010/2020 — Thuế VAT nhập khẩu trong DDP",
-    "title": "Câu 295: Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
+    "title": "Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
     "content": "Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
     "correctBool": true,
     "legalGround": "Incoterms® 2010/2020 — Thuế VAT nhập khẩu trong DDP",
@@ -7403,7 +7407,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Bản chất pháp lý của Incoterms®",
-    "title": "Câu 296: Incoterms là:",
+    "title": "Incoterms là:",
     "content": "Incoterms là:",
     "options": [
       "Tập quán thương mại quốc tế",
@@ -7429,7 +7433,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ thuê phương tiện vận tải (B3a)",
-    "title": "Câu 297: Theo điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
+    "title": "Theo điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
     "content": "Theo điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người mua có nghĩa vụ thuê phương tiện vận tải?",
     "options": [
       "EXW",
@@ -7455,7 +7459,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Rủi ro quá cảnh trong DAT",
-    "title": "Câu 298: Nếu hàng hóa bị bắt giữ trong quá trình quá cảnh qua các quốc gia trước khi về tới nước nhập khẩu, người bán DAT, Incoterms 2010 sẽ:",
+    "title": "Nếu hàng hóa bị bắt giữ trong quá trình quá cảnh qua các quốc gia trước khi về tới nước nhập khẩu, người bán DAT, Incoterms 2010 sẽ:",
     "content": "Nếu hàng hóa bị bắt giữ trong quá trình quá cảnh qua các quốc gia trước khi về tới nước nhập khẩu, người bán DAT, Incoterms 2010 sẽ:",
     "options": [
       "Phải chịu mọi rủi ro và chi phí phát sinh",
@@ -7479,7 +7483,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ bảo hiểm bổ sung trong CIP",
-    "title": "Câu 299: Phát biểu nào sau đây về nghĩa vụ bảo hiểm của người bán CIP, Incoterms 2010 không đúng?",
+    "title": "Phát biểu nào sau đây về nghĩa vụ bảo hiểm của người bán CIP, Incoterms 2010 không đúng?",
     "content": "Phát biểu nào sau đây về nghĩa vụ bảo hiểm của người bán CIP, Incoterms 2010 không đúng?",
     "options": [
       "Người bán chỉ phải mua bảo hiểm tối thiểu",
@@ -7505,7 +7509,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm giao hàng trong DAP",
-    "title": "Câu 300: Bán hàng theo điều kiện DAP, Incoterms 2010 không đồng nghĩa với việc:",
+    "title": "Bán hàng theo điều kiện DAP, Incoterms 2010 không đồng nghĩa với việc:",
     "content": "Bán hàng theo điều kiện DAP, Incoterms 2010 không đồng nghĩa với việc:",
     "options": [
       "Địa điểm giao hàng nằm ở nước xuất khẩu",
@@ -7531,7 +7535,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "So sánh Incoterms 2010 và Incoterms 2000 — DAP thay thế DAF, DES, DDU",
-    "title": "Câu 301: Điều kiện DAP, Incoterms 2010 không thể thay thế cho điều kiện nào của Incoterms 2000?",
+    "title": "Điều kiện DAP, Incoterms 2010 không thể thay thế cho điều kiện nào của Incoterms 2000?",
     "content": "Điều kiện DAP, Incoterms 2010 không thể thay thế cho điều kiện nào của Incoterms 2000?",
     "options": [
       "DES",
@@ -7557,7 +7561,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2010/2020 — Thuế VAT trong DDP",
-    "title": "Câu 302: Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
+    "title": "Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
     "content": "Nếu không có thỏa thuận khác, người bán DDP phải nộp thuế VAT nhập khẩu.",
     "correctBool": true,
     "legalGround": "Incoterms® 2010/2020 — Thuế VAT trong DDP",
@@ -7576,7 +7580,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Giới hạn phạm vi điều chỉnh",
-    "title": "Câu 303: Khi soạn thảo hợp đồng, không nên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010” vì:",
+    "title": "Khi soạn thảo hợp đồng, không nên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010” vì:",
     "content": "Khi soạn thảo hợp đồng, không nên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010” vì:",
     "options": [
       "Incoterms 2010 chưa được sử dụng phổ biến",
@@ -7602,7 +7606,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms 2010 vs 2000 — DAP vs DEQ",
-    "title": "Câu 304: Điều kiện DAP, Incoterms 2010 không thay thế cho điều kiện nào trong Incoterms 2000?",
+    "title": "Điều kiện DAP, Incoterms 2010 không thay thế cho điều kiện nào trong Incoterms 2000?",
     "content": "Điều kiện DAP, Incoterms 2010 không thay thế cho điều kiện nào trong Incoterms 2000?",
     "options": [
       "DEQ",
@@ -7628,7 +7632,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ viết tắt CFR (Cost and Freight)",
-    "title": "Câu 305: “C” trong điều kiện CFR, Incoterms 2010 được hiểu là:",
+    "title": "“C” trong điều kiện CFR, Incoterms 2010 được hiểu là:",
     "content": "“C” trong điều kiện CFR, Incoterms 2010 được hiểu là:",
     "options": [
       "Giá hàng",
@@ -7653,7 +7657,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Nghĩa vụ dỡ hàng trong DDP",
-    "title": "Câu 306: Trong điều kiện DDP, Incoterms 2010, người bán không có nghĩa vụ:",
+    "title": "Trong điều kiện DDP, Incoterms 2010, người bán không có nghĩa vụ:",
     "content": "Trong điều kiện DDP, Incoterms 2010, người bán không có nghĩa vụ:",
     "options": [
       "Chuyên chở hàng hóa tới địa điểm giao hàng quy định",
@@ -7679,7 +7683,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2010 — Chi phí dỡ hàng trong CIF",
-    "title": "Câu 307: Người bán chịu chi phí dỡ hàng nếu bán hàng theo điều kiện CIF, Incoterms 2010.",
+    "title": "Người bán chịu chi phí dỡ hàng nếu bán hàng theo điều kiện CIF, Incoterms 2010.",
     "content": "Người bán chịu chi phí dỡ hàng nếu bán hàng theo điều kiện CIF, Incoterms 2010.",
     "correctBool": false,
     "legalGround": "Incoterms® 2010 — Chi phí dỡ hàng trong CIF",
@@ -7698,7 +7702,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ bảo hiểm trong CIP",
-    "title": "Câu 308: Theo điều kiện CIP, Incoterms 2010, người bán có nghĩa vụ:",
+    "title": "Theo điều kiện CIP, Incoterms 2010, người bán có nghĩa vụ:",
     "content": "Theo điều kiện CIP, Incoterms 2010, người bán có nghĩa vụ:",
     "options": [
       "Người bán sẽ mua bảo hiểm theo điều kiện bảo hiểm tối thiểu",
@@ -7724,7 +7728,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Sắp xếp nghĩa vụ người bán giảm dần",
-    "title": "Câu 309: Hãy sắp xếp các điều kiện Incoterms 2010 sao cho nghĩa vụ của người bán giảm dần:",
+    "title": "Hãy sắp xếp các điều kiện Incoterms 2010 sao cho nghĩa vụ của người bán giảm dần:",
     "content": "Hãy sắp xếp các điều kiện Incoterms 2010 sao cho nghĩa vụ của người bán giảm dần:",
     "options": [
       "CIF, CFR, CIP, CPT",
@@ -7750,7 +7754,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nhóm điều kiện người mua thuê vận tải",
-    "title": "Câu 310: Trong nhóm điều kiện nào sau đây của Incoterms 2010, người mua có nghĩa vụ vận tải?",
+    "title": "Trong nhóm điều kiện nào sau đây của Incoterms 2010, người mua có nghĩa vụ vận tải?",
     "content": "Trong nhóm điều kiện nào sau đây của Incoterms 2010, người mua có nghĩa vụ vận tải?",
     "options": [
       "Nhóm E",
@@ -7776,7 +7780,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2010 — Chứng từ điện tử",
-    "title": "Câu 311: Theo Incoterms 2010, tất cả các loại chứng từ đều được phép phát hành dưới dạng điện tử.",
+    "title": "Theo Incoterms 2010, tất cả các loại chứng từ đều được phép phát hành dưới dạng điện tử.",
     "content": "Theo Incoterms 2010, tất cả các loại chứng từ đều được phép phát hành dưới dạng điện tử.",
     "correctBool": true,
     "legalGround": "Incoterms® 2010 — Chứng từ điện tử",
@@ -7795,7 +7799,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Bản chất pháp lý",
-    "title": "Câu 312: Incoterms 2010 là:",
+    "title": "Incoterms 2010 là:",
     "content": "Incoterms 2010 là:",
     "options": [
       "Điều ước quốc tế",
@@ -7821,7 +7825,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Kỹ thuật soạn thảo điều khoản luật áp dụng",
-    "title": "Câu 313: Khi soạn thảo hợp đồng, các bên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010”.",
+    "title": "Khi soạn thảo hợp đồng, các bên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010”.",
     "content": "Khi soạn thảo hợp đồng, các bên quy định: “Các vấn đề chưa được làm rõ trong hợp đồng này sẽ giải thích theo Incoterms 2010”.",
     "options": [
       "Quy định như vậy là hợp lý",
@@ -7845,7 +7849,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms 2010 vs 2000 — DAT thay thế DEQ",
-    "title": "Câu 314: Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào trong Incoterms 2000?",
+    "title": "Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào trong Incoterms 2000?",
     "content": "Điều kiện DAT, Incoterms 2010 có thể thay thế cho điều kiện nào trong Incoterms 2000?",
     "options": [
       "DEQ",
@@ -7871,7 +7875,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ viết tắt CPT (Carriage Paid To)",
-    "title": "Câu 315: “C” trong điều kiện CPT, Incoterms 2010 được hiểu là:",
+    "title": "“C” trong điều kiện CPT, Incoterms 2010 được hiểu là:",
     "content": "“C” trong điều kiện CPT, Incoterms 2010 được hiểu là:",
     "options": [
       "Giá hàng",
@@ -7896,7 +7900,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Phương thức giao hàng trong CIP",
-    "title": "Câu 316: Trong điều kiện CIP, Incoterms 2010, người bán giao hàng như thế nào?",
+    "title": "Trong điều kiện CIP, Incoterms 2010, người bán giao hàng như thế nào?",
     "content": "Trong điều kiện CIP, Incoterms 2010, người bán giao hàng như thế nào?",
     "options": [
       "Giao lên PTVT do người mua chỉ định",
@@ -7922,7 +7926,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "true_false",
     "lawReference": "Incoterms® 2010/2020 — Chi phí xếp hàng trong FOB",
-    "title": "Câu 317: Người bán chịu chi phí xếp hàng lên tàu nếu bán hàng theo điều kiện FOB, Incoterms 2010.",
+    "title": "Người bán chịu chi phí xếp hàng lên tàu nếu bán hàng theo điều kiện FOB, Incoterms 2010.",
     "content": "Người bán chịu chi phí xếp hàng lên tàu nếu bán hàng theo điều kiện FOB, Incoterms 2010.",
     "correctBool": true,
     "legalGround": "Incoterms® 2010/2020 — Chi phí xếp hàng trong FOB",
@@ -7941,7 +7945,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Địa điểm xếp hàng cụ thể trong FOB (A4/A2)",
-    "title": "Câu 318: Theo điều kiện FOB, Incoterms 2010, nếu người mua không chỉ rõ địa điểm xếp hàng cụ thể:",
+    "title": "Theo điều kiện FOB, Incoterms 2010, nếu người mua không chỉ rõ địa điểm xếp hàng cụ thể:",
     "content": "Theo điều kiện FOB, Incoterms 2010, nếu người mua không chỉ rõ địa điểm xếp hàng cụ thể:",
     "options": [
       "Người bán sẽ lựa chọn địa điểm phù hợp nhất tại cảng xếp hàng",
@@ -7967,7 +7971,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ giảm dần của người mua",
-    "title": "Câu 319: Hãy sắp xếp các điều kiện Incoterms 2010 theo nghĩa vụ giảm dần của người mua:",
+    "title": "Hãy sắp xếp các điều kiện Incoterms 2010 theo nghĩa vụ giảm dần của người mua:",
     "content": "Hãy sắp xếp các điều kiện Incoterms 2010 theo nghĩa vụ giảm dần của người mua:",
     "options": [
       "CIF, CFR, CIP, CPT",
@@ -7993,7 +7997,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Mức bảo hiểm mặc định của CIF",
-    "title": "Câu 320: Hàng hóa được mua bán theo điều kiện CIF Incoterms 2010, nếu trong hợp đồng mua bán không quy định gì về mua bảo hiểm, người xuất khẩu sẽ mua bảo hiểm theo điều kiện:",
+    "title": "Hàng hóa được mua bán theo điều kiện CIF Incoterms 2010, nếu trong hợp đồng mua bán không quy định gì về mua bảo hiểm, người xuất khẩu sẽ mua bảo hiểm theo điều kiện:",
     "content": "Hàng hóa được mua bán theo điều kiện CIF Incoterms 2010, nếu trong hợp đồng mua bán không quy định gì về mua bảo hiểm, người xuất khẩu sẽ mua bảo hiểm theo điều kiện:",
     "options": [
       "A ICC 1982",
@@ -8019,7 +8023,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Trách nhiệm tối đa của người bán",
-    "title": "Câu 321: Trong TMQT, người bán chịu trách nhiệm tối đa theo điều kiện nào của Incoterms 2010?",
+    "title": "Trong TMQT, người bán chịu trách nhiệm tối đa theo điều kiện nào của Incoterms 2010?",
     "content": "Trong TMQT, người bán chịu trách nhiệm tối đa theo điều kiện nào của Incoterms 2010?",
     "options": [
       "EXW",
@@ -8045,7 +8049,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Phân nhóm theo phương thức vận tải",
-    "title": "Câu 322: Incoterms (ICC) chia làm:",
+    "title": "Incoterms (ICC) chia làm:",
     "content": "Incoterms (ICC) chia làm:",
     "options": [
       "02 nhóm",
@@ -8071,7 +8075,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Khái niệm \"On Board\" & Tập quán cảng",
-    "title": "Câu 323: Thế nào là \"đặt\" hàng \"lên tàu\" (on board) trong FOB, CFR và CIF?",
+    "title": "Thế nào là \"đặt\" hàng \"lên tàu\" (on board) trong FOB, CFR và CIF?",
     "content": "Thế nào là \"đặt\" hàng \"lên tàu\" (on board) trong FOB, CFR và CIF?",
     "options": [
       "Hàng hóa được coi là \"lên tàu\" khi nằm dưới móc cẩu của tàu.",
@@ -8097,7 +8101,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Bảo hiểm trong CIF (A5)",
-    "title": "Câu 324: Mức bảo hiểm và số tiền bảo hiểm tối thiểu phải mua trong giao dịch CIF Incoterms® 2020 là gì?",
+    "title": "Mức bảo hiểm và số tiền bảo hiểm tối thiểu phải mua trong giao dịch CIF Incoterms® 2020 là gì?",
     "content": "Mức bảo hiểm và số tiền bảo hiểm tối thiểu phải mua trong giao dịch CIF Incoterms® 2020 là gì?",
     "options": [
       "Bảo hiểm điều kiện tối thiểu cho 90% giá trị hợp đồng",
@@ -8123,7 +8127,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro do người mua không thông quan NK trong DAP (B3/B7/B9)",
-    "title": "Câu 325: Một người mua ở Hà Nội, Việt Nam mua hàng từ Quảng Tây, Trung Quốc theo hợp đồng dẫn chiếu điều kiện DAP Hà Nội, Việt Nam Incoterms 2020. Trong quá trình vận chuyển, hàng bị giữ lại tại cửa khẩu Lào Cai, Việt Nam do thiếu giấy phép nhập khẩu. Các chi phí lưu kho ngoại quan phát sinh trong thời gian xin giấy phép khiến hàng đến Hà Nội trễ và bị hư hỏng.\n(1) Ai chịu trách nhiệm đối với các chi phí lưu kho phát sinh?\n(2) Ai chịu trách nhiệm đối với tổn thất hàng hóa bị hư hỏng do lưu tại kho ngoại quan?",
+    "title": "Một người mua ở Hà Nội, Việt Nam mua hàng từ Quảng Tây, Trung Quốc theo hợp đồng dẫn chiếu điều kiện DAP Hà Nội, Việt Nam Incoterms 2020. Trong quá trình vận chuyển, hàng bị giữ lại tại cửa khẩu Lào Cai, Việt Nam do thiếu giấy phép nhập khẩu. Các chi phí lưu kho ngoại quan phát sinh trong thời gian xin giấy phép khiến hàng đến Hà Nội trễ và bị hư hỏng.\n(1) Ai chịu trách nhiệm đối với các chi phí lưu kho phát sinh?\n(2) Ai chịu trách nhiệm đối với tổn thất hàng hóa bị hư hỏng do lưu tại kho ngoại quan?",
     "content": "Một người mua ở Hà Nội, Việt Nam mua hàng từ Quảng Tây, Trung Quốc theo hợp đồng dẫn chiếu điều kiện DAP Hà Nội, Việt Nam Incoterms 2020. Trong quá trình vận chuyển, hàng bị giữ lại tại cửa khẩu Lào Cai, Việt Nam do thiếu giấy phép nhập khẩu. Các chi phí lưu kho ngoại quan phát sinh trong thời gian xin giấy phép khiến hàng đến Hà Nội trễ và bị hư hỏng.\n(1) Ai chịu trách nhiệm đối với các chi phí lưu kho phát sinh?\n(2) Ai chịu trách nhiệm đối với tổn thất hàng hóa bị hư hỏng do lưu tại kho ngoại quan?",
     "options": [
       "Người bán chịu trách nhiệm đối với mọi chi phí phát sinh và mọi tổn thất liên quan đến hàng hóa bị hư hỏng",
@@ -8149,7 +8153,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Thuật ngữ viết tắt",
-    "title": "Câu 326: Incoterm là viết tắt của:",
+    "title": "Incoterm là viết tắt của:",
     "content": "Incoterm là viết tắt của:",
     "options": [
       "International Commercial Terms",
@@ -8175,7 +8179,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Cấu trúc 10 nhóm nghĩa vụ A1–A10 / B1–B10",
-    "title": "Câu 327: Mỗi bên có bao nhiêu nhóm trách nhiệm trong quy tắc Incoterms 2010?",
+    "title": "Mỗi bên có bao nhiêu nhóm trách nhiệm trong quy tắc Incoterms 2010?",
     "content": "Mỗi bên có bao nhiêu nhóm trách nhiệm trong quy tắc Incoterms 2010?",
     "options": [
       "2",
@@ -8201,7 +8205,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Hàng hóa hữu hình động sản",
-    "title": "Câu 328: Loại hàng hóa nào dưới đây có thể sử dụng Incoterms?",
+    "title": "Loại hàng hóa nào dưới đây có thể sử dụng Incoterms?",
     "content": "Loại hàng hóa nào dưới đây có thể sử dụng Incoterms?",
     "options": [
       "Mua bán phần mềm",
@@ -8227,7 +8231,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Tiêu chí phân loại",
-    "title": "Câu 329: Việc phân loại Incoterms dựa trên:",
+    "title": "Việc phân loại Incoterms dựa trên:",
     "content": "Việc phân loại Incoterms dựa trên:",
     "options": [
       "Tên của quy tắc",
@@ -8253,7 +8257,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Nội dung trọng tâm",
-    "title": "Câu 330: Các điều khoản của quy tắc thương mại Incoterms quy định về:",
+    "title": "Các điều khoản của quy tắc thương mại Incoterms quy định về:",
     "content": "Các điều khoản của quy tắc thương mại Incoterms quy định về:",
     "options": [
       "Việc thanh toán",
@@ -8279,7 +8283,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc DDP",
-    "title": "Câu 331: Đây không phải trách nhiệm của người bán theo điều kiện DDP?",
+    "title": "Đây không phải trách nhiệm của người bán theo điều kiện DDP?",
     "content": "Đây không phải trách nhiệm của người bán theo điều kiện DDP?",
     "options": [
       "Dỡ hàng xuống từ phương tiện vận tải đến",
@@ -8305,7 +8309,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Điểm chuyển rủi ro & chi phí khác nhau (Nhóm C)",
-    "title": "Câu 332: Điều kiện TM nào sau đây có điểm chuyển giao rủi ro và chi phí khác nhau?",
+    "title": "Điều kiện TM nào sau đây có điểm chuyển giao rủi ro và chi phí khác nhau?",
     "content": "Điều kiện TM nào sau đây có điểm chuyển giao rủi ro và chi phí khác nhau?",
     "options": [
       "CIF",
@@ -8331,7 +8335,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy chuẩn dẫn chiếu địa điểm sau CFR",
-    "title": "Câu 333: Cách viết điều khoản nào sau đây không đúng?",
+    "title": "Cách viết điều khoản nào sau đây không đúng?",
     "content": "Cách viết điều khoản nào sau đây không đúng?",
     "options": [
       "CIP \"nơi đến quy định\" + Incoterms 2010",
@@ -8357,7 +8361,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy chuẩn dẫn chiếu địa điểm",
-    "title": "Câu 334: Cách viết điều khoản nào dưới đây đúng?",
+    "title": "Cách viết điều khoản nào dưới đây đúng?",
     "content": "Cách viết điều khoản nào dưới đây đúng?",
     "options": [
       "CIP \"nơi đến quy định\" + Incoterms 2010",
@@ -8383,7 +8387,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Ngoại lệ đối tượng áp dụng",
-    "title": "Câu 335: Loại hàng hóa nào có thể sử dụng Incoterms trong mua bán?",
+    "title": "Loại hàng hóa nào có thể sử dụng Incoterms trong mua bán?",
     "content": "Loại hàng hóa nào có thể sử dụng Incoterms trong mua bán?",
     "options": [
       "Bản quyền bằng sáng chế",
@@ -8409,7 +8413,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Quy tắc FOB",
-    "title": "Câu 336: Điều khoản nào dưới đây là phù hợp nhất khi quy định người bán giao hàng bằng cách đặt hàng an toàn trên tàu chỉ định bởi người mua tại cảng xếp dỡ?",
+    "title": "Điều khoản nào dưới đây là phù hợp nhất khi quy định người bán giao hàng bằng cách đặt hàng an toàn trên tàu chỉ định bởi người mua tại cảng xếp dỡ?",
     "content": "Điều khoản nào dưới đây là phù hợp nhất khi quy định người bán giao hàng bằng cách đặt hàng an toàn trên tàu chỉ định bởi người mua tại cảng xếp dỡ?",
     "options": [
       "FOB",
@@ -8435,7 +8439,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Nghĩa vụ mua bảo hiểm của người bán",
-    "title": "Câu 337: Điều khoản nào trong Incoterms quy định người bán phải mua bảo hiểm?",
+    "title": "Điều khoản nào trong Incoterms quy định người bán phải mua bảo hiểm?",
     "content": "Điều khoản nào trong Incoterms quy định người bán phải mua bảo hiểm?",
     "options": [
       "CIP",
@@ -8461,7 +8465,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm giao hàng & chuyển rủi ro FOB",
-    "title": "Câu 338: Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.1): Ngày 13/10/2018, hàng hóa sẽ ở đâu theo điều kiện FOB Cảng Cát Lái, Incoterms 2010?",
+    "title": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.1): Ngày 13/10/2018, hàng hóa sẽ ở đâu theo điều kiện FOB Cảng Cát Lái, Incoterms 2010?",
     "content": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.1): Ngày 13/10/2018, hàng hóa sẽ ở đâu theo điều kiện FOB Cảng Cát Lái, Incoterms 2010?",
     "options": [
       "Cảng Cát Lái",
@@ -8487,7 +8491,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm chuyển rủi ro CFR",
-    "title": "Câu 339: Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.2): Theo điều kiện CFR Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
+    "title": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.2): Theo điều kiện CFR Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "content": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.2): Theo điều kiện CFR Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "options": [
       "Cảng Cát Lái",
@@ -8513,7 +8517,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm chuyển rủi ro DAT",
-    "title": "Câu 340: Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.3): Theo điều kiện DAT Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
+    "title": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.3): Theo điều kiện DAT Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "content": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.3): Theo điều kiện DAT Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "options": [
       "Cảng Cát Lái",
@@ -8539,7 +8543,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm chuyển rủi ro CIF",
-    "title": "Câu 341: Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.4): Theo điều kiện CIF Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
+    "title": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.4): Theo điều kiện CIF Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "content": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.4): Theo điều kiện CIF Cảng Rotterdam, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "options": [
       "Cảng Cát Lái",
@@ -8565,7 +8569,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm chuyển rủi ro DDP",
-    "title": "Câu 342: Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.5): Theo điều kiện DDP Kho của người mua, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
+    "title": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.5): Theo điều kiện DDP Kho của người mua, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "content": "Điều khoản giao hàng quy định thời hạn giao hàng là ngày 13/10/2018. Địa điểm giao hàng: cảng đi Cát Lái, TP.HCM; cảng đến Rotterdam, Hà Lan.\n\nYêu cầu (17.5): Theo điều kiện DDP Kho của người mua, Incoterms 2010, ngày 13/10/2018 hàng hóa sẽ ở đâu?",
     "options": [
       "Cảng Cát Lái",
@@ -8591,7 +8595,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện FCA cho vận tải hàng không",
-    "title": "Câu 343: Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.1): Người XK hoàn thành nghĩa vụ sau khi thông quan XK và giao cho người chuyên chở do nhà NK chỉ định tại Cảng hàng không quốc tế Cát Bi, Hải Phòng, Việt Nam:",
+    "title": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.1): Người XK hoàn thành nghĩa vụ sau khi thông quan XK và giao cho người chuyên chở do nhà NK chỉ định tại Cảng hàng không quốc tế Cát Bi, Hải Phòng, Việt Nam:",
     "content": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.1): Người XK hoàn thành nghĩa vụ sau khi thông quan XK và giao cho người chuyên chở do nhà NK chỉ định tại Cảng hàng không quốc tế Cát Bi, Hải Phòng, Việt Nam:",
     "options": [
       "FCA Công ty Newwind, TP. Hải Phòng, Việt Nam, Incoterms 2010",
@@ -8617,7 +8621,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện DDP",
-    "title": "Câu 344: Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.2): Newwind hoàn thành trách nhiệm khi giao hàng đã thông quan NK tới nhà máy của Meshesi ở Michigan, Mỹ:",
+    "title": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.2): Newwind hoàn thành trách nhiệm khi giao hàng đã thông quan NK tới nhà máy của Meshesi ở Michigan, Mỹ:",
     "content": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.2): Newwind hoàn thành trách nhiệm khi giao hàng đã thông quan NK tới nhà máy của Meshesi ở Michigan, Mỹ:",
     "options": [
       "DAP Nhà máy của Meshesi tại Michigan, Mỹ, Incoterms 2010",
@@ -8643,7 +8647,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện CPT cho hàng container",
-    "title": "Câu 345: Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.3): Newwind ký kết hợp đồng chuyên chở hàng hóa và giao hàng cho người vận tải do Newwind chỉ định từ Hải Phòng tới cảng Michigan, Mỹ:",
+    "title": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.3): Newwind ký kết hợp đồng chuyên chở hàng hóa và giao hàng cho người vận tải do Newwind chỉ định từ Hải Phòng tới cảng Michigan, Mỹ:",
     "content": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.3): Newwind ký kết hợp đồng chuyên chở hàng hóa và giao hàng cho người vận tải do Newwind chỉ định từ Hải Phòng tới cảng Michigan, Mỹ:",
     "options": [
       "CPT Cảng Michigan, Mỹ, Incoterms 2010",
@@ -8669,7 +8673,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện DAT (dỡ hàng tại CY cảng đến)",
-    "title": "Câu 346: Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.4): Newwind chịu mọi rủi ro và chi phí đến khi hàng hóa được dỡ xuống tại CY, cảng Michigan, Mỹ:",
+    "title": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.4): Newwind chịu mọi rủi ro và chi phí đến khi hàng hóa được dỡ xuống tại CY, cảng Michigan, Mỹ:",
     "content": "Nhà XK là công ty thủy sản Newwind ở Hải Phòng, Việt Nam và nhà NK là công ty Meshesi ở Michigan, Mỹ. Hàng hóa là 5 container tôm hùm. Lựa chọn điều kiện thương mại cho các trường hợp sau:\n\nYêu cầu (18.4): Newwind chịu mọi rủi ro và chi phí đến khi hàng hóa được dỡ xuống tại CY, cảng Michigan, Mỹ:",
     "options": [
       "DAP Bãi CY Cảng Michigan, Mỹ, Incoterms 2010",
@@ -8695,7 +8699,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện FCA tại nước XK",
-    "title": "Câu 347: Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.1): Nhà XK hết nghĩa vụ sau khi hoàn thành thủ tục XK và giao hàng cho người vận chuyển do nhà NK chỉ định:",
+    "title": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.1): Nhà XK hết nghĩa vụ sau khi hoàn thành thủ tục XK và giao hàng cho người vận chuyển do nhà NK chỉ định:",
     "content": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.1): Nhà XK hết nghĩa vụ sau khi hoàn thành thủ tục XK và giao hàng cho người vận chuyển do nhà NK chỉ định:",
     "options": [
       "FCA Cảng Cấm, TP. Hải Phòng, Việt Nam, Incoterms 2010",
@@ -8721,7 +8725,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện CIP cho hàng container có bảo hiểm",
-    "title": "Câu 348: Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.2): Liyang ký hợp đồng vận chuyển hàng container đã được bảo hiểm cho người vận chuyển do Liyang chỉ định từ Qingdao tới cảng Đình Vũ, Hải Phòng:",
+    "title": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.2): Liyang ký hợp đồng vận chuyển hàng container đã được bảo hiểm cho người vận chuyển do Liyang chỉ định từ Qingdao tới cảng Đình Vũ, Hải Phòng:",
     "content": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.2): Liyang ký hợp đồng vận chuyển hàng container đã được bảo hiểm cho người vận chuyển do Liyang chỉ định từ Qingdao tới cảng Đình Vũ, Hải Phòng:",
     "options": [
       "CPT Cảng Đình Vũ, Hải Phòng, Incoterms 2010",
@@ -8747,7 +8751,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện DAP (người mua bốc dỡ)",
-    "title": "Câu 349: Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.3): Liyang chịu mọi rủi ro và chi phí đưa hàng tới bãi CY, cảng Đình Vũ, HP nhưng Makalot chịu trách nhiệm bốc dỡ:",
+    "title": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.3): Liyang chịu mọi rủi ro và chi phí đưa hàng tới bãi CY, cảng Đình Vũ, HP nhưng Makalot chịu trách nhiệm bốc dỡ:",
     "content": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.3): Liyang chịu mọi rủi ro và chi phí đưa hàng tới bãi CY, cảng Đình Vũ, HP nhưng Makalot chịu trách nhiệm bốc dỡ:",
     "options": [
       "DAP Bãi CY Cảng Đình Vũ, Hải Phòng, Incoterms 2010",
@@ -8773,7 +8777,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện DAT (người bán dỡ hàng)",
-    "title": "Câu 350: Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.4): Liyang chịu hết rủi ro và chi phí cho đến khi hàng hóa được dỡ tại bãi CY, cảng Đình Vũ, HP:",
+    "title": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.4): Liyang chịu hết rủi ro và chi phí cho đến khi hàng hóa được dỡ tại bãi CY, cảng Đình Vũ, HP:",
     "content": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.4): Liyang chịu hết rủi ro và chi phí cho đến khi hàng hóa được dỡ tại bãi CY, cảng Đình Vũ, HP:",
     "options": [
       "DAP Bãi CY Cảng Đình Vũ, Hải Phòng, Incoterms 2010",
@@ -8799,7 +8803,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn điều kiện DDP",
-    "title": "Câu 351: Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.5): Liyang hoàn thành hết nghĩa vụ khi giao hàng đã thông quan NK tới công ty Makalot, HP:",
+    "title": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.5): Liyang hoàn thành hết nghĩa vụ khi giao hàng đã thông quan NK tới công ty Makalot, HP:",
     "content": "Nhà NK là công ty sợi Makalot ở Hải Phòng, VN và nhà XK là Liyang, Qingdao, Trung Quốc. Hàng hóa là 1 container máy móc y tế. Chọn điều khoản thương mại:\n\nYêu cầu (19.5): Liyang hoàn thành hết nghĩa vụ khi giao hàng đã thông quan NK tới công ty Makalot, HP:",
     "options": [
       "DAP Nhà máy của Makalot, TP. Hải Phòng, Incoterms 2010",
@@ -8825,7 +8829,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chuyển giao rủi ro theo CFR",
-    "title": "Câu 352: Seller: Global Computer Products (Address: 961 Trade Park Way, Los Angeles, US); Sold to: Star Trading Company (Address: Traflikaten, 723 Malmö, Sweden). Trong Hợp đồng có trích dẫn CFR (Gothenburg port, Sweden), Incoterms 2010:",
+    "title": "Seller: Global Computer Products (Address: 961 Trade Park Way, Los Angeles, US); Sold to: Star Trading Company (Address: Traflikaten, 723 Malmö, Sweden). Trong Hợp đồng có trích dẫn CFR (Gothenburg port, Sweden), Incoterms 2010:",
     "content": "Seller: Global Computer Products (Address: 961 Trade Park Way, Los Angeles, US); Sold to: Star Trading Company (Address: Traflikaten, 723 Malmö, Sweden). Trong Hợp đồng có trích dẫn CFR (Gothenburg port, Sweden), Incoterms 2010:",
     "options": [
       "Rủi ro về mất mát hoặc hư hỏng của hàng hóa được chuyển từ khi Seller giao hàng an toàn lên tàu tại cảng Gothenburg, Sweden",
@@ -8851,7 +8855,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc dẫn chiếu địa điểm DAP & EXW",
-    "title": "Câu 353: Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
+    "title": "Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
     "content": "Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
     "options": [
       "DAP (961 Trade Park Way, Los Angeles, Mỹ), Incoterms 2010",
@@ -8877,7 +8881,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Thời điểm chuyển rủi ro CFR & CIF",
-    "title": "Câu 354: Theo điều kiện CFR và CIF của Incoterms 2010 thì thời điểm chuyển giao rủi ro từ người bán sang người mua là:",
+    "title": "Theo điều kiện CFR và CIF của Incoterms 2010 thì thời điểm chuyển giao rủi ro từ người bán sang người mua là:",
     "content": "Theo điều kiện CFR và CIF của Incoterms 2010 thì thời điểm chuyển giao rủi ro từ người bán sang người mua là:",
     "options": [
       "Khi hàng đặt an toàn trên bất kỳ phương tiện vận tải nào",
@@ -8903,7 +8907,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010/2020 — Nhóm E, F, C đều chuyển rủi ro ở nước người bán",
-    "title": "Câu 355: Địa điểm chuyển giao rủi ro từ người bán sang người mua tại địa điểm giao hàng ở nước người bán là:",
+    "title": "Địa điểm chuyển giao rủi ro từ người bán sang người mua tại địa điểm giao hàng ở nước người bán là:",
     "content": "Địa điểm chuyển giao rủi ro từ người bán sang người mua tại địa điểm giao hàng ở nước người bán là:",
     "options": [
       "EXW",
@@ -8929,7 +8933,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "11 Quy tắc Incoterms (EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU/DAT, DDP) & Biến thể",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc dẫn chiếu CPT",
-    "title": "Câu 356: Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
+    "title": "Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
     "content": "Người bán: Global Computer Products (Địa chỉ: 961 Trade Park Way, Los Angeles, Mỹ); Người mua: Star Trading Company (Địa chỉ: Traflikaten, 723 Malmö, Thụy Điển). Hãy chọn cách trích dẫn Incoterms 2010 đúng:",
     "options": [
       "FCA (Cơ sở người mua 961 Trade Park Way, Los Angeles, Mỹ), Incoterms 2010",
@@ -8955,7 +8959,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "true_false",
     "lawReference": "Incoterms® 2020 (FOB) & Vận đơn Freight Collect / Free In",
-    "title": "Câu 357: Một L/C yêu cầu giao hàng theo điều kiện FOB và vận đơn, ghi rõ “cước phí thu sau” và “giao hàng tận nơi” (freight collect & free in), sẽ được chấp nhận.",
+    "title": "Một L/C yêu cầu giao hàng theo điều kiện FOB và vận đơn, ghi rõ “cước phí thu sau” và “giao hàng tận nơi” (freight collect & free in), sẽ được chấp nhận.",
     "content": "Một L/C yêu cầu giao hàng theo điều kiện FOB và vận đơn, ghi rõ “cước phí thu sau” và “giao hàng tận nơi” (freight collect & free in), sẽ được chấp nhận.",
     "correctBool": true,
     "legalGround": "Incoterms® 2020 (FOB) & Vận đơn Freight Collect / Free In",
@@ -8974,7 +8978,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thời điểm giao hàng trong CPT",
-    "title": "Câu 358: Trong hợp đồng CPT Antwerp theo Incoterms 2020, ngày giao hàng muộn nhất được ấn định là ngày 23 tháng 9 năm 2022; hàng hóa rời nhà máy của người bán Trung Quốc vào ngày 15 tháng 9 năm 2022 và đến cảng của người giao nhận tại Thượng Hải vào ngày 22 tháng 9 năm 2022 (ngày ghi trên biên lai vận chuyển hàng hóa), sau đó được tàu tiếp nhận vào ngày 24 tháng 9 năm 2022 (ngày ghi trên vận đơn). Người bán CPT đã giao hàng khi nào?",
+    "title": "Trong hợp đồng CPT Antwerp theo Incoterms 2020, ngày giao hàng muộn nhất được ấn định là ngày 23 tháng 9 năm 2022; hàng hóa rời nhà máy của người bán Trung Quốc vào ngày 15 tháng 9 năm 2022 và đến cảng của người giao nhận tại Thượng Hải vào ngày 22 tháng 9 năm 2022 (ngày ghi trên biên lai vận chuyển hàng hóa), sau đó được tàu tiếp nhận vào ngày 24 tháng 9 năm 2022 (ngày ghi trên vận đơn). Người bán CPT đã giao hàng khi nào?",
     "content": "Trong hợp đồng CPT Antwerp theo Incoterms 2020, ngày giao hàng muộn nhất được ấn định là ngày 23 tháng 9 năm 2022; hàng hóa rời nhà máy của người bán Trung Quốc vào ngày 15 tháng 9 năm 2022 và đến cảng của người giao nhận tại Thượng Hải vào ngày 22 tháng 9 năm 2022 (ngày ghi trên biên lai vận chuyển hàng hóa), sau đó được tàu tiếp nhận vào ngày 24 tháng 9 năm 2022 (ngày ghi trên vận đơn). Người bán CPT đã giao hàng khi nào?",
     "options": [
       "23/09/2022",
@@ -9000,7 +9004,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc CFR",
-    "title": "Câu 359: Đề cho hợp đồng dùng CFR, câu nào sau đây là ĐÚNG?",
+    "title": "Đề cho hợp đồng dùng CFR, câu nào sau đây là ĐÚNG?",
     "content": "Đề cho hợp đồng dùng CFR, câu nào sau đây là ĐÚNG?",
     "options": [
       "Người bán có nghĩa vụ mua bảo hiểm",
@@ -9026,7 +9030,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "So sánh Incoterms® 2020 vs 2010",
-    "title": "Câu 360: Những điểm khác biệt giữa Incoterms® 2020 và Incoterms® 2010 KHÔNG bao gồm:",
+    "title": "Những điểm khác biệt giữa Incoterms® 2020 và Incoterms® 2010 KHÔNG bao gồm:",
     "content": "Những điểm khác biệt giữa Incoterms® 2020 và Incoterms® 2010 KHÔNG bao gồm:",
     "options": [
       "Mức độ bảo hiểm trong CIP",
@@ -9052,7 +9056,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Biến thể EXW-loaded",
-    "title": "Câu 361: Điều khoản giao hàng trong hợp đồng mua bán được ký giữa người bán Việt Nam và người mua Campuchia là EXW-loaded HCMC, ICT 2020. Câu nào sau đây là ĐÚNG?",
+    "title": "Điều khoản giao hàng trong hợp đồng mua bán được ký giữa người bán Việt Nam và người mua Campuchia là EXW-loaded HCMC, ICT 2020. Câu nào sau đây là ĐÚNG?",
     "content": "Điều khoản giao hàng trong hợp đồng mua bán được ký giữa người bán Việt Nam và người mua Campuchia là EXW-loaded HCMC, ICT 2020. Câu nào sau đây là ĐÚNG?",
     "options": [
       "Điều khoản thương mại không được phép vì ICT 2020 ngăn cản các bên ký kết sửa đổi các quy tắc ban đầu của mình",
@@ -9078,7 +9082,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điểm giao hàng trong CPT",
-    "title": "Câu 362: NB TP.HCM và NM Melbourne: CPT Buyer’s Factory, Melbourne Incoterms 2020. NB thuê công ty địa phương vận chuyển. Hàng hóa được lấy tại nhà máy của NB (Bình Tân), được xe tải đưa đến TSN, bay đến Melbourne và sau đó được xe tải vận chuyển đến nhà máy của NM. Việc giao hàng diễn ra ở đâu?",
+    "title": "NB TP.HCM và NM Melbourne: CPT Buyer’s Factory, Melbourne Incoterms 2020. NB thuê công ty địa phương vận chuyển. Hàng hóa được lấy tại nhà máy của NB (Bình Tân), được xe tải đưa đến TSN, bay đến Melbourne và sau đó được xe tải vận chuyển đến nhà máy của NM. Việc giao hàng diễn ra ở đâu?",
     "content": "NB TP.HCM và NM Melbourne: CPT Buyer’s Factory, Melbourne Incoterms 2020. NB thuê công ty địa phương vận chuyển. Hàng hóa được lấy tại nhà máy của NB (Bình Tân), được xe tải đưa đến TSN, bay đến Melbourne và sau đó được xe tải vận chuyển đến nhà máy của NM. Việc giao hàng diễn ra ở đâu?",
     "options": [
       "Bình Tân",
@@ -9104,7 +9108,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điểm giao hàng FOB",
-    "title": "Câu 363: Trong một giao dịch FOB cảng Cát Lái, HCM, Việt Nam Incoterms 2020, người bán ở bên ngoài TP.HCM và người mua Brazil yêu cầu vận chuyển hàng hóa đến cảng Santos, Brazil, hàng hóa được coi là đã được giao bởi người bán khi nào?",
+    "title": "Trong một giao dịch FOB cảng Cát Lái, HCM, Việt Nam Incoterms 2020, người bán ở bên ngoài TP.HCM và người mua Brazil yêu cầu vận chuyển hàng hóa đến cảng Santos, Brazil, hàng hóa được coi là đã được giao bởi người bán khi nào?",
     "content": "Trong một giao dịch FOB cảng Cát Lái, HCM, Việt Nam Incoterms 2020, người bán ở bên ngoài TP.HCM và người mua Brazil yêu cầu vận chuyển hàng hóa đến cảng Santos, Brazil, hàng hóa được coi là đã được giao bởi người bán khi nào?",
     "options": [
       "Khi hàng đã được chất lên xe tải của người bán tại cơ sở của người bán",
@@ -9130,7 +9134,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy đổi giá CIF sang DDP",
-    "title": "Câu 364: 1 container hàng đông lạnh trị giá 10.000 USD CIF cảng Chân Mây, thủ tục hải quan và thuế nhập khẩu 100 USD, phí xếp dỡ container tại cảng Chân Mây là 50 USD. Nếu người mua đề nghị nhà xuất khẩu bán hàng theo điều kiện nhóm D, nhà xuất khẩu vẫn mua bảo hiểm tương tự như khi bán hàng theo điều kiện CIF. Mức giá DDP cảng Chân Mây tối thiểu nên là:",
+    "title": "1 container hàng đông lạnh trị giá 10.000 USD CIF cảng Chân Mây, thủ tục hải quan và thuế nhập khẩu 100 USD, phí xếp dỡ container tại cảng Chân Mây là 50 USD. Nếu người mua đề nghị nhà xuất khẩu bán hàng theo điều kiện nhóm D, nhà xuất khẩu vẫn mua bảo hiểm tương tự như khi bán hàng theo điều kiện CIF. Mức giá DDP cảng Chân Mây tối thiểu nên là:",
     "content": "1 container hàng đông lạnh trị giá 10.000 USD CIF cảng Chân Mây, thủ tục hải quan và thuế nhập khẩu 100 USD, phí xếp dỡ container tại cảng Chân Mây là 50 USD. Nếu người mua đề nghị nhà xuất khẩu bán hàng theo điều kiện nhóm D, nhà xuất khẩu vẫn mua bảo hiểm tương tự như khi bán hàng theo điều kiện CIF. Mức giá DDP cảng Chân Mây tối thiểu nên là:",
     "options": [
       "10.100 USD",
@@ -9156,7 +9160,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Cơ chế Vận đơn On-Board trong FCA (A6/B6)",
-    "title": "Câu 365: Để được cấp vận đơn “on board” cho người bán trong điều kiện FCA:",
+    "title": "Để được cấp vận đơn “on board” cho người bán trong điều kiện FCA:",
     "content": "Để được cấp vận đơn “on board” cho người bán trong điều kiện FCA:",
     "options": [
       "Người bán phải trả thêm phí cho hãng vận chuyển để được cấp vận đơn “on board”",
@@ -9182,7 +9186,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Công thức quy đổi giá CIF ↔ FOB",
-    "title": "Câu 366: Giá cà phê xuất khẩu là 500 USD/MT CIF cảng Busan, trong đó chi phí vận chuyển từ cảng Cát Lái đến cảng Busan là 50 USD/MT, chi phí bảo hiểm 0,4%. Giá FOB tối ưu cho nhà nhập khẩu là:",
+    "title": "Giá cà phê xuất khẩu là 500 USD/MT CIF cảng Busan, trong đó chi phí vận chuyển từ cảng Cát Lái đến cảng Busan là 50 USD/MT, chi phí bảo hiểm 0,4%. Giá FOB tối ưu cho nhà nhập khẩu là:",
     "content": "Giá cà phê xuất khẩu là 500 USD/MT CIF cảng Busan, trong đó chi phí vận chuyển từ cảng Cát Lái đến cảng Busan là 50 USD/MT, chi phí bảo hiểm 0,4%. Giá FOB tối ưu cho nhà nhập khẩu là:",
     "options": [
       "≤ 447,8",
@@ -9208,7 +9212,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 (FCA) & UCP 600",
-    "title": "Câu 367: Trong bối cảnh của Incoterms 2020, tại sao người mua có thể yêu cầu một Vận đơn (Bill of Lading) có ghi chú \"trên tàu\" khi sử dụng điều kiện FCA thay vì một chứng từ khác?",
+    "title": "Trong bối cảnh của Incoterms 2020, tại sao người mua có thể yêu cầu một Vận đơn (Bill of Lading) có ghi chú \"trên tàu\" khi sử dụng điều kiện FCA thay vì một chứng từ khác?",
     "content": "Trong bối cảnh của Incoterms 2020, tại sao người mua có thể yêu cầu một Vận đơn (Bill of Lading) có ghi chú \"trên tàu\" khi sử dụng điều kiện FCA thay vì một chứng từ khác?",
     "options": [
       "Để đáp ứng các yêu cầu của tín dụng chứng từ (L/C).",
@@ -9234,7 +9238,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 (CIF) & Chứng từ vận tải",
-    "title": "Câu 368: Khi sử dụng điều kiện CIF Incoterms 2020, thông tin quan trọng nào phải được bao gồm trong Vận đơn để bảo vệ lợi ích của người mua?",
+    "title": "Khi sử dụng điều kiện CIF Incoterms 2020, thông tin quan trọng nào phải được bao gồm trong Vận đơn để bảo vệ lợi ích của người mua?",
     "content": "Khi sử dụng điều kiện CIF Incoterms 2020, thông tin quan trọng nào phải được bao gồm trong Vận đơn để bảo vệ lợi ích của người mua?",
     "options": [
       "Chi phí cước phí đã được trả trước tại cảng bốc hàng.",
@@ -9260,7 +9264,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "UCP 600 Điều 27 — Vận đơn hoàn hảo (Clean B/L)",
-    "title": "Câu 369: Tại sao người mua theo điều kiện CIF Incoterms 2020 có thể yêu cầu một Vận đơn \"sạch\" (tức là không có bất kỳ điều khoản nào chỉ ra hư hỏng hoặc sai lệch)?",
+    "title": "Tại sao người mua theo điều kiện CIF Incoterms 2020 có thể yêu cầu một Vận đơn \"sạch\" (tức là không có bất kỳ điều khoản nào chỉ ra hư hỏng hoặc sai lệch)?",
     "content": "Tại sao người mua theo điều kiện CIF Incoterms 2020 có thể yêu cầu một Vận đơn \"sạch\" (tức là không có bất kỳ điều khoản nào chỉ ra hư hỏng hoặc sai lệch)?",
     "options": [
       "Để đảm bảo thông quan suôn sẻ.",
@@ -9286,7 +9290,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 (FOB) & UCP 600 Điều 20",
-    "title": "Câu 370: Một người bán theo điều kiện FOB Incoterms 2020 cung cấp Vận đơn nhưng không bao gồm ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro nào?",
+    "title": "Một người bán theo điều kiện FOB Incoterms 2020 cung cấp Vận đơn nhưng không bao gồm ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro nào?",
     "content": "Một người bán theo điều kiện FOB Incoterms 2020 cung cấp Vận đơn nhưng không bao gồm ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro nào?",
     "options": [
       "Hàng hóa có thể không được bảo hiểm.",
@@ -9312,7 +9316,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro yêu cầu On-Board B/L trong FCA",
-    "title": "Câu 371: Một người bán theo điều kiện FCA Incoterms 2020 đã được người mua yêu cầu cung cấp một Vận đơn có ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro tiềm tàng nào nếu họ đồng ý với yêu cầu này, và làm thế nào họ có thể giảm thiểu rủi ro đó?",
+    "title": "Một người bán theo điều kiện FCA Incoterms 2020 đã được người mua yêu cầu cung cấp một Vận đơn có ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro tiềm tàng nào nếu họ đồng ý với yêu cầu này, và làm thế nào họ có thể giảm thiểu rủi ro đó?",
     "content": "Một người bán theo điều kiện FCA Incoterms 2020 đã được người mua yêu cầu cung cấp một Vận đơn có ghi chú \"trên tàu\". Người bán phải đối mặt với rủi ro tiềm tàng nào nếu họ đồng ý với yêu cầu này, và làm thế nào họ có thể giảm thiểu rủi ro đó?",
     "options": [
       "Rủi ro không tuân thủ Incoterms; giảm thiểu bằng cách phát hành một vận đơn sạch thay thế.",
@@ -9338,7 +9342,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Chứng từ giao hàng thay thế trong FCA",
-    "title": "Câu 372: Trong một giao dịch FCA, nếu người chuyên chở từ chối phát hành một Vận đơn \"trên tàu\", người bán có thể cung cấp chứng từ thay thế nào để đáp ứng yêu cầu của người mua theo Incoterms 2020?",
+    "title": "Trong một giao dịch FCA, nếu người chuyên chở từ chối phát hành một Vận đơn \"trên tàu\", người bán có thể cung cấp chứng từ thay thế nào để đáp ứng yêu cầu của người mua theo Incoterms 2020?",
     "content": "Trong một giao dịch FCA, nếu người chuyên chở từ chối phát hành một Vận đơn \"trên tàu\", người bán có thể cung cấp chứng từ thay thế nào để đáp ứng yêu cầu của người mua theo Incoterms 2020?",
     "options": [
       "Một Giấy gửi hàng đường biển (Sea Waybill).",
@@ -9364,7 +9368,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc CFR",
-    "title": "Câu 373: Người bán thuê tàu để chuyên chở hàng hóa đến cảng Keelung. Rủi ro chuyển giao khi hàng hóa được xếp lên tàu tại cảng bốc hàng (Cảng Cát Lái).",
+    "title": "Người bán thuê tàu để chuyên chở hàng hóa đến cảng Keelung. Rủi ro chuyển giao khi hàng hóa được xếp lên tàu tại cảng bốc hàng (Cảng Cát Lái).",
     "content": "Người bán thuê tàu để chuyên chở hàng hóa đến cảng Keelung. Rủi ro chuyển giao khi hàng hóa được xếp lên tàu tại cảng bốc hàng (Cảng Cát Lái).",
     "options": [
       "CPT Cảng Keelung, Incoterms 2020",
@@ -9390,7 +9394,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro chặng chính trong CIP",
-    "title": "Câu 374: Hợp đồng mua bán quy định 30 USD/set, CIP Cat Lai Incoterms 2020. Trên đường vận chuyển từ cảng bốc hàng đến cảng dỡ hàng, tàu bị mắc cạn làm hàng hóa thiệt hại 30%. Theo quy định của Incoterms, ai chịu rủi ro này?",
+    "title": "Hợp đồng mua bán quy định 30 USD/set, CIP Cat Lai Incoterms 2020. Trên đường vận chuyển từ cảng bốc hàng đến cảng dỡ hàng, tàu bị mắc cạn làm hàng hóa thiệt hại 30%. Theo quy định của Incoterms, ai chịu rủi ro này?",
     "content": "Hợp đồng mua bán quy định 30 USD/set, CIP Cat Lai Incoterms 2020. Trên đường vận chuyển từ cảng bốc hàng đến cảng dỡ hàng, tàu bị mắc cạn làm hàng hóa thiệt hại 30%. Theo quy định của Incoterms, ai chịu rủi ro này?",
     "options": [
       "Người chuyên chở",
@@ -9416,7 +9420,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc FOB",
-    "title": "Câu 375: Người bán làm thủ tục hải quan xuất khẩu. Địa điểm chuyển giao rủi ro là khi hàng được xếp lên tàu tại cảng Kobe. Cảng đến là cảng Cát Lái.",
+    "title": "Người bán làm thủ tục hải quan xuất khẩu. Địa điểm chuyển giao rủi ro là khi hàng được xếp lên tàu tại cảng Kobe. Cảng đến là cảng Cát Lái.",
     "content": "Người bán làm thủ tục hải quan xuất khẩu. Địa điểm chuyển giao rủi ro là khi hàng được xếp lên tàu tại cảng Kobe. Cảng đến là cảng Cát Lái.",
     "options": [
       "CFR Cảng Cát Lái, Incoterms 2020",
@@ -9442,7 +9446,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "true_false",
     "lawReference": "Incoterms® 2010 — Biến thể FOB Stowed",
-    "title": "Câu 376: Trong hợp đồng quy định: USD 780/MT FOB Stowed Cat Lai Port, Incoterms 2010. Quy định như vậy:",
+    "title": "Trong hợp đồng quy định: USD 780/MT FOB Stowed Cat Lai Port, Incoterms 2010. Quy định như vậy:",
     "content": "Trong hợp đồng quy định: USD 780/MT FOB Stowed Cat Lai Port, Incoterms 2010. Quy định như vậy:",
     "correctBool": false,
     "legalGround": "Incoterms® 2010 — Biến thể FOB Stowed",
@@ -9461,7 +9465,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc phù hợp với vận tải container",
-    "title": "Câu 377: Các điều kiện giao hàng của Incoterms 2020 phù hợp với vận chuyển hàng hóa bằng container:",
+    "title": "Các điều kiện giao hàng của Incoterms 2020 phù hợp với vận chuyển hàng hóa bằng container:",
     "content": "Các điều kiện giao hàng của Incoterms 2020 phù hợp với vận chuyển hàng hóa bằng container:",
     "options": [
       "CPT, FCA, CIF",
@@ -9487,7 +9491,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Hàng container (FCA, CPT, CIP)",
-    "title": "Câu 378: Các điều kiện Incoterms 2020 phù hợp với gửi hàng bằng container là:",
+    "title": "Các điều kiện Incoterms 2020 phù hợp với gửi hàng bằng container là:",
     "content": "Các điều kiện Incoterms 2020 phù hợp với gửi hàng bằng container là:",
     "options": [
       "CPT, CIP, CFR",
@@ -9513,7 +9517,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Nhận diện quy tắc CIF theo mô tả đề bài",
-    "title": "Câu 379: Người bán thuê tàu trả cước đưa hàng hóa từ cảng Cái Mép đến cảng Long Beach và mua bảo hiểm cho hàng hóa. Rủi ro được chuyển sang người mua sau khi hàng xếp lên tàu. Hàng hóa là 02 container cà phê loại 1. Điều kiện Incoterms 2020 phù hợp là:",
+    "title": "Người bán thuê tàu trả cước đưa hàng hóa từ cảng Cái Mép đến cảng Long Beach và mua bảo hiểm cho hàng hóa. Rủi ro được chuyển sang người mua sau khi hàng xếp lên tàu. Hàng hóa là 02 container cà phê loại 1. Điều kiện Incoterms 2020 phù hợp là:",
     "content": "Người bán thuê tàu trả cước đưa hàng hóa từ cảng Cái Mép đến cảng Long Beach và mua bảo hiểm cho hàng hóa. Rủi ro được chuyển sang người mua sau khi hàng xếp lên tàu. Hàng hóa là 02 container cà phê loại 1. Điều kiện Incoterms 2020 phù hợp là:",
     "options": [
       "CIF Cai Mep",
@@ -9539,7 +9543,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Hàng container giao cho tàu người mua thuê",
-    "title": "Câu 380: Người bán đóng hàng vào container, làm thủ tục hải quan xuất khẩu, giao hàng cho tàu do người mua thuê là hết nghĩa vụ. Hàng đi từ cảng Mumbai đến cảng Naples. Điều kiện Incoterms 2020 thích hợp là:",
+    "title": "Người bán đóng hàng vào container, làm thủ tục hải quan xuất khẩu, giao hàng cho tàu do người mua thuê là hết nghĩa vụ. Hàng đi từ cảng Mumbai đến cảng Naples. Điều kiện Incoterms 2020 thích hợp là:",
     "content": "Người bán đóng hàng vào container, làm thủ tục hải quan xuất khẩu, giao hàng cho tàu do người mua thuê là hết nghĩa vụ. Hàng đi từ cảng Mumbai đến cảng Naples. Điều kiện Incoterms 2020 thích hợp là:",
     "options": [
       "FOB Mumbai",
@@ -9565,7 +9569,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Số tiền bảo hiểm CIF (110%)",
-    "title": "Câu 381: Công ty A mua 1.000 mô tơ quạt điện với đơn giá 215 USD/bộ theo điều kiện CIF Cat Lai Port Incoterms 2020. Hàng hóa bị thiệt hại hoàn toàn trên đường vận chuyển. Hỏi số tiền bồi thường của công ty bảo hiểm cho công ty A là bao nhiêu?",
+    "title": "Công ty A mua 1.000 mô tơ quạt điện với đơn giá 215 USD/bộ theo điều kiện CIF Cat Lai Port Incoterms 2020. Hàng hóa bị thiệt hại hoàn toàn trên đường vận chuyển. Hỏi số tiền bồi thường của công ty bảo hiểm cho công ty A là bao nhiêu?",
     "content": "Công ty A mua 1.000 mô tơ quạt điện với đơn giá 215 USD/bộ theo điều kiện CIF Cat Lai Port Incoterms 2020. Hàng hóa bị thiệt hại hoàn toàn trên đường vận chuyển. Hỏi số tiền bồi thường của công ty bảo hiểm cho công ty A là bao nhiêu?",
     "options": [
       "215.000 USD",
@@ -9591,7 +9595,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Chi phí phát sinh bất ngờ sau giao hàng trong CFR",
-    "title": "Câu 382: Lô hàng được bán theo điều kiện CFR Incoterms 2020. Trên đường vận chuyển tàu bị mắc cạn phải dỡ hàng khỏi tàu, chủ tàu thu thêm phí xếp dỡ do mắc cạn là 1.300 USD. Hỏi chi phí này ai chịu? Vì sao?",
+    "title": "Lô hàng được bán theo điều kiện CFR Incoterms 2020. Trên đường vận chuyển tàu bị mắc cạn phải dỡ hàng khỏi tàu, chủ tàu thu thêm phí xếp dỡ do mắc cạn là 1.300 USD. Hỏi chi phí này ai chịu? Vì sao?",
     "content": "Lô hàng được bán theo điều kiện CFR Incoterms 2020. Trên đường vận chuyển tàu bị mắc cạn phải dỡ hàng khỏi tàu, chủ tàu thu thêm phí xếp dỡ do mắc cạn là 1.300 USD. Hỏi chi phí này ai chịu? Vì sao?",
     "options": [
       "Người bán chịu vì theo CFR trên chặng vận tải chính người bán trả chi phí còn người mua chịu rủi ro",
@@ -9616,7 +9620,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FOB",
-    "title": "Câu 383: Công ty Việt Nam xuất khẩu cà phê cho công ty Pháp. Điều kiện giao hàng nào theo Incoterms 2020 thì người bán giao hàng khi hàng hóa đã được xếp lên tàu tại cảng giao hàng quy định (cảng Cát Lái), người mua chịu tất cả chi phí và rủi ro về mất mát hoặc hư hại đối với hàng hóa kể từ sau khi giao hàng, và người bán có thể thuê tàu nhưng chi phí vận tải/thuê tàu do người mua chịu?",
+    "title": "Công ty Việt Nam xuất khẩu cà phê cho công ty Pháp. Điều kiện giao hàng nào theo Incoterms 2020 thì người bán giao hàng khi hàng hóa đã được xếp lên tàu tại cảng giao hàng quy định (cảng Cát Lái), người mua chịu tất cả chi phí và rủi ro về mất mát hoặc hư hại đối với hàng hóa kể từ sau khi giao hàng, và người bán có thể thuê tàu nhưng chi phí vận tải/thuê tàu do người mua chịu?",
     "content": "Công ty Việt Nam xuất khẩu cà phê cho công ty Pháp. Điều kiện giao hàng nào theo Incoterms 2020 thì người bán giao hàng khi hàng hóa đã được xếp lên tàu tại cảng giao hàng quy định (cảng Cát Lái), người mua chịu tất cả chi phí và rủi ro về mất mát hoặc hư hại đối với hàng hóa kể từ sau khi giao hàng, và người bán có thể thuê tàu nhưng chi phí vận tải/thuê tàu do người mua chịu?",
     "options": [
       "FAS",
@@ -9642,7 +9646,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điểm chuyển rủi ro trong FAS",
-    "title": "Câu 384: Nội dung nào sau đây không đúng với điều kiện FAS của Incoterms 2020?",
+    "title": "Nội dung nào sau đây không đúng với điều kiện FAS của Incoterms 2020?",
     "content": "Nội dung nào sau đây không đúng với điều kiện FAS của Incoterms 2020?",
     "options": [
       "Người bán phải làm thủ tục thông quan xuất khẩu, người mua làm thủ tục thông quan nhập khẩu (nếu có).",
@@ -9668,7 +9672,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chọn FCA khi giao hàng container nội địa",
-    "title": "Câu 385: Công ty A (Thái Lan) xuất khẩu 10.000 tấn gạo hương lài cho công ty B (Việt Nam) từ cảng Sattahip, Thái Lan đến cảng Sài Gòn, Việt Nam. Công ty A giao hàng lên Container X tại Bang Pa-in, Bangkok để chở gạo đến cảng Sattahip. Hai bên không thỏa thuận nghĩa vụ mua bảo hiểm. Công ty A nên thỏa thuận điều kiện nào của Incoterms 2010 để có lợi nhất?",
+    "title": "Công ty A (Thái Lan) xuất khẩu 10.000 tấn gạo hương lài cho công ty B (Việt Nam) từ cảng Sattahip, Thái Lan đến cảng Sài Gòn, Việt Nam. Công ty A giao hàng lên Container X tại Bang Pa-in, Bangkok để chở gạo đến cảng Sattahip. Hai bên không thỏa thuận nghĩa vụ mua bảo hiểm. Công ty A nên thỏa thuận điều kiện nào của Incoterms 2010 để có lợi nhất?",
     "content": "Công ty A (Thái Lan) xuất khẩu 10.000 tấn gạo hương lài cho công ty B (Việt Nam) từ cảng Sattahip, Thái Lan đến cảng Sài Gòn, Việt Nam. Công ty A giao hàng lên Container X tại Bang Pa-in, Bangkok để chở gạo đến cảng Sattahip. Hai bên không thỏa thuận nghĩa vụ mua bảo hiểm. Công ty A nên thỏa thuận điều kiện nào của Incoterms 2010 để có lợi nhất?",
     "options": [
       "FOB (Cảng Sattahip)",
@@ -9694,7 +9698,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — CIF với B/L \"shipped on board\"",
-    "title": "Câu 386: Công ty A (Việt Nam) và Công ty B (Mỹ) ký hợp đồng xuất khẩu cà phê. Hàng hóa được đóng trong container; Công ty A thuê tàu khởi hành từ Cảng Sài Gòn, xếp hàng lên phương tiện vận tải, nhận vận đơn ghi chú \"đã xếp hàng lên tàu\" (shipped on board) tới cảng WDC, Mỹ và ký hợp đồng bảo hiểm. Quy tắc nào của Incoterms 2010 được áp dụng?",
+    "title": "Công ty A (Việt Nam) và Công ty B (Mỹ) ký hợp đồng xuất khẩu cà phê. Hàng hóa được đóng trong container; Công ty A thuê tàu khởi hành từ Cảng Sài Gòn, xếp hàng lên phương tiện vận tải, nhận vận đơn ghi chú \"đã xếp hàng lên tàu\" (shipped on board) tới cảng WDC, Mỹ và ký hợp đồng bảo hiểm. Quy tắc nào của Incoterms 2010 được áp dụng?",
     "content": "Công ty A (Việt Nam) và Công ty B (Mỹ) ký hợp đồng xuất khẩu cà phê. Hàng hóa được đóng trong container; Công ty A thuê tàu khởi hành từ Cảng Sài Gòn, xếp hàng lên phương tiện vận tải, nhận vận đơn ghi chú \"đã xếp hàng lên tàu\" (shipped on board) tới cảng WDC, Mỹ và ký hợp đồng bảo hiểm. Quy tắc nào của Incoterms 2010 được áp dụng?",
     "options": [
       "CIP (Cảng Sài Gòn)",
@@ -9720,7 +9724,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Hàng xếp container giao trước khi lên tàu",
-    "title": "Câu 387: Người bán (Tokyo) và người mua (TP.HCM) thỏa thuận hàng hóa (thép hộp) sẽ được giao cho người chuyên chở (xếp lên container) trước khi hàng được giao lên tàu tại cảng Tokyo. Bên bán nên chọn điều kiện Incoterms 2020 nào sẽ ít rủi ro cho mình?",
+    "title": "Người bán (Tokyo) và người mua (TP.HCM) thỏa thuận hàng hóa (thép hộp) sẽ được giao cho người chuyên chở (xếp lên container) trước khi hàng được giao lên tàu tại cảng Tokyo. Bên bán nên chọn điều kiện Incoterms 2020 nào sẽ ít rủi ro cho mình?",
     "content": "Người bán (Tokyo) và người mua (TP.HCM) thỏa thuận hàng hóa (thép hộp) sẽ được giao cho người chuyên chở (xếp lên container) trước khi hàng được giao lên tàu tại cảng Tokyo. Bên bán nên chọn điều kiện Incoterms 2020 nào sẽ ít rủi ro cho mình?",
     "options": [
       "FAS",
@@ -9746,7 +9750,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Quy tắc DAT (dỡ hàng tại cảng đến)",
-    "title": "Câu 388: Công ty A (Việt Nam) xuất khẩu thép cho Công ty B (Hàn Quốc). Nơi đưa hàng tới là cảng tại Jeju, Hàn Quốc. Hai bên thỏa thuận Công ty A sẽ chịu chi phí để đưa hàng đến và dỡ hàng tại cảng đến quy định. Công ty A muốn mọi rủi ro sẽ chuyển cho Công ty B từ khi hàng hóa được dỡ khỏi phương tiện vận tải và đặt dưới sự định đoạt của người mua. Hai bên nên chọn điều kiện nào của Incoterms 2010?",
+    "title": "Công ty A (Việt Nam) xuất khẩu thép cho Công ty B (Hàn Quốc). Nơi đưa hàng tới là cảng tại Jeju, Hàn Quốc. Hai bên thỏa thuận Công ty A sẽ chịu chi phí để đưa hàng đến và dỡ hàng tại cảng đến quy định. Công ty A muốn mọi rủi ro sẽ chuyển cho Công ty B từ khi hàng hóa được dỡ khỏi phương tiện vận tải và đặt dưới sự định đoạt của người mua. Hai bên nên chọn điều kiện nào của Incoterms 2010?",
     "content": "Công ty A (Việt Nam) xuất khẩu thép cho Công ty B (Hàn Quốc). Nơi đưa hàng tới là cảng tại Jeju, Hàn Quốc. Hai bên thỏa thuận Công ty A sẽ chịu chi phí để đưa hàng đến và dỡ hàng tại cảng đến quy định. Công ty A muốn mọi rủi ro sẽ chuyển cho Công ty B từ khi hàng hóa được dỡ khỏi phương tiện vận tải và đặt dưới sự định đoạt của người mua. Hai bên nên chọn điều kiện nào của Incoterms 2010?",
     "options": [
       "DAP",
@@ -9772,7 +9776,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro chìm tàu theo CFR",
-    "title": "Câu 389: Công ty A (Việt Nam) xuất khẩu 10.000 tấn tôm đông lạnh cho Công ty B (Thái Lan) thỏa thuận điều kiện CFR (Bangkok port) Incoterms 2020. Trong quá trình vận chuyển bất ngờ tàu gặp cơn giông dẫn đến chìm tàu và toàn bộ 10.000 tấn tôm đông lạnh bị thiệt hại. Ai là người chịu rủi ro?",
+    "title": "Công ty A (Việt Nam) xuất khẩu 10.000 tấn tôm đông lạnh cho Công ty B (Thái Lan) thỏa thuận điều kiện CFR (Bangkok port) Incoterms 2020. Trong quá trình vận chuyển bất ngờ tàu gặp cơn giông dẫn đến chìm tàu và toàn bộ 10.000 tấn tôm đông lạnh bị thiệt hại. Ai là người chịu rủi ro?",
     "content": "Công ty A (Việt Nam) xuất khẩu 10.000 tấn tôm đông lạnh cho Công ty B (Thái Lan) thỏa thuận điều kiện CFR (Bangkok port) Incoterms 2020. Trong quá trình vận chuyển bất ngờ tàu gặp cơn giông dẫn đến chìm tàu và toàn bộ 10.000 tấn tôm đông lạnh bị thiệt hại. Ai là người chịu rủi ro?",
     "options": [
       "Đơn vị vận chuyển",
@@ -9798,7 +9802,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ của người bán trong DAP",
-    "title": "Câu 390: Công ty A (Việt Nam) xuất khẩu tôm cho Công ty B (Thái Lan). Nơi đưa hàng tới là cảng tại Bangkok, Thái Lan. Hai bên thỏa thuận chọn điều kiện DAP của Incoterms 2010 thì Công ty A không phải thực hiện nghĩa vụ nào sau đây?",
+    "title": "Công ty A (Việt Nam) xuất khẩu tôm cho Công ty B (Thái Lan). Nơi đưa hàng tới là cảng tại Bangkok, Thái Lan. Hai bên thỏa thuận chọn điều kiện DAP của Incoterms 2010 thì Công ty A không phải thực hiện nghĩa vụ nào sau đây?",
     "content": "Công ty A (Việt Nam) xuất khẩu tôm cho Công ty B (Thái Lan). Nơi đưa hàng tới là cảng tại Bangkok, Thái Lan. Hai bên thỏa thuận chọn điều kiện DAP của Incoterms 2010 thì Công ty A không phải thực hiện nghĩa vụ nào sau đây?",
     "options": [
       "Công ty A làm thủ tục thông quan xuất khẩu.",
@@ -9824,7 +9828,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thời điểm giao hàng CIP khi có nhiều người chuyên chở",
-    "title": "Câu 391: Người bán Trung Quốc ký hợp đồng với người mua Bỉ theo điều kiện CIP Antwerp Incoterms 2020, ngày giao hàng 23/3/2021; hàng hóa giao cho công ty vận tải A tại cơ sở người bán vào ngày 15/3/2021 và đến tại điểm tập kết hàng của công ty giao nhận B ở Shanghai vào ngày 22/3/2021 (date of the freight cargo receipt), hàng hóa sau đó được bốc lên tàu vào ngày 24/3/2021 (date of bill of lading). Người bán đã giao hàng khi nào?",
+    "title": "Người bán Trung Quốc ký hợp đồng với người mua Bỉ theo điều kiện CIP Antwerp Incoterms 2020, ngày giao hàng 23/3/2021; hàng hóa giao cho công ty vận tải A tại cơ sở người bán vào ngày 15/3/2021 và đến tại điểm tập kết hàng của công ty giao nhận B ở Shanghai vào ngày 22/3/2021 (date of the freight cargo receipt), hàng hóa sau đó được bốc lên tàu vào ngày 24/3/2021 (date of bill of lading). Người bán đã giao hàng khi nào?",
     "content": "Người bán Trung Quốc ký hợp đồng với người mua Bỉ theo điều kiện CIP Antwerp Incoterms 2020, ngày giao hàng 23/3/2021; hàng hóa giao cho công ty vận tải A tại cơ sở người bán vào ngày 15/3/2021 và đến tại điểm tập kết hàng của công ty giao nhận B ở Shanghai vào ngày 22/3/2021 (date of the freight cargo receipt), hàng hóa sau đó được bốc lên tàu vào ngày 24/3/2021 (date of bill of lading). Người bán đã giao hàng khi nào?",
     "options": [
       "23/3",
@@ -9850,7 +9854,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Chi phí dỡ hàng đã tính trong cước CFR",
-    "title": "Câu 392: Trong một giao dịch giữa người bán ở Ottawa, Ontario, Canada và người mua ở Úc, hợp đồng dẫn chiếu CFR Port Botany, Australia Incoterms 2020. Hàng hóa rời nhà máy của người bán ở Ottawa bằng xe tải và được đưa đến cảng Vancouver, Canada, nơi chúng được vận chuyển đến điểm đến cuối cùng. Khi đến nơi, hàng hóa được dỡ khỏi tàu và chi phí dỡ hàng đã được tính trong cước phí trả trước của người bán. Nhận định nào sau đây là đúng?",
+    "title": "Trong một giao dịch giữa người bán ở Ottawa, Ontario, Canada và người mua ở Úc, hợp đồng dẫn chiếu CFR Port Botany, Australia Incoterms 2020. Hàng hóa rời nhà máy của người bán ở Ottawa bằng xe tải và được đưa đến cảng Vancouver, Canada, nơi chúng được vận chuyển đến điểm đến cuối cùng. Khi đến nơi, hàng hóa được dỡ khỏi tàu và chi phí dỡ hàng đã được tính trong cước phí trả trước của người bán. Nhận định nào sau đây là đúng?",
     "content": "Trong một giao dịch giữa người bán ở Ottawa, Ontario, Canada và người mua ở Úc, hợp đồng dẫn chiếu CFR Port Botany, Australia Incoterms 2020. Hàng hóa rời nhà máy của người bán ở Ottawa bằng xe tải và được đưa đến cảng Vancouver, Canada, nơi chúng được vận chuyển đến điểm đến cuối cùng. Khi đến nơi, hàng hóa được dỡ khỏi tàu và chi phí dỡ hàng đã được tính trong cước phí trả trước của người bán. Nhận định nào sau đây là đúng?",
     "options": [
       "CFR yêu cầu người bán thanh toán cho việc dỡ hàng tại cảng đích, do đó người bán tự động chịu các chi phí này",
@@ -9876,7 +9880,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — FCA giao hàng tại kho 3PL ngoài xưởng người bán",
-    "title": "Câu 393: Người bán ở Bình Dương có thỏa thuận với người mua ở Nhật Bản sử dụng FCA Ho Chi Minh 2020. Hàng hóa được giao lên xe tải chở đến kho Logistics của công ty 3PL tại TP.HCM (nơi người mua gom hàng cùng với các hàng hóa khác để chuyển đến Nhật Bản). Khi đến TP.HCM, nhân viên kho của 3PL dỡ hàng xuống và một số bị hư hỏng. (1) Ai chịu trách nhiệm về những tổn thất do hàng hư hỏng? (2) Ai trả phí dỡ hàng?",
+    "title": "Người bán ở Bình Dương có thỏa thuận với người mua ở Nhật Bản sử dụng FCA Ho Chi Minh 2020. Hàng hóa được giao lên xe tải chở đến kho Logistics của công ty 3PL tại TP.HCM (nơi người mua gom hàng cùng với các hàng hóa khác để chuyển đến Nhật Bản). Khi đến TP.HCM, nhân viên kho của 3PL dỡ hàng xuống và một số bị hư hỏng. (1) Ai chịu trách nhiệm về những tổn thất do hàng hư hỏng? (2) Ai trả phí dỡ hàng?",
     "content": "Người bán ở Bình Dương có thỏa thuận với người mua ở Nhật Bản sử dụng FCA Ho Chi Minh 2020. Hàng hóa được giao lên xe tải chở đến kho Logistics của công ty 3PL tại TP.HCM (nơi người mua gom hàng cùng với các hàng hóa khác để chuyển đến Nhật Bản). Khi đến TP.HCM, nhân viên kho của 3PL dỡ hàng xuống và một số bị hư hỏng. (1) Ai chịu trách nhiệm về những tổn thất do hàng hư hỏng? (2) Ai trả phí dỡ hàng?",
     "options": [
       "Người bán chịu cả 2",
@@ -9902,7 +9906,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Phạm vi áp dụng CIP",
-    "title": "Câu 394: Điều kiện CIP 2020 phù hợp:",
+    "title": "Điều kiện CIP 2020 phù hợp:",
     "content": "Điều kiện CIP 2020 phù hợp:",
     "options": [
       "Khi hàng hóa không được vận chuyển bằng đường biển",
@@ -9928,7 +9932,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 vs 2020 — Quy tắc DPU chưa có trong bản 2010",
-    "title": "Câu 395: Dựa vào nội dung trên vận đơn dưới đây, hãy cho biết hàng hóa có thể sẽ KHÔNG được mua bán theo điều kiện nào của Incoterms 2010?\n\nTrích vận đơn: 01 × 20' GP Container STC: 72 Bales (21,600 pcs VOT Jute Bags), Gross Wt: 19,951.000 KGS, FCL/FCL, FREIGHT PREPAID, INSURANCE COVERED BY SHIPPER, SHIPPER'S OWN LOAD, STOW, COUNT & SEALED CY/CY, SHIPPED ON BOARD 08-MAY-2015.",
+    "title": "Dựa vào nội dung trên vận đơn dưới đây, hãy cho biết hàng hóa có thể sẽ KHÔNG được mua bán theo điều kiện nào của Incoterms 2010?\n\nTrích vận đơn: 01 × 20' GP Container STC: 72 Bales (21,600 pcs VOT Jute Bags), Gross Wt: 19,951.000 KGS, FCL/FCL, FREIGHT PREPAID, INSURANCE COVERED BY SHIPPER, SHIPPER'S OWN LOAD, STOW, COUNT & SEALED CY/CY, SHIPPED ON BOARD 08-MAY-2015.",
     "content": "Dựa vào nội dung trên vận đơn dưới đây, hãy cho biết hàng hóa có thể sẽ **KHÔNG** được mua bán theo điều kiện nào của Incoterms 2010?\n\n**Trích vận đơn:** 01 × 20' GP Container STC: 72 Bales (21,600 pcs VOT Jute Bags), Gross Wt: 19,951.000 KGS, FCL/FCL, FREIGHT PREPAID, INSURANCE COVERED BY SHIPPER, SHIPPER'S OWN LOAD, STOW, COUNT & SEALED CY/CY, SHIPPED ON BOARD 08-MAY-2015.",
     "options": [
       "CFR",
@@ -9954,7 +9958,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® — Phân tích Sale Contract CNF (CFR) Bangkok Port",
-    "title": "Câu 396: Dựa vào nội dung trên hợp đồng dưới đây, hãy cho biết nhận định nào sau đây là ĐÚNG:\n\nTrích Sale Contract (bổ sung đầy đủ từ ảnh đề gốc): Seller/Exporter: HOANGHAU - ASIA COMPANY LIMITED (41 Su Van Hanh St, Ward 15, District 10, HCMC, Vietnam; Rep: Mrs. Dinh Thi Bich Chau - Managing Director); Buyer: TASSPOL SEAFOODS (13 Narornluang 11, Bangpai, Bangkhae, Bangkok 10160); Consignee: THAI GOLD TOP LOGISTICS CO., LTD; Commodity: FROZEN INDIAN MACKEREL, AAA GRADE, Net weight: 90%, glazing 10%, Packing: Block, 10KG/ bulk bag/ ctn; Size: 8/12 pcs/kg; Quantity: 2,380 ctns (+/-10%); Weight: 23,800 kgs (+/-10%); Unit price: 1.23 USD/kg CNF Bangkok Port, Thailand; Total amount: 29,274.00 USD (+/-10%) (TOTAL (1 CONT 40')); Saying: US Dollars Thirty Three Thousand Two Hundred and Ten only; Delivery term: CNF Bangkok Port, Thailand; Date of shipment: May, 2019.",
+    "title": "Dựa vào nội dung trên hợp đồng dưới đây, hãy cho biết nhận định nào sau đây là ĐÚNG:\n\nTrích Sale Contract (bổ sung đầy đủ từ ảnh đề gốc): Seller/Exporter: HOANGHAU - ASIA COMPANY LIMITED (41 Su Van Hanh St, Ward 15, District 10, HCMC, Vietnam; Rep: Mrs. Dinh Thi Bich Chau - Managing Director); Buyer: TASSPOL SEAFOODS (13 Narornluang 11, Bangpai, Bangkhae, Bangkok 10160); Consignee: THAI GOLD TOP LOGISTICS CO., LTD; Commodity: FROZEN INDIAN MACKEREL, AAA GRADE, Net weight: 90%, glazing 10%, Packing: Block, 10KG/ bulk bag/ ctn; Size: 8/12 pcs/kg; Quantity: 2,380 ctns (+/-10%); Weight: 23,800 kgs (+/-10%); Unit price: 1.23 USD/kg CNF Bangkok Port, Thailand; Total amount: 29,274.00 USD (+/-10%) (TOTAL (1 CONT 40')); Saying: US Dollars Thirty Three Thousand Two Hundred and Ten only; Delivery term: CNF Bangkok Port, Thailand; Date of shipment: May, 2019.",
     "content": "Dựa vào nội dung trên hợp đồng dưới đây, hãy cho biết nhận định nào sau đây là **ĐÚNG**:\n\n**Trích Sale Contract (bổ sung đầy đủ từ ảnh đề gốc):** Seller/Exporter: HOANGHAU - ASIA COMPANY LIMITED (41 Su Van Hanh St, Ward 15, District 10, HCMC, Vietnam; Rep: Mrs. Dinh Thi Bich Chau - Managing Director); Buyer: TASSPOL SEAFOODS (13 Narornluang 11, Bangpai, Bangkhae, Bangkok 10160); Consignee: THAI GOLD TOP LOGISTICS CO., LTD; Commodity: FROZEN INDIAN MACKEREL, AAA GRADE, Net weight: 90%, glazing 10%, Packing: Block, 10KG/ bulk bag/ ctn; Size: 8/12 pcs/kg; Quantity: 2,380 ctns (+/-10%); Weight: 23,800 kgs (+/-10%); Unit price: 1.23 USD/kg CNF Bangkok Port, Thailand; Total amount: 29,274.00 USD (+/-10%) (TOTAL (1 CONT 40')); Saying: US Dollars Thirty Three Thousand Two Hundred and Ten only; Delivery term: CNF Bangkok Port, Thailand; Date of shipment: May, 2019.",
     "options": [
       "Người bán có nghĩa vụ mua bảo hiểm",
@@ -9980,7 +9984,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điểm chuyển rủi ro của FOB",
-    "title": "Câu 397: Người bán Việt Nam ký hợp đồng giao 50 containers hải sản cho người mua Hoa Kỳ theo FOB Cảng Cát Lái 2020:",
+    "title": "Người bán Việt Nam ký hợp đồng giao 50 containers hải sản cho người mua Hoa Kỳ theo FOB Cảng Cát Lái 2020:",
     "content": "Người bán Việt Nam ký hợp đồng giao 50 containers hải sản cho người mua Hoa Kỳ theo FOB Cảng Cát Lái 2020:",
     "options": [
       "Người bán chịu rủi ro về mất mát, hư hỏng hàng hóa cho đến khi hàng được giao tại CY cảng Cát Lái",
@@ -10006,7 +10010,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Biến thể EXW-loaded",
-    "title": "Câu 398: Hợp đồng giữa DN Việt Nam và DN Campuchia có quy định giao hàng theo EXW-loaded công ty ABC quận Bình Thạnh 2020:",
+    "title": "Hợp đồng giữa DN Việt Nam và DN Campuchia có quy định giao hàng theo EXW-loaded công ty ABC quận Bình Thạnh 2020:",
     "content": "Hợp đồng giữa DN Việt Nam và DN Campuchia có quy định giao hàng theo EXW-loaded công ty ABC quận Bình Thạnh 2020:",
     "options": [
       "Không được quy định như vậy vì Incoterms không cho phép thay đổi các điều kiện",
@@ -10032,7 +10036,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Rủi ro tại cảng dỡ trong CIF",
-    "title": "Câu 399: Người bán Việt Nam bán cho người mua Thái Lan lô hàng sữa bột theo điều kiện CIF Cảng Thái Lan Incoterms 2020. Hàng không thể dỡ tại cảng Thái Lan do cầu cảng bị gãy nên bên mua bị tổn thất.",
+    "title": "Người bán Việt Nam bán cho người mua Thái Lan lô hàng sữa bột theo điều kiện CIF Cảng Thái Lan Incoterms 2020. Hàng không thể dỡ tại cảng Thái Lan do cầu cảng bị gãy nên bên mua bị tổn thất.",
     "content": "Người bán Việt Nam bán cho người mua Thái Lan lô hàng sữa bột theo điều kiện CIF Cảng Thái Lan Incoterms 2020. Hàng không thể dỡ tại cảng Thái Lan do cầu cảng bị gãy nên bên mua bị tổn thất.",
     "options": [
       "Bên bán phải bồi thường thiệt hại do rủi ro phải chịu tại cảng dỡ.",
@@ -10058,7 +10062,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Thủ tục & Giấy phép nhập khẩu trong DDP",
-    "title": "Câu 400: Người bán ở Hà Nội, Việt Nam có hợp đồng với người mua ở Viêng Chăn, Lào sử dụng DDP Buyer's Facility Viêng Chăn, Lào. Người bán thuê một công ty vận tải địa phương để vận chuyển hàng hóa cho người mua, nhưng lô hàng bị kẹt ở biên giới Lào nhiều ngày do không xin được giấy phép nhập khẩu. Do đó, công ty vận tải yêu cầu người bán trả thêm chi phí cho thời gian vận chuyển tăng thêm. Nhận định nào đúng?",
+    "title": "Người bán ở Hà Nội, Việt Nam có hợp đồng với người mua ở Viêng Chăn, Lào sử dụng DDP Buyer's Facility Viêng Chăn, Lào. Người bán thuê một công ty vận tải địa phương để vận chuyển hàng hóa cho người mua, nhưng lô hàng bị kẹt ở biên giới Lào nhiều ngày do không xin được giấy phép nhập khẩu. Do đó, công ty vận tải yêu cầu người bán trả thêm chi phí cho thời gian vận chuyển tăng thêm. Nhận định nào đúng?",
     "content": "Người bán ở Hà Nội, Việt Nam có hợp đồng với người mua ở Viêng Chăn, Lào sử dụng DDP Buyer's Facility Viêng Chăn, Lào. Người bán thuê một công ty vận tải địa phương để vận chuyển hàng hóa cho người mua, nhưng lô hàng bị kẹt ở biên giới Lào nhiều ngày do không xin được giấy phép nhập khẩu. Do đó, công ty vận tải yêu cầu người bán trả thêm chi phí cho thời gian vận chuyển tăng thêm. Nhận định nào đúng?",
     "options": [
       "Trong DDP, người bán có nghĩa vụ nộp thuế, nhưng người mua chịu trách nhiệm về giấy phép và bất kỳ thủ tục giấy tờ nào khác cần thiết cho việc nhập khẩu. Vì vậy, người mua sẽ cần phải trả thêm chi phí vận chuyển.",
@@ -10084,7 +10088,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Nghĩa vụ cung cấp chứng từ vận tải",
-    "title": "Câu 401: Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người bán có nghĩa vụ lấy chứng từ vận tải khi giao hàng?",
+    "title": "Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người bán có nghĩa vụ lấy chứng từ vận tải khi giao hàng?",
     "content": "Theo nhóm điều kiện thương mại quốc tế nào sau đây trong Incoterms 2010, người bán có nghĩa vụ lấy chứng từ vận tải khi giao hàng?",
     "options": [
       "Nhóm E",
@@ -10110,7 +10114,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "true_false",
     "lawReference": "Incoterms® 2010 — Chứng từ giao hàng trong FOB (A8)",
-    "title": "Câu 402: Theo Incoterms 2010, người bán FOB có nghĩa vụ lấy vận đơn đường biển khi giao hàng.",
+    "title": "Theo Incoterms 2010, người bán FOB có nghĩa vụ lấy vận đơn đường biển khi giao hàng.",
     "content": "Theo Incoterms 2010, người bán FOB có nghĩa vụ lấy vận đơn đường biển khi giao hàng.",
     "correctBool": false,
     "legalGround": "Incoterms® 2010 — Chứng từ giao hàng trong FOB (A8)",
@@ -10129,7 +10133,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Địa điểm sau CFR",
-    "title": "Câu 403: Hãy chỉ ra một phát biểu chính xác trong các phát biểu dưới đây:",
+    "title": "Hãy chỉ ra một phát biểu chính xác trong các phát biểu dưới đây:",
     "content": "Hãy chỉ ra một phát biểu chính xác trong các phát biểu dưới đây:",
     "options": [
       "Trong Incoterms 2010, có 9 điều kiện trong đó người bán làm thủ tục hải quan xuất khẩu",
@@ -10155,7 +10159,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chứng từ giao hàng trong FOB",
-    "title": "Câu 404: Hãy chỉ ra phát biểu chưa chính xác trong các phát biểu sau đây:",
+    "title": "Hãy chỉ ra phát biểu chưa chính xác trong các phát biểu sau đây:",
     "content": "Hãy chỉ ra phát biểu chưa chính xác trong các phát biểu sau đây:",
     "options": [
       "Giá CFR luôn thấp hơn giá CIF nếu các yếu tố khác không đổi",
@@ -10181,7 +10185,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Chứng từ vận tải Nhóm C",
-    "title": "Câu 405: Trong nhóm điều kiện nào sau đây của Incoterms 2010, người bán phải bằng chi phí của mình lấy được chứng từ vận tải khi giao hàng?",
+    "title": "Trong nhóm điều kiện nào sau đây của Incoterms 2010, người bán phải bằng chi phí của mình lấy được chứng từ vận tải khi giao hàng?",
     "content": "Trong nhóm điều kiện nào sau đây của Incoterms 2010, người bán phải bằng chi phí của mình lấy được chứng từ vận tải khi giao hàng?",
     "options": [
       "Nhóm E",
@@ -10207,7 +10211,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Địa điểm giao hàng trong CFR",
-    "title": "Câu 406: Một người mua ở Tân An, Long An, Việt Nam mua một container hàng từ người bán ở Thượng Hải, Trung Quốc theo điều kiện CFR Cảng Cát Lái, TP.HCM, Incoterms 2020. Người bán thuê xe tải chở hàng ra Cảng Thượng Hải và thu xếp vận chuyển hàng tới Cảng Cát Lái. Trong giao dịch này, địa điểm giao hàng là ở đâu?",
+    "title": "Một người mua ở Tân An, Long An, Việt Nam mua một container hàng từ người bán ở Thượng Hải, Trung Quốc theo điều kiện CFR Cảng Cát Lái, TP.HCM, Incoterms 2020. Người bán thuê xe tải chở hàng ra Cảng Thượng Hải và thu xếp vận chuyển hàng tới Cảng Cát Lái. Trong giao dịch này, địa điểm giao hàng là ở đâu?",
     "content": "Một người mua ở Tân An, Long An, Việt Nam mua một container hàng từ người bán ở Thượng Hải, Trung Quốc theo điều kiện CFR Cảng Cát Lái, TP.HCM, Incoterms 2020. Người bán thuê xe tải chở hàng ra Cảng Thượng Hải và thu xếp vận chuyển hàng tới Cảng Cát Lái. Trong giao dịch này, địa điểm giao hàng là ở đâu?",
     "options": [
       "Cơ sở của người bán tại Thượng Hải, Trung Quốc",
@@ -10233,7 +10237,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "CISG 1980 (Điều 11 & Bảo lưu Điều 96 của Việt Nam) & Incoterms",
-    "title": "Câu 407: Nhận định nào sau đây là ĐÚNG?",
+    "title": "Nhận định nào sau đây là ĐÚNG?",
     "content": "Nhận định nào sau đây là ĐÚNG?",
     "options": [
       "Hợp đồng mua bán ký giữa người bán Việt Nam và người mua Mỹ không bắt buộc phải lập thành văn bản khi CISG là luật áp dụng.",
@@ -10259,7 +10263,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Quy trình tổ chức thực hiện hợp đồng XK gạo theo FOB & L/C",
-    "title": "Câu 408: Trong hợp đồng xuất khẩu gạo được ký kết giữa thương nhân Việt Nam và thương nhân Hàn Quốc, trong đó quy định đơn giá là 500 USD/MT, FOB cảng Hồ Chí Minh, Incoterms 2010; cảng đến là cảng Busan, Hàn Quốc; phương thức thanh toán là L/C không hủy ngang. Đến thời hạn giao hàng xuất khẩu, thương nhân Việt Nam tiến hành thực hiện những công việc nào sau đây để hoàn tất nghĩa vụ giao hàng?",
+    "title": "Trong hợp đồng xuất khẩu gạo được ký kết giữa thương nhân Việt Nam và thương nhân Hàn Quốc, trong đó quy định đơn giá là 500 USD/MT, FOB cảng Hồ Chí Minh, Incoterms 2010; cảng đến là cảng Busan, Hàn Quốc; phương thức thanh toán là L/C không hủy ngang. Đến thời hạn giao hàng xuất khẩu, thương nhân Việt Nam tiến hành thực hiện những công việc nào sau đây để hoàn tất nghĩa vụ giao hàng?",
     "content": "Trong hợp đồng xuất khẩu gạo được ký kết giữa thương nhân Việt Nam và thương nhân Hàn Quốc, trong đó quy định đơn giá là 500 USD/MT, FOB cảng Hồ Chí Minh, Incoterms 2010; cảng đến là cảng Busan, Hàn Quốc; phương thức thanh toán là L/C không hủy ngang. Đến thời hạn giao hàng xuất khẩu, thương nhân Việt Nam tiến hành thực hiện những công việc nào sau đây để hoàn tất nghĩa vụ giao hàng?",
     "options": [
       "Chuẩn bị hàng hóa xuất khẩu; kiểm tra L/C; xin giấy phép xuất khẩu gạo; xin giấy chứng nhận xuất xứ hàng hóa; thuê tàu vận chuyển từ Hồ Chí Minh đến Busan và giao hàng cho tàu tại cảng Hồ Chí Minh.",
@@ -10285,7 +10289,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc FCA tại địa điểm ngoài nhà máy",
-    "title": "Câu 409: Công ty A có nhà máy sản xuất ở Lâm Đồng, nhưng muốn bán hàng quốc tế với điều kiện FCA tại Sóng Thần và được bên mua đồng ý. Theo FCA của Incoterms 2020:",
+    "title": "Công ty A có nhà máy sản xuất ở Lâm Đồng, nhưng muốn bán hàng quốc tế với điều kiện FCA tại Sóng Thần và được bên mua đồng ý. Theo FCA của Incoterms 2020:",
     "content": "Công ty A có nhà máy sản xuất ở Lâm Đồng, nhưng muốn bán hàng quốc tế với điều kiện FCA tại Sóng Thần và được bên mua đồng ý. Theo FCA của Incoterms 2020:",
     "options": [
       "Công ty A có trách nhiệm chịu mọi chi phí, rủi ro đến khi đặt hàng an toàn trên phương tiện vận tải tại địa điểm ở Sóng Thần và thông quan XK",
@@ -10311,7 +10315,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2010 — Khiếu nại tổn thất hàng hóa nhập khẩu theo CIF",
-    "title": "Câu 410: Trong Hợp đồng nhập khẩu hàng hóa của thương nhân Việt Nam đã ký với thương nhân Mỹ, có điều khoản Unit Price: USD 1200/MT CIF Cai Mep Port, Vung Tau City, Vietnam (Incoterms 2010). Khi hàng nhập khẩu về tới Cảng Cái Mép, nhà nhập khẩu kiểm tra thiếu hụt 1 tấn hàng so với Hợp đồng và các chứng từ nhà XK đã gửi. Trong trường hợp này nhà nhập khẩu sẽ khiếu nại với ai?",
+    "title": "Trong Hợp đồng nhập khẩu hàng hóa của thương nhân Việt Nam đã ký với thương nhân Mỹ, có điều khoản Unit Price: USD 1200/MT CIF Cai Mep Port, Vung Tau City, Vietnam (Incoterms 2010). Khi hàng nhập khẩu về tới Cảng Cái Mép, nhà nhập khẩu kiểm tra thiếu hụt 1 tấn hàng so với Hợp đồng và các chứng từ nhà XK đã gửi. Trong trường hợp này nhà nhập khẩu sẽ khiếu nại với ai?",
     "content": "Trong Hợp đồng nhập khẩu hàng hóa của thương nhân Việt Nam đã ký với thương nhân Mỹ, có điều khoản Unit Price: USD 1200/MT CIF Cai Mep Port, Vung Tau City, Vietnam (Incoterms 2010). Khi hàng nhập khẩu về tới Cảng Cái Mép, nhà nhập khẩu kiểm tra thiếu hụt 1 tấn hàng so với Hợp đồng và các chứng từ nhà XK đã gửi. Trong trường hợp này nhà nhập khẩu sẽ khiếu nại với ai?",
     "options": [
       "Nhà xuất khẩu",
@@ -10337,7 +10341,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tình huống trắc nghiệm Incoterms & Điều khoản giao hàng",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Giao hàng (Shipment) phù hợp với FOB Cat Lai Port",
-    "title": "Câu 411: Hợp đồng xuất khẩu của một thương nhân Việt Nam với thương nhân Nhật Bản, trong điều khoản “Price” có nội dung Unit Price: USD 405/MT FOB Cat Lai Port, HCMC, Vietnam (Incoterms 2010), thì điều khoản “Shipment” phù hợp là:",
+    "title": "Hợp đồng xuất khẩu của một thương nhân Việt Nam với thương nhân Nhật Bản, trong điều khoản “Price” có nội dung Unit Price: USD 405/MT FOB Cat Lai Port, HCMC, Vietnam (Incoterms 2010), thì điều khoản “Shipment” phù hợp là:",
     "content": "Hợp đồng xuất khẩu của một thương nhân Việt Nam với thương nhân Nhật Bản, trong điều khoản “Price” có nội dung Unit Price: USD 405/MT FOB Cat Lai Port, HCMC, Vietnam (Incoterms 2010), thì điều khoản “Shipment” phù hợp là:",
     "options": [
       "Cảng giao hàng là Cảng Kobe, Nhật Bản và Cảng đến Cảng Cát Lái, HCM",
@@ -10363,7 +10367,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập tự luận chọn điều kiện Incoterms & Bảng tóm tắt 11 điều kiện",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Thực hành chọn điều kiện giao hàng (Đề Cái Note)",
-    "title": "Câu 412: Hãy điền điều kiện Incoterms thích hợp cho các tình huống sau:\nCâu 1 (Nhà nhập khẩu ở TP.HCM, người bán ở Tokyo, Nhật Bản, nơi xuất hàng là cảng Osaka, Nhật Bản):\n(1) 20 xe hơi Toyota 4 chỗ: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước tới Việt Nam, nhưng rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(2) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(3) 10.000 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp xong hàng lên tàu là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(5) 05 thùng cá hồi chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n\nCâu 2 (Nhà xuất khẩu ở TP.HCM, người mua ở Hồng Kông, nơi đến là TP Rotterdam, Hà Lan):\n(1) 5.000 tấn hồ tiêu: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước đến cảng đích; rủi ro chuyển khi xếp xong hàng lên tàu ở nước xuất khẩu.\n(2) Như mục (1) nhưng rủi ro chuyển sau khi người bán giao hàng an toàn trên phương tiện vận tải ở nước nhập khẩu.\n(3) 20 MT cá basa đông lạnh: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thu xếp vận tải và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải tại nước xuất khẩu.",
+    "title": "Hãy điền điều kiện Incoterms thích hợp cho các tình huống sau:\nCâu 1 (Nhà nhập khẩu ở TP.HCM, người bán ở Tokyo, Nhật Bản, nơi xuất hàng là cảng Osaka, Nhật Bản):\n(1) 20 xe hơi Toyota 4 chỗ: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước tới Việt Nam, nhưng rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(2) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(3) 10.000 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp xong hàng lên tàu là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(5) 05 thùng cá hồi chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n\nCâu 2 (Nhà xuất khẩu ở TP.HCM, người mua ở Hồng Kông, nơi đến là TP Rotterdam, Hà Lan):\n(1) 5.000 tấn hồ tiêu: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước đến cảng đích; rủi ro chuyển khi xếp xong hàng lên tàu ở nước xuất khẩu.\n(2) Như mục (1) nhưng rủi ro chuyển sau khi người bán giao hàng an toàn trên phương tiện vận tải ở nước nhập khẩu.\n(3) 20 MT cá basa đông lạnh: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thu xếp vận tải và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải tại nước xuất khẩu.",
     "content": "Hãy điền điều kiện Incoterms thích hợp cho các tình huống sau:\nCâu 1 (Nhà nhập khẩu ở TP.HCM, người bán ở Tokyo, Nhật Bản, nơi xuất hàng là cảng Osaka, Nhật Bản):\n(1) 20 xe hơi Toyota 4 chỗ: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước tới Việt Nam, nhưng rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(2) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(3) 10.000 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp xong hàng lên tàu là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(5) 05 thùng cá hồi chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n\nCâu 2 (Nhà xuất khẩu ở TP.HCM, người mua ở Hồng Kông, nơi đến là TP Rotterdam, Hà Lan):\n(1) 5.000 tấn hồ tiêu: người bán thông quan xuất khẩu, thuê phương tiện vận tải trả cước đến cảng đích; rủi ro chuyển khi xếp xong hàng lên tàu ở nước xuất khẩu.\n(2) Như mục (1) nhưng rủi ro chuyển sau khi người bán giao hàng an toàn trên phương tiện vận tải ở nước nhập khẩu.\n(3) 20 MT cá basa đông lạnh: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(4) Như mục (3) nhưng người bán thu xếp vận tải và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải tại nước xuất khẩu.",
     "clozeTemplate": "Điền quy tắc Incoterms phù hợp cho từng tình huống:\n\nCâu 1 (NK TP.HCM, NB Tokyo, xuất cảng Osaka):\n(1) 20 xe hơi Toyota: NB thông quan XK, thuê PTVT trả cước tới VN; rủi ro chuyển khi giao cho người vận tải -> {{1}}\n(2) NM đề nghị NB thông quan XK, giao hàng cho người vận tải là hết nghĩa vụ -> {{2}}\n(3) 10.000 MTS thép xây dựng: NB thông quan XK, xếp xong hàng lên tàu là hết nghĩa vụ -> {{3}}\n(4) Như (3) nhưng NB thuê PTVT, trả cước và mua bảo hiểm -> {{4}}\n(5) 05 thùng cá hồi đi đường hàng không: NB thông quan XK, giao cho người vận tải -> {{5}}\n\nCâu 2 (XK TP.HCM, NM Hồng Kông, đến Rotterdam):\n(1) 5.000 tấn hồ tiêu: NB thông quan XK, thuê PTVT trả cước đến cảng đích; rủi ro chuyển khi xếp xong lên tàu ở nước XK -> {{6}}\n(2) Như (1) nhưng rủi ro chuyển khi NB giao hàng an toàn trên PTVT ở nước NK -> {{7}}\n(3) 20 MT cá basa đông lạnh: NB thông quan XK, giao cho người vận tải là hết nghĩa vụ -> {{8}}\n(4) Như (3) nhưng NB thuê vận tải và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải ở nước XK -> {{9}}",
     "clozeBlanks": [
@@ -10466,7 +10470,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập tự luận chọn điều kiện Incoterms & Bảng tóm tắt 11 điều kiện",
     "type": "cloze",
     "lawReference": "Incoterms® 2020 — Thực hành chọn điều kiện giao hàng (UFM/UEF)",
-    "title": "Câu 413: Hãy lựa chọn Incoterms thích hợp khi biết nhà nhập khẩu ở TP.HCM, người bán ở TP Osaka, Nhật Bản, nơi xuất hàng đi là cảng Yokohama, Nhật Bản:\n(a) Hàng hóa là xe máy: người bán thông quan xuất khẩu, thuê phương tiện vận tải, trả cước và mua bảo hiểm; rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(b) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(c) Hàng hóa là 500 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp hàng lên tàu là hết nghĩa vụ.\n(d) Như mục (c) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(e) Hàng hóa là thuốc tây chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.",
+    "title": "Hãy lựa chọn Incoterms thích hợp khi biết nhà nhập khẩu ở TP.HCM, người bán ở TP Osaka, Nhật Bản, nơi xuất hàng đi là cảng Yokohama, Nhật Bản:\n(a) Hàng hóa là xe máy: người bán thông quan xuất khẩu, thuê phương tiện vận tải, trả cước và mua bảo hiểm; rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(b) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(c) Hàng hóa là 500 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp hàng lên tàu là hết nghĩa vụ.\n(d) Như mục (c) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(e) Hàng hóa là thuốc tây chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.",
     "content": "Hãy lựa chọn Incoterms thích hợp khi biết nhà nhập khẩu ở TP.HCM, người bán ở TP Osaka, Nhật Bản, nơi xuất hàng đi là cảng Yokohama, Nhật Bản:\n(a) Hàng hóa là xe máy: người bán thông quan xuất khẩu, thuê phương tiện vận tải, trả cước và mua bảo hiểm; rủi ro chuyển sang người mua sau khi giao cho người vận tải.\n(b) Người mua đề nghị người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.\n(c) Hàng hóa là 500 MTS thép xây dựng: người bán thông quan xuất khẩu, giao xếp hàng lên tàu là hết nghĩa vụ.\n(d) Như mục (c) nhưng người bán thuê phương tiện vận tải, trả cước và mua bảo hiểm.\n(e) Hàng hóa là thuốc tây chở bằng đường hàng không: người bán thông quan xuất khẩu, giao hàng cho người vận tải là hết nghĩa vụ.",
     "clozeTemplate": "Nhà nhập khẩu ở TP.HCM, người bán ở TP Osaka (Nhật Bản), nơi xuất hàng là cảng Yokohama. Chọn Incoterms thích hợp:\n- (a) Xe máy: NB thông quan XK, thuê PTVT, trả cước và mua bảo hiểm; rủi ro chuyển sau khi giao cho người vận tải -> {{1}}\n- (b) NM đề nghị NB thông quan XK, giao cho người vận tải là hết nghĩa vụ -> {{2}}\n- (c) 500 MTS thép xây dựng: NB thông quan XK, giao hàng lên tàu là hết nghĩa vụ -> {{3}}\n- (d) Như (c) nhưng NB thuê PTVT, trả cước và mua bảo hiểm -> {{4}}\n- (e) Thuốc tây đi đường hàng không: NB thông quan XK, giao cho người vận tải là hết nghĩa vụ -> {{5}}",
     "clozeBlanks": [
@@ -10534,7 +10538,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập tự luận chọn điều kiện Incoterms & Bảng tóm tắt 11 điều kiện",
     "type": "cloze",
     "lawReference": "Incoterms® 2010 — Đề cương FTU Bài tập 1",
-    "title": "Câu 414: Nhà nhập khẩu ở Bình Dương (Việt Nam), người bán là công ty Maika (Nga). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) 20.000 tấn phôi thép: người bán làm thủ tục xuất khẩu, giao hàng lên tàu tại cảng Vladivostok, Nga và lấy vận đơn \"shipped on board\".\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính và mua bảo hiểm về cảng Sài Gòn; rủi ro chuyển tại nước xuất khẩu.\n(c) Rủi ro chuyển tại nước nhập khẩu sau khi hàng được dỡ xong trên cầu cảng số 2, cảng Sài Gòn, TP.HCM.\n(d) 2 container bột nhựa PE: sau khi làm thủ tục xuất khẩu, giao cho người vận tải tại bãi CY cảng Vladivostok, Nga là hết nghĩa vụ.\n(e) Như mục (d) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính đến CY Bình Dương và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải ở nước xuất khẩu.",
+    "title": "Nhà nhập khẩu ở Bình Dương (Việt Nam), người bán là công ty Maika (Nga). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) 20.000 tấn phôi thép: người bán làm thủ tục xuất khẩu, giao hàng lên tàu tại cảng Vladivostok, Nga và lấy vận đơn \"shipped on board\".\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính và mua bảo hiểm về cảng Sài Gòn; rủi ro chuyển tại nước xuất khẩu.\n(c) Rủi ro chuyển tại nước nhập khẩu sau khi hàng được dỡ xong trên cầu cảng số 2, cảng Sài Gòn, TP.HCM.\n(d) 2 container bột nhựa PE: sau khi làm thủ tục xuất khẩu, giao cho người vận tải tại bãi CY cảng Vladivostok, Nga là hết nghĩa vụ.\n(e) Như mục (d) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính đến CY Bình Dương và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải ở nước xuất khẩu.",
     "content": "Nhà nhập khẩu ở Bình Dương (Việt Nam), người bán là công ty Maika (Nga). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) 20.000 tấn phôi thép: người bán làm thủ tục xuất khẩu, giao hàng lên tàu tại cảng Vladivostok, Nga và lấy vận đơn \"shipped on board\".\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính và mua bảo hiểm về cảng Sài Gòn; rủi ro chuyển tại nước xuất khẩu.\n(c) Rủi ro chuyển tại nước nhập khẩu sau khi hàng được dỡ xong trên cầu cảng số 2, cảng Sài Gòn, TP.HCM.\n(d) 2 container bột nhựa PE: sau khi làm thủ tục xuất khẩu, giao cho người vận tải tại bãi CY cảng Vladivostok, Nga là hết nghĩa vụ.\n(e) Như mục (d) nhưng người bán thuê phương tiện vận tải, trả cước chặng chính đến CY Bình Dương và mua bảo hiểm; rủi ro chuyển khi giao cho người vận tải ở nước xuất khẩu.",
     "clozeTemplate": "Nhà NK ở Bình Dương (VN), người bán là công ty Maika (Nga). Điền đầy đủ điều kiện Incoterms 2010 (quy tắc + địa điểm):\n- (a) 20.000 T phôi thép, NB thông quan XK, giao lên tàu tại cảng Vladivostok lấy B/L \"shipped on board\" -> {{1}}\n- (b) Như (a) nhưng NB thuê tàu, trả cước chặng chính và mua bảo hiểm về cảng Sài Gòn; rủi ro chuyển ở nước XK -> {{2}}\n- (c) Rủi ro chuyển tại nước NK sau khi hàng được dỡ xong trên cầu cảng số 2, cảng Sài Gòn -> {{3}}\n- (d) 2 container bột nhựa PE, thông quan XK rồi giao cho người vận tải tại CY cảng Vladivostok -> {{4}}\n- (e) Như (d) nhưng NB thuê PTVT, trả cước và mua bảo hiểm đến CY Bình Dương; rủi ro chuyển khi giao cho người vận tải ở nước XK -> {{5}}",
     "clozeBlanks": [
@@ -10605,7 +10609,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập tự luận chọn điều kiện Incoterms & Bảng tóm tắt 11 điều kiện",
     "type": "cloze",
     "lawReference": "Incoterms® 2010 — Đề cương FTU Bài tập 2",
-    "title": "Câu 415: Nhà xuất khẩu là công ty ABC (Hải Phòng, cảng đi Hải Phòng); người mua là công ty BHK (Đài Loan, cảng Kaohsiung). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) Gạo: sau khi làm thủ tục hải quan xuất khẩu, xếp xong hàng lên tàu và lấy vận đơn thể hiện hàng đã lên tàu là hết nghĩa vụ.\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải và trả cước tới cảng Kaohsiung, điểm chuyển rủi ro giữ nguyên như mục (a).\n(c) Như mục (b) nhưng người bán mua bảo hiểm cho hàng hóa.\n(d) Rủi ro chuyển khi giao an toàn trên phương tiện vận tải sẵn sàng dỡ xuống tại cảng Kaohsiung; người mua thông quan nhập khẩu.\n(e) Người bán chịu chi phí và rủi ro đưa hàng đã thông quan nhập khẩu đến kho của công ty BHK tại Cao Hùng, Đài Loan, sẵn sàng dỡ xuống.",
+    "title": "Nhà xuất khẩu là công ty ABC (Hải Phòng, cảng đi Hải Phòng); người mua là công ty BHK (Đài Loan, cảng Kaohsiung). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) Gạo: sau khi làm thủ tục hải quan xuất khẩu, xếp xong hàng lên tàu và lấy vận đơn thể hiện hàng đã lên tàu là hết nghĩa vụ.\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải và trả cước tới cảng Kaohsiung, điểm chuyển rủi ro giữ nguyên như mục (a).\n(c) Như mục (b) nhưng người bán mua bảo hiểm cho hàng hóa.\n(d) Rủi ro chuyển khi giao an toàn trên phương tiện vận tải sẵn sàng dỡ xuống tại cảng Kaohsiung; người mua thông quan nhập khẩu.\n(e) Người bán chịu chi phí và rủi ro đưa hàng đã thông quan nhập khẩu đến kho của công ty BHK tại Cao Hùng, Đài Loan, sẵn sàng dỡ xuống.",
     "content": "Nhà xuất khẩu là công ty ABC (Hải Phòng, cảng đi Hải Phòng); người mua là công ty BHK (Đài Loan, cảng Kaohsiung). Hãy lựa chọn điều kiện Incoterms 2010 thích hợp:\n(a) Gạo: sau khi làm thủ tục hải quan xuất khẩu, xếp xong hàng lên tàu và lấy vận đơn thể hiện hàng đã lên tàu là hết nghĩa vụ.\n(b) Như mục (a) nhưng người bán thuê phương tiện vận tải và trả cước tới cảng Kaohsiung, điểm chuyển rủi ro giữ nguyên như mục (a).\n(c) Như mục (b) nhưng người bán mua bảo hiểm cho hàng hóa.\n(d) Rủi ro chuyển khi giao an toàn trên phương tiện vận tải sẵn sàng dỡ xuống tại cảng Kaohsiung; người mua thông quan nhập khẩu.\n(e) Người bán chịu chi phí và rủi ro đưa hàng đã thông quan nhập khẩu đến kho của công ty BHK tại Cao Hùng, Đài Loan, sẵn sàng dỡ xuống.",
     "clozeTemplate": "Nhà XK là công ty ABC (Hải Phòng, cảng đi Hải Phòng); người mua là công ty BHK (Đài Loan, cảng Kaohsiung). Điền điều kiện Incoterms 2010:\n- (a) Gạo: NB thông quan XK, xếp xong hàng lên tàu và lấy vận đơn hàng đã lên tàu -> {{1}}\n- (b) Như (a) nhưng NB thuê PTVT và trả cước tới cảng Kaohsiung, điểm chuyển rủi ro như (a) -> {{2}}\n- (c) Như (b) nhưng NB mua bảo hiểm cho hàng hóa -> {{3}}\n- (d) Chuyển rủi ro khi giao an toàn trên PTVT sẵn sàng dỡ xuống tại cảng Kaohsiung; NM thông quan NK -> {{4}}\n- (e) NB chịu chi phí & rủi ro đưa hàng đã thông quan NK đến kho của BHK tại Cao Hùng, sẵn sàng dỡ xuống -> {{5}}",
     "clozeBlanks": [
@@ -10676,7 +10680,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (ICC Publication No. 723) — Slide tr. 6, 8, 11",
-    "title": "Câu 416: Tổng quan Incoterms: Trả lời các câu hỏi nền tảng về Incoterms: What? Who (ICC)? When (1936)? Why? Nêu rõ những vấn đề Incoterms giải quyết và những vấn đề Incoterms không giải quyết (chuyển quyền sở hữu, vi phạm hợp đồng, phương thức thanh toán...).",
+    "title": "Tổng quan Incoterms: Trả lời các câu hỏi nền tảng về Incoterms: What? Who (ICC)? When (1936)? Why? Nêu rõ những vấn đề Incoterms giải quyết và những vấn đề Incoterms không giải quyết (chuyển quyền sở hữu, vi phạm hợp đồng, phương thức thanh toán...).",
     "content": "**Tổng quan Incoterms:** Trả lời các câu hỏi nền tảng về Incoterms: What? Who (ICC)? When (1936)? Why? Nêu rõ những vấn đề Incoterms giải quyết và những vấn đề Incoterms **không** giải quyết (chuyển quyền sở hữu, vi phạm hợp đồng, phương thức thanh toán...).",
     "legalGround": "Incoterms® 2020 (ICC Publication No. 723) — Slide tr. 6, 8, 11",
     "explanation": "Incoterms chỉ là một phần của điều khoản giao hàng, không thay thế hợp đồng mua bán.",
@@ -10700,7 +10704,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Hướng dẫn áp dụng FCA thay FOB cho hàng container (Slide tr. 32)",
-    "title": "Câu 417: FCA thay thế FOB/FAS: Dù sử dụng FCA giúp người bán chuyển rủi ro sớm hơn, chịu ít chi phí và rủi ro hơn, thu hồi tiền hàng nhanh hơn, tại sao hiện nay tại Việt Nam việc xuất khẩu hàng đóng container theo điều kiện FOB vẫn phổ biến hơn FCA?",
+    "title": "FCA thay thế FOB/FAS: Dù sử dụng FCA giúp người bán chuyển rủi ro sớm hơn, chịu ít chi phí và rủi ro hơn, thu hồi tiền hàng nhanh hơn, tại sao hiện nay tại Việt Nam việc xuất khẩu hàng đóng container theo điều kiện FOB vẫn phổ biến hơn FCA?",
     "content": "**FCA thay thế FOB/FAS:** Dù sử dụng FCA giúp người bán chuyển rủi ro sớm hơn, chịu ít chi phí và rủi ro hơn, thu hồi tiền hàng nhanh hơn, tại sao hiện nay tại Việt Nam việc xuất khẩu hàng đóng container theo điều kiện FOB vẫn phổ biến hơn FCA?",
     "legalGround": "Incoterms® 2020 — Hướng dẫn áp dụng FCA thay FOB cho hàng container (Slide tr. 32)",
     "explanation": "Từ Incoterms 2020, cơ chế B6 cho phép thỏa thuận cấp on-board B/L trong FCA giúp tháo gỡ rào cản L/C.",
@@ -10724,7 +10728,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Quy tắc FAS (A2) — Slide tr. 35–38",
-    "title": "Câu 418: FAS (Free Alongside Ship): Trong thực tế giao nhận cảng biển, việc \"đặt hàng dọc mạn tàu\" (alongside ship) được thực hiện cụ thể như thế nào (khi tàu cập cầu cảng và khi tàu neo ngoài khơi dùng sà lan)?",
+    "title": "FAS (Free Alongside Ship): Trong thực tế giao nhận cảng biển, việc \"đặt hàng dọc mạn tàu\" (alongside ship) được thực hiện cụ thể như thế nào (khi tàu cập cầu cảng và khi tàu neo ngoài khơi dùng sà lan)?",
     "content": "**FAS (Free Alongside Ship):** Trong thực tế giao nhận cảng biển, việc \"đặt hàng dọc mạn tàu\" (alongside ship) được thực hiện cụ thể như thế nào (khi tàu cập cầu cảng và khi tàu neo ngoài khơi dùng sà lan)?",
     "legalGround": "Incoterms® 2020 — Quy tắc FAS (A2) — Slide tr. 35–38",
     "explanation": "Rủi ro và chi phí chuyển sang người mua ngay khi hàng đặt dọc mạn tàu; việc cẩu hàng lên tàu do người mua chịu.",
@@ -10748,7 +10752,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Quy tắc FOB (A2/A3) — Slide tr. 44",
-    "title": "Câu 419: FOB — Chuyển giao rủi ro \"On Board\":\nHiểu thế nào về khái niệm \"on board\" và thời điểm chuyển rủi ro theo FOB Incoterms 2020?\nNếu hàng hóa bị rơi trong quá trình bốc hàng và rớt xuống sàn tàu gây thiệt hại, ai chịu rủi ro?\nNếu hàng bị hư hỏng trong quá trình bốc hàng khi chỉ mới có một phần lô hàng được đặt lên tàu thì rủi ro được phân chia thế nào?",
+    "title": "FOB — Chuyển giao rủi ro \"On Board\":\nHiểu thế nào về khái niệm \"on board\" và thời điểm chuyển rủi ro theo FOB Incoterms 2020?\nNếu hàng hóa bị rơi trong quá trình bốc hàng và rớt xuống sàn tàu gây thiệt hại, ai chịu rủi ro?\nNếu hàng bị hư hỏng trong quá trình bốc hàng khi chỉ mới có một phần lô hàng được đặt lên tàu thì rủi ro được phân chia thế nào?",
     "content": "**FOB — Chuyển giao rủi ro \"On Board\":**\n* Hiểu thế nào về khái niệm *\"on board\"* và thời điểm chuyển rủi ro theo FOB Incoterms 2020?\n* Nếu hàng hóa bị rơi trong quá trình bốc hàng và rớt xuống sàn tàu gây thiệt hại, ai chịu rủi ro?\n* Nếu hàng bị hư hỏng trong quá trình bốc hàng khi chỉ mới có một phần lô hàng được đặt lên tàu thì rủi ro được phân chia thế nào?",
     "legalGround": "Incoterms® 2020 — Quy tắc FOB (A2/A3) — Slide tr. 44",
     "explanation": "Khuyến nghị ghi rõ định nghĩa \"on board\" theo tập quán cảng hoặc chuyển sang FCA nếu hàng đóng container.",
@@ -10772,7 +10776,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — So sánh FOB và CFR (Slide tr. 52)",
-    "title": "Câu 420: So sánh CFR và FOB: Phân tích sự khác biệt về chi phí bốc hàng và rủi ro dỡ hàng giữa CFR và FOB.",
+    "title": "So sánh CFR và FOB: Phân tích sự khác biệt về chi phí bốc hàng và rủi ro dỡ hàng giữa CFR và FOB.",
     "content": "**So sánh CFR và FOB:** Phân tích sự khác biệt về chi phí bốc hàng và rủi ro dỡ hàng giữa CFR và FOB.",
     "legalGround": "Incoterms® 2020 — So sánh FOB và CFR (Slide tr. 52)",
     "explanation": "Lưu ý đặc thù cước tàu chợ (Liner Terms) vs tàu chuyến (Charter Party) ảnh hưởng trực tiếp tới chi phí dỡ hàng CFR.",
@@ -10796,7 +10800,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (A5 CIF/CIP) & Institute Cargo Clauses A/C (Slide tr. 56, 69)",
-    "title": "Câu 421: Bảo hiểm trong CIF & CIP: Mua bảo hiểm trong điều kiện CIF (mức tối thiểu ICC C) hoặc CIP (mức tối đa ICC A theo Incoterms 2020) có đảm bảo người mua chắc chắn được bồi thường mọi tổn thất không? Vì sao giá trị bảo hiểm tối thiểu được quy định bằng 110% giá trị hợp đồng?",
+    "title": "Bảo hiểm trong CIF & CIP: Mua bảo hiểm trong điều kiện CIF (mức tối thiểu ICC C) hoặc CIP (mức tối đa ICC A theo Incoterms 2020) có đảm bảo người mua chắc chắn được bồi thường mọi tổn thất không? Vì sao giá trị bảo hiểm tối thiểu được quy định bằng 110% giá trị hợp đồng?",
     "content": "**Bảo hiểm trong CIF & CIP:** Mua bảo hiểm trong điều kiện CIF (mức tối thiểu ICC C) hoặc CIP (mức tối đa ICC A theo Incoterms 2020) có đảm bảo người mua chắc chắn được bồi thường mọi tổn thất không? Vì sao giá trị bảo hiểm tối thiểu được quy định bằng **110%** giá trị hợp đồng?",
     "legalGround": "Incoterms® 2020 (A5 CIF/CIP) & Institute Cargo Clauses A/C (Slide tr. 56, 69)",
     "explanation": "Nếu cần bảo hiểm rủi ro chiến tranh/đình công hoặc bảo vệ cao hơn cho hàng đi CIF, người mua cần yêu cầu nâng điều kiện bảo hiểm trong hợp đồng.",
@@ -10820,7 +10824,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Lưu ý Nhóm C (Slide tr. 70)",
-    "title": "Câu 422: Lưu ý chung Nhóm C (CFR, CIF, CPT, CIP): Vì sao cần phân biệt điểm chuyển giao rủi ro và điểm chuyển giao chi phí? Tại sao trong hợp đồng Nhóm C không nên quy định thời gian hàng đến (ví dụ \"Shipment to be arrived at discharging port not later than...\") mà chỉ nên quy định thời hạn giao hàng/gửi hàng?",
+    "title": "Lưu ý chung Nhóm C (CFR, CIF, CPT, CIP): Vì sao cần phân biệt điểm chuyển giao rủi ro và điểm chuyển giao chi phí? Tại sao trong hợp đồng Nhóm C không nên quy định thời gian hàng đến (ví dụ \"Shipment to be arrived at discharging port not later than...\") mà chỉ nên quy định thời hạn giao hàng/gửi hàng?",
     "content": "**Lưu ý chung Nhóm C (CFR, CIF, CPT, CIP):** Vì sao cần phân biệt điểm chuyển giao rủi ro và điểm chuyển giao chi phí? Tại sao trong hợp đồng Nhóm C **không nên** quy định thời gian hàng đến (ví dụ *\"Shipment to be arrived at discharging port not later than...\"*) mà chỉ nên quy định thời hạn giao hàng/gửi hàng?",
     "legalGround": "Incoterms® 2020 — Lưu ý Nhóm C (Slide tr. 70)",
     "explanation": "Trong hợp đồng Nhóm C chỉ quy định ngày/thời hạn giao hàng (Latest date of shipment) tại cảng/nơi đi.",
@@ -10844,7 +10848,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Quy tắc DAP & DPU (Slide tr. 76, 79–80)",
-    "title": "Câu 423: DAP & DPU (so sánh với DAT 2010):\nPhân biệt khái niệm \"Terminal\" trong DAT 2010 và địa điểm đến bất kỳ trong DPU 2020.\nTrong DAP và DPU, nếu người mua không hoàn thành thủ tục thông quan nhập khẩu khiến hàng bị lưu giữ tại cảng/cửa khẩu đến thì ai chịu rủi ro và chi phí phát sinh? Nếu hàng hóa được vận chuyển tiếp từ điểm giao hàng DPU thì ai chịu chi phí?",
+    "title": "DAP & DPU (so sánh với DAT 2010):\nPhân biệt khái niệm \"Terminal\" trong DAT 2010 và địa điểm đến bất kỳ trong DPU 2020.\nTrong DAP và DPU, nếu người mua không hoàn thành thủ tục thông quan nhập khẩu khiến hàng bị lưu giữ tại cảng/cửa khẩu đến thì ai chịu rủi ro và chi phí phát sinh? Nếu hàng hóa được vận chuyển tiếp từ điểm giao hàng DPU thì ai chịu chi phí?",
     "content": "**DAP & DPU (so sánh với DAT 2010):**\n* Phân biệt khái niệm *\"Terminal\"* trong DAT 2010 và địa điểm đến bất kỳ trong DPU 2020.\n* Trong DAP và DPU, nếu người mua không hoàn thành thủ tục thông quan nhập khẩu khiến hàng bị lưu giữ tại cảng/cửa khẩu đến thì ai chịu rủi ro và chi phí phát sinh? Nếu hàng hóa được vận chuyển tiếp từ điểm giao hàng DPU thì ai chịu chi phí?",
     "legalGround": "Incoterms® 2020 — Quy tắc DAP & DPU (Slide tr. 76, 79–80)",
     "explanation": "Cần nêu thật cụ thể địa điểm dỡ hàng và đảm bảo nơi đó có đủ thiết bị dỡ hàng khi chọn DPU.",
@@ -10868,7 +10872,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 — Quy tắc DDP (A2/A7/B9) — Slide tr. 82",
-    "title": "Câu 424: DDP (Delivered Duty Paid): Phân tích nghĩa vụ thông quan nhập khẩu và rủi ro dỡ hàng tại điểm đến trong điều kiện DDP.",
+    "title": "DDP (Delivered Duty Paid): Phân tích nghĩa vụ thông quan nhập khẩu và rủi ro dỡ hàng tại điểm đến trong điều kiện DDP.",
     "content": "**DDP (Delivered Duty Paid):** Phân tích nghĩa vụ thông quan nhập khẩu và rủi ro dỡ hàng tại điểm đến trong điều kiện DDP.",
     "legalGround": "Incoterms® 2020 — Quy tắc DDP (A2/A7/B9) — Slide tr. 82",
     "explanation": "Cảnh báo rủi ro pháp lý khi doanh nghiệp nước ngoài đứng tên thông quan nhập khẩu ở quốc gia có rào cản hành chính cao.",
@@ -10892,7 +10896,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Thực tiễn ngoại thương Việt Nam — Phân tích \"Xuất FOB, Nhập CIF\" (Slide tr. 89)",
-    "title": "Câu 425: Tranh chấp thực tế khi \"Xuất FOB, Nhập CIF\": Phân tích các rủi ro và tranh chấp thường gặp khi doanh nghiệp Việt Nam xuất khẩu theo FOB (tàu không vào được cảng, chậm cấp B/L do người NK chưa trả cước, phạt xếp chậm, tàu già) và nhập khẩu theo CIF (tàu không vào được cảng, chi phí dỡ hàng bất hợp lý, bảo hiểm tối thiểu).",
+    "title": "Tranh chấp thực tế khi \"Xuất FOB, Nhập CIF\": Phân tích các rủi ro và tranh chấp thường gặp khi doanh nghiệp Việt Nam xuất khẩu theo FOB (tàu không vào được cảng, chậm cấp B/L do người NK chưa trả cước, phạt xếp chậm, tàu già) và nhập khẩu theo CIF (tàu không vào được cảng, chi phí dỡ hàng bất hợp lý, bảo hiểm tối thiểu).",
     "content": "**Tranh chấp thực tế khi \"Xuất FOB, Nhập CIF\":** Phân tích các rủi ro và tranh chấp thường gặp khi doanh nghiệp Việt Nam xuất khẩu theo FOB (tàu không vào được cảng, chậm cấp B/L do người NK chưa trả cước, phạt xếp chậm, tàu già) và nhập khẩu theo CIF (tàu không vào được cảng, chi phí dỡ hàng bất hợp lý, bảo hiểm tối thiểu).",
     "legalGround": "Thực tiễn ngoại thương Việt Nam — Phân tích \"Xuất FOB, Nhập CIF\" (Slide tr. 89)",
     "explanation": "Khuyến nghị doanh nghiệp nâng cao năng lực logistics để chuyển dần sang Xuất CIF/CIP và Nhập FOB/FCA khi có lợi thế đàm phán.",
@@ -10916,7 +10920,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 2)",
     "type": "essay",
     "lawReference": "Điều 3 UCP 600 (ICC) & Điều 33 CISG 1980 (Slide tr. 104, 108)",
-    "title": "Câu 426: Điều khoản giao hàng (Delivery) theo UCP 600 Điều 3: Điều khoản giao hàng có tính bắt buộc không? Cụm từ \"vào ngày hoặc vào khoảng ngày\" (on or about) được giải thích như thế nào theo Điều 3 UCP 600 (khoảng thời gian ±5 ngày lịch tính cả ngày đầu và ngày cuối)?",
+    "title": "Điều khoản giao hàng (Delivery) theo UCP 600 Điều 3: Điều khoản giao hàng có tính bắt buộc không? Cụm từ \"vào ngày hoặc vào khoảng ngày\" (on or about) được giải thích như thế nào theo Điều 3 UCP 600 (khoảng thời gian ±5 ngày lịch tính cả ngày đầu và ngày cuối)?",
     "content": "**Điều khoản giao hàng (Delivery) theo UCP 600 Điều 3:** Điều khoản giao hàng có tính bắt buộc không? Cụm từ *\"vào ngày hoặc vào khoảng ngày\"* (*on or about*) được giải thích như thế nào theo Điều 3 UCP 600 (khoảng thời gian ±5 ngày lịch tính cả ngày đầu và ngày cuối)?",
     "legalGround": "Điều 3 UCP 600 (ICC) & Điều 33 CISG 1980 (Slide tr. 104, 108)",
     "explanation": "Tránh dùng các cụm từ mơ hồ như \"immediately\", \"as soon as possible\" vì UCP 600 Điều 3 quy định ngân hàng sẽ bỏ qua chúng.",
@@ -10933,6 +10937,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
       "Slide bài giảng CH2 — Câu 11"
     ]
   },
+  ...GDTMQT_REVIEW_CH2_QUESTIONS,
   {
     "id": "q-gdtmqt-466",
     "chapterId": "ch3",
@@ -10940,7 +10945,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Luật Thương mại Việt Nam 2005 & Bộ luật Dân sự 2015",
-    "title": "Câu 427: Theo luật pháp Việt Nam, hợp đồng mua bán hàng hóa quốc tế bị vô hiệu nếu:",
+    "title": "Theo luật pháp Việt Nam, hợp đồng mua bán hàng hóa quốc tế bị vô hiệu nếu:",
     "content": "Theo luật pháp Việt Nam, hợp đồng mua bán hàng hóa quốc tế bị vô hiệu nếu:",
     "options": [
       "Được ký kết mà không có điều khoản về giá.",
@@ -10966,7 +10971,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 117 Bộ luật Dân sự 2015 & Giáo trình GDTMQT",
-    "title": "Câu 428: Điều kiện hiệu lực của hợp đồng mua bán hàng hóa quốc tế:",
+    "title": "Điều kiện hiệu lực của hợp đồng mua bán hàng hóa quốc tế:",
     "content": "Điều kiện hiệu lực của hợp đồng mua bán hàng hóa quốc tế:",
     "options": [
       "Chủ thể hợp đồng có đủ tư cách pháp lý để ký kết hợp đồng",
@@ -10992,7 +10997,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Luật Thương mại Việt Nam 2005",
-    "title": "Câu 429: Theo Luật Thương mại Việt Nam 2005, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
+    "title": "Theo Luật Thương mại Việt Nam 2005, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
     "content": "Theo Luật Thương mại Việt Nam 2005, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
     "options": [
       "6",
@@ -11018,7 +11023,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "true_false",
     "lawReference": "Điều 168 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 430: Luật Thương mại Việt Nam 2005 quy định hợp đồng đại lý phải bằng văn bản hoặc có hình thức tương đương văn bản.",
+    "title": "Luật Thương mại Việt Nam 2005 quy định hợp đồng đại lý phải bằng văn bản hoặc có hình thức tương đương văn bản.",
     "content": "Luật Thương mại Việt Nam 2005 quy định hợp đồng đại lý phải bằng văn bản hoặc có hình thức tương đương văn bản.",
     "correctBool": true,
     "legalGround": "Điều 168 Luật Thương mại Việt Nam 2005",
@@ -11037,7 +11042,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 50 Luật Thương mại Việt Nam 1997",
-    "title": "Câu 431: Theo Luật Thương mại Việt Nam 1997, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
+    "title": "Theo Luật Thương mại Việt Nam 1997, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
     "content": "Theo Luật Thương mại Việt Nam 1997, HĐMBHHQT phải có bao nhiêu điều khoản cơ bản?",
     "options": [
       "6",
@@ -11063,7 +11068,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 168 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 432: Hình thức của hợp đồng đại lý theo Luật Thương mại Việt Nam 2005?",
+    "title": "Hình thức của hợp đồng đại lý theo Luật Thương mại Việt Nam 2005?",
     "content": "Hình thức của hợp đồng đại lý theo Luật Thương mại Việt Nam 2005?",
     "options": [
       "Văn bản và tương đương văn bản",
@@ -11087,7 +11092,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 50 Luật Thương mại Việt Nam 1997",
-    "title": "Câu 433: Theo Luật Thương mại Việt Nam 1997, HĐMBHH với thương nhân nước ngoài phải có:",
+    "title": "Theo Luật Thương mại Việt Nam 1997, HĐMBHH với thương nhân nước ngoài phải có:",
     "content": "Theo Luật Thương mại Việt Nam 1997, HĐMBHH với thương nhân nước ngoài phải có:",
     "options": [
       "6 điều khoản cơ bản",
@@ -11112,7 +11117,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "true_false",
     "lawReference": "Công ước Viên 1980 (CISG) — Hiệu lực tại Việt Nam từ 01/01/2017",
-    "title": "Câu 434: Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không điều chỉnh các HĐMBQT mà Việt Nam ký kết trừ khi được dẫn chiếu cụ thể trong Hợp đồng.",
+    "title": "Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không điều chỉnh các HĐMBQT mà Việt Nam ký kết trừ khi được dẫn chiếu cụ thể trong Hợp đồng.",
     "content": "Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không điều chỉnh các HĐMBQT mà Việt Nam ký kết trừ khi được dẫn chiếu cụ thể trong Hợp đồng.",
     "correctBool": false,
     "legalGround": "Công ước Viên 1980 (CISG) — Hiệu lực tại Việt Nam từ 01/01/2017",
@@ -11131,7 +11136,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "true_false",
     "lawReference": "Công ước Viên 1980 (CISG) — Hiệu lực tại Việt Nam từ 01/01/2017",
-    "title": "Câu 435: Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không đương nhiên điều chỉnh các HĐMBHHQT mà Việt Nam ký kết.",
+    "title": "Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không đương nhiên điều chỉnh các HĐMBHHQT mà Việt Nam ký kết.",
     "content": "Việt Nam chưa tham gia Công ước Viên, cho nên Công ước này không đương nhiên điều chỉnh các HĐMBHHQT mà Việt Nam ký kết.",
     "correctBool": false,
     "legalGround": "Công ước Viên 1980 (CISG) — Hiệu lực tại Việt Nam từ 01/01/2017",
@@ -11150,7 +11155,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 1 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 436: Theo CISG, “tính quốc tế” của HĐTMQT được xác định khi:",
+    "title": "Theo CISG, “tính quốc tế” của HĐTMQT được xác định khi:",
     "content": "Theo CISG, “tính quốc tế” của HĐTMQT được xác định khi:",
     "options": [
       "Người đại diện của các bên trong hợp đồng có quốc tịch ở các quốc gia khác nhau",
@@ -11176,7 +11181,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 1 & Điều 6 Công ước Viên 1980 (CISG)",
-    "title": "Câu 437: CISG có hiệu lực bắt buộc khi nào (trong quan hệ mua bán hàng hóa có một bên là thương nhân Việt Nam tham gia)?",
+    "title": "CISG có hiệu lực bắt buộc khi nào (trong quan hệ mua bán hàng hóa có một bên là thương nhân Việt Nam tham gia)?",
     "content": "CISG có hiệu lực bắt buộc khi nào (trong quan hệ mua bán hàng hóa có một bên là thương nhân Việt Nam tham gia)?",
     "options": [
       "Trong mọi trường hợp",
@@ -11202,7 +11207,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 2 Công ước Viên 1980 (CISG)",
-    "title": "Câu 438: Trong Công ước Viên về mua bán hàng hóa 1980 (CISG 1980), khái niệm về hàng hóa không được áp dụng cho những loại hàng nào dưới đây?",
+    "title": "Trong Công ước Viên về mua bán hàng hóa 1980 (CISG 1980), khái niệm về hàng hóa không được áp dụng cho những loại hàng nào dưới đây?",
     "content": "Trong Công ước Viên về mua bán hàng hóa 1980 (CISG 1980), khái niệm về hàng hóa không được áp dụng cho những loại hàng nào dưới đây?",
     "options": [
       "Hàng bán đấu giá",
@@ -11228,7 +11233,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 1 Khoản 1 & 3 Công ước Viên 1980 (CISG)",
-    "title": "Câu 439: Công ước Viên 1980 áp dụng cho các bên trong hoạt động thương mại:",
+    "title": "Công ước Viên 1980 áp dụng cho các bên trong hoạt động thương mại:",
     "content": "Công ước Viên 1980 áp dụng cho các bên trong hoạt động thương mại:",
     "options": [
       "Có trụ sở thương mại ở các quốc gia khác nhau",
@@ -11254,7 +11259,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Khoản 2 Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 440: Theo Luật Thương mại Việt Nam 2005, hợp đồng được thể hiện trên cơ sở:",
+    "title": "Theo Luật Thương mại Việt Nam 2005, hợp đồng được thể hiện trên cơ sở:",
     "content": "Theo Luật Thương mại Việt Nam 2005, hợp đồng được thể hiện trên cơ sở:",
     "options": [
       "Văn bản",
@@ -11280,7 +11285,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 13 Công ước Viên 1980 (CISG)",
-    "title": "Câu 441: Theo Công ước Viên 1980, hình thức có giá trị tương đương văn bản bao gồm:",
+    "title": "Theo Công ước Viên 1980, hình thức có giá trị tương đương văn bản bao gồm:",
     "content": "Theo Công ước Viên 1980, hình thức có giá trị tương đương văn bản bao gồm:",
     "options": [
       "Điện báo",
@@ -11306,7 +11311,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Khoản 1 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 442: Theo Luật Thương mại Việt Nam 2005, mua bán hàng hóa quốc tế được thực hiện dưới các hình thức:",
+    "title": "Theo Luật Thương mại Việt Nam 2005, mua bán hàng hóa quốc tế được thực hiện dưới các hình thức:",
     "content": "Theo Luật Thương mại Việt Nam 2005, mua bán hàng hóa quốc tế được thực hiện dưới các hình thức:",
     "options": [
       "XK và NK",
@@ -11332,7 +11337,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 117 BLDS 2015 & Giáo trình GDTMQT",
-    "title": "Câu 443: Điều kiện hiệu lực của hợp đồng mua bán quốc tế gồm:",
+    "title": "Điều kiện hiệu lực của hợp đồng mua bán quốc tế gồm:",
     "content": "Điều kiện hiệu lực của hợp đồng mua bán quốc tế gồm:",
     "options": [
       "Chủ thể hợp pháp",
@@ -11358,7 +11363,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặc điểm Tập quán Thương mại Quốc tế",
-    "title": "Câu 444: Đâu không phải là đặc điểm của Tập quán thương mại quốc tế?",
+    "title": "Đâu không phải là đặc điểm của Tập quán thương mại quốc tế?",
     "content": "Đâu không phải là đặc điểm của Tập quán thương mại quốc tế?",
     "options": [
       "Là những thói quen thương mại được công nhận rộng rãi",
@@ -11384,7 +11389,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Điều 117 Bộ luật Dân sự 2015 & Luật Thương mại 2005",
-    "title": "Câu 445: Một hợp đồng mua bán hàng hóa quốc tế có hiệu lực thực hiện thì phải thỏa mãn các điều kiện sau:",
+    "title": "Một hợp đồng mua bán hàng hóa quốc tế có hiệu lực thực hiện thì phải thỏa mãn các điều kiện sau:",
     "content": "Một hợp đồng mua bán hàng hóa quốc tế có hiệu lực thực hiện thì phải thỏa mãn các điều kiện sau:",
     "options": [
       "Chủ thể, nội dung, hình thức, đối tượng hợp pháp và hợp đồng được giao kết trên cơ sở ý chí tự nguyện.",
@@ -11410,7 +11415,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Khái quát, Nguồn luật điều chỉnh (CISG 1980, LTM 2005, BLDS 2015) & Hiệu lực hợp đồng",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đặc điểm Kinh doanh tái xuất",
-    "title": "Câu 446: Đặc điểm nào sau đây không phải là đặc điểm của giao dịch tái xuất:",
+    "title": "Đặc điểm nào sau đây không phải là đặc điểm của giao dịch tái xuất:",
     "content": "Đặc điểm nào sau đây không phải là đặc điểm của giao dịch tái xuất:",
     "options": [
       "Thường có ba bên tham gia vào quá trình giao dịch",
@@ -11436,7 +11441,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Điều khoản Số lượng/Trọng lượng",
-    "title": "Câu 447: Cách quy định về trọng lượng đối với hàng hóa hút ẩm:",
+    "title": "Cách quy định về trọng lượng đối với hàng hóa hút ẩm:",
     "content": "Cách quy định về trọng lượng đối với hàng hóa hút ẩm:",
     "options": [
       "Trọng lượng thương mại",
@@ -11462,7 +11467,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Phẩm chất tốt bình quân (GMQ — Good Merchantable Quality)",
-    "title": "Câu 448: Điều nào sau đây SAI về chỉ tiêu GMQ:",
+    "title": "Điều nào sau đây SAI về chỉ tiêu GMQ:",
     "content": "Điều nào sau đây SAI về chỉ tiêu GMQ:",
     "options": [
       "Seller phải giao hàng có chất lượng mà bất kỳ buyer nào xem hàng đều chấp nhận",
@@ -11488,7 +11493,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Cấu trúc Hợp đồng Mua bán Hàng hóa Quốc tế",
-    "title": "Câu 449: Những nội dung nào sau đây có thể được trình bày trong phần cuối của hợp đồng:",
+    "title": "Những nội dung nào sau đây có thể được trình bày trong phần cuối của hợp đồng:",
     "content": "Những nội dung nào sau đây có thể được trình bày trong phần cuối của hợp đồng:",
     "options": [
       "Địa điểm và ngày tháng ký hợp đồng",
@@ -11514,7 +11519,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Công thức Khối lượng Thương mại (Commercial Weight)",
-    "title": "Câu 450: Hợp đồng mua bán 120 MT bông, độ ẩm quy định trong hợp đồng là 10%. Tại thời điểm giao hàng, độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
+    "title": "Hợp đồng mua bán 120 MT bông, độ ẩm quy định trong hợp đồng là 10%. Tại thời điểm giao hàng, độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
     "content": "Hợp đồng mua bán 120 MT bông, độ ẩm quy định trong hợp đồng là 10%. Tại thời điểm giao hàng, độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
     "options": [
       "120 MT",
@@ -11539,7 +11544,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Quy định số lượng cho nông sản hút ẩm",
-    "title": "Câu 451: Đối với hàng hóa là cà phê thì thường sử dụng phương pháp quy định số lượng gì?",
+    "title": "Đối với hàng hóa là cà phê thì thường sử dụng phương pháp quy định số lượng gì?",
     "content": "Đối với hàng hóa là cà phê thì thường sử dụng phương pháp quy định số lượng gì?",
     "options": [
       "Phỏng chừng",
@@ -11565,7 +11570,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Đơn vị tính trong Điều khoản Số lượng",
-    "title": "Câu 452: Hàng hóa là máy tính xách tay, điều khoản số lượng quy định \"Quantity: 500 pcs\". Quy định như vậy có hợp lý không? (PCS = pieces / cái)",
+    "title": "Hàng hóa là máy tính xách tay, điều khoản số lượng quy định \"Quantity: 500 pcs\". Quy định như vậy có hợp lý không? (PCS = pieces / cái)",
     "content": "Hàng hóa là máy tính xách tay, điều khoản số lượng quy định \"Quantity: 500 pcs\". Quy định như vậy có hợp lý không? (PCS = pieces / cái)",
     "options": [
       "Có",
@@ -11589,7 +11594,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Điều 30(a) UCP 600 — Dung sai từ ngữ \"About / Approximately\"",
-    "title": "Câu 453: Hợp đồng mua bán gỗ quy định số lượng \"Quantity: approximately 2000 MTS\". Vậy khối lượng gỗ giao nhận là:",
+    "title": "Hợp đồng mua bán gỗ quy định số lượng \"Quantity: approximately 2000 MTS\". Vậy khối lượng gỗ giao nhận là:",
     "content": "Hợp đồng mua bán gỗ quy định số lượng \"Quantity: approximately 2000 MTS\". Vậy khối lượng gỗ giao nhận là:",
     "options": [
       "2.000 MTS",
@@ -11615,7 +11620,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Công thức Khối lượng Thương mại (Commercial Weight)",
-    "title": "Câu 454: Hợp đồng mua bán lông cừu quy định 100 MTS độ ẩm 5%. Tại thời điểm giao hàng độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
+    "title": "Hợp đồng mua bán lông cừu quy định 100 MTS độ ẩm 5%. Tại thời điểm giao hàng độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
     "content": "Hợp đồng mua bán lông cừu quy định 100 MTS độ ẩm 5%. Tại thời điểm giao hàng độ ẩm hàng hóa thực tế là 15%. Hỏi người bán giao bao nhiêu tấn hàng để hoàn thành nghĩa vụ theo hợp đồng?",
     "options": [
       "91,3 MTS",
@@ -11641,7 +11646,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Khối lượng Thương mại kết hợp Dung sai",
-    "title": "Câu 455: Hợp đồng quy định khối lượng 21.000 MT, dung sai 3%, xác định tại độ ẩm 10%; ở cảng đến, độ ẩm của hàng hóa được xác định là 15%, người bán giao tối thiểu bao nhiêu thì coi là đủ?",
+    "title": "Hợp đồng quy định khối lượng 21.000 MT, dung sai 3%, xác định tại độ ẩm 10%; ở cảng đến, độ ẩm của hàng hóa được xác định là 15%, người bán giao tối thiểu bao nhiêu thì coi là đủ?",
     "content": "Hợp đồng quy định khối lượng 21.000 MT, dung sai 3%, xác định tại độ ẩm 10%; ở cảng đến, độ ẩm của hàng hóa được xác định là 15%, người bán giao tối thiểu bao nhiêu thì coi là đủ?",
     "clozeTemplate": "Hợp đồng quy định 21.000 MT (± 3%) tại độ ẩm tiêu chuẩn 10%. Ở cảng đến độ ẩm thực tế là 15%. Người bán giao tối thiểu {{1}} MT thì coi là đủ.",
     "clozeBlanks": [
@@ -11674,7 +11679,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Giá trượt (Sliding Scale Price — UN/ECE)",
-    "title": "Câu 456: Xác định mức giá trượt một con tàu; biết giá cơ sở là 1,5 triệu USD. Chi phí cố định chiếm 1/3 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, giá nhân công tăng 5%, giá nguyên vật liệu giảm 3%.",
+    "title": "Xác định mức giá trượt một con tàu; biết giá cơ sở là 1,5 triệu USD. Chi phí cố định chiếm 1/3 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, giá nhân công tăng 5%, giá nguyên vật liệu giảm 3%.",
     "content": "Xác định mức giá trượt một con tàu; biết giá cơ sở là 1,5 triệu USD. Chi phí cố định chiếm 1/3 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, giá nhân công tăng 5%, giá nguyên vật liệu giảm 3%.",
     "clozeTemplate": "Mức giá trượt của con tàu tại thời điểm chốt giá là {{1}} triệu USD.",
     "clozeBlanks": [
@@ -11706,7 +11711,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Khối lượng Thương mại kết hợp Dung sai",
-    "title": "Câu 457: Hợp đồng quy định khối lượng 1.000 MT, dung sai 5%, độ ẩm tiêu chuẩn 10%; ở cảng đến, độ ẩm thực tế của hàng là 15%, hãy xác định trọng lượng hàng ở nơi đến nếu người bán giao tối đa?",
+    "title": "Hợp đồng quy định khối lượng 1.000 MT, dung sai 5%, độ ẩm tiêu chuẩn 10%; ở cảng đến, độ ẩm thực tế của hàng là 15%, hãy xác định trọng lượng hàng ở nơi đến nếu người bán giao tối đa?",
     "content": "Hợp đồng quy định khối lượng 1.000 MT, dung sai 5%, độ ẩm tiêu chuẩn 10%; ở cảng đến, độ ẩm thực tế của hàng là 15%, hãy xác định trọng lượng hàng ở nơi đến nếu người bán giao tối đa?",
     "clozeTemplate": "Trọng lượng hàng thực tế ở nơi đến (độ ẩm 15%) nếu người bán giao tối đa là {{1}} MT.",
     "clozeBlanks": [
@@ -11739,7 +11744,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Giá trượt (Sliding Scale Price)",
-    "title": "Câu 458: Xác định mức giá trượt một dây chuyền thiết bị biết giá cơ sở là 1,7 triệu USD. Chi phí cố định chiếm 1/2 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 10%, nguyên vật liệu giảm 15%.",
+    "title": "Xác định mức giá trượt một dây chuyền thiết bị biết giá cơ sở là 1,7 triệu USD. Chi phí cố định chiếm 1/2 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 10%, nguyên vật liệu giảm 15%.",
     "content": "Xác định mức giá trượt một dây chuyền thiết bị biết giá cơ sở là 1,7 triệu USD. Chi phí cố định chiếm 1/2 tổng giá thành; chi phí nhân công chiếm 20%, còn lại là chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 10%, nguyên vật liệu giảm 15%.",
     "clozeTemplate": "Mức giá trượt của dây chuyền thiết bị tại thời điểm chốt giá là {{1}} triệu USD.",
     "clozeBlanks": [
@@ -11771,7 +11776,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Khối lượng Thương mại kết hợp Dung sai",
-    "title": "Câu 459: Tại cảng đến hàng hóa có độ ẩm 10%. Người bán giao tối thiểu bao nhiêu là đủ nếu hợp đồng quy định khối lượng là 15.000 MT ± 5%, xác định tại độ ẩm tiêu chuẩn 7,5%?",
+    "title": "Tại cảng đến hàng hóa có độ ẩm 10%. Người bán giao tối thiểu bao nhiêu là đủ nếu hợp đồng quy định khối lượng là 15.000 MT ± 5%, xác định tại độ ẩm tiêu chuẩn 7,5%?",
     "content": "Tại cảng đến hàng hóa có độ ẩm 10%. Người bán giao tối thiểu bao nhiêu là đủ nếu hợp đồng quy định khối lượng là 15.000 MT ± 5%, xác định tại độ ẩm tiêu chuẩn 7,5%?",
     "clozeTemplate": "Người bán cần giao tối thiểu {{1}} MT tại độ ẩm thực tế 10% để đạt hợp đồng 15.000 MT ± 5% (độ ẩm chuẩn 7,5%).",
     "clozeBlanks": [
@@ -11803,7 +11808,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Giá trượt (Sliding Scale Price)",
-    "title": "Câu 460: Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 40%, chi phí nhân công có tỷ trọng bằng 1/2 chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 15%, chi phí nguyên vật liệu giảm 5%.",
+    "title": "Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 40%, chi phí nhân công có tỷ trọng bằng 1/2 chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 15%, chi phí nguyên vật liệu giảm 5%.",
     "content": "Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 40%, chi phí nhân công có tỷ trọng bằng 1/2 chi phí nguyên vật liệu. Tại thời điểm chốt giá, chi phí nhân công tăng 15%, chi phí nguyên vật liệu giảm 5%.",
     "clozeTemplate": "Mức giá tại thời điểm chốt giá là {{1}} USD.",
     "clozeBlanks": [
@@ -11834,7 +11839,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Công thức Khối lượng Thương mại (Commercial Weight)",
-    "title": "Câu 461: Hàng hóa tại cảng đến có độ ẩm 10%, khối lượng 9.500 MT. Người bán giao hàng như vậy đã đủ chưa nếu hợp đồng quy định khối lượng là 10.000 MT ± 5% xác định tại độ ẩm tiêu chuẩn 5%?",
+    "title": "Hàng hóa tại cảng đến có độ ẩm 10%, khối lượng 9.500 MT. Người bán giao hàng như vậy đã đủ chưa nếu hợp đồng quy định khối lượng là 10.000 MT ± 5% xác định tại độ ẩm tiêu chuẩn 5%?",
     "content": "Hàng hóa tại cảng đến có độ ẩm 10%, khối lượng 9.500 MT. Người bán giao hàng như vậy đã đủ chưa nếu hợp đồng quy định khối lượng là 10.000 MT ± 5% xác định tại độ ẩm tiêu chuẩn 5%?",
     "options": [
       "Đủ",
@@ -11859,7 +11864,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "cloze",
     "lawReference": "Công thức Giá trượt (Sliding Scale Price)",
-    "title": "Câu 462: Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 50%, chi phí nhân công và chi phí nguyên vật liệu có tỷ trọng bằng nhau. Tại thời điểm chốt giá, chi phí nhân công tăng 5%, chi phí nguyên vật liệu giảm 25%.",
+    "title": "Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 50%, chi phí nhân công và chi phí nguyên vật liệu có tỷ trọng bằng nhau. Tại thời điểm chốt giá, chi phí nhân công tăng 5%, chi phí nguyên vật liệu giảm 25%.",
     "content": "Xác định mức giá tại thời điểm chốt giá, biết giá cơ sở là 75.000 USD, chi phí cố định chiếm 50%, chi phí nhân công và chi phí nguyên vật liệu có tỷ trọng bằng nhau. Tại thời điểm chốt giá, chi phí nhân công tăng 5%, chi phí nguyên vật liệu giảm 25%.",
     "clozeTemplate": "Mức giá tại thời điểm chốt giá là {{1}} USD.",
     "clozeBlanks": [
@@ -11890,7 +11895,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Chứng thư Giám định Chất lượng (Quality Inspection Certificate)",
-    "title": "Câu 463: Nhận định nào sau đây là ĐÚNG về giấy chứng nhận kiểm định chất lượng (quality inspection certificate)?",
+    "title": "Nhận định nào sau đây là ĐÚNG về giấy chứng nhận kiểm định chất lượng (quality inspection certificate)?",
     "content": "Nhận định nào sau đây là ĐÚNG về giấy chứng nhận kiểm định chất lượng (quality inspection certificate)?",
     "options": [
       "Giấy chứng nhận kiểm định được dùng để bảo đảm chất lượng hàng hóa đạt các tiêu chuẩn được chấp nhận trên toàn cầu",
@@ -11916,7 +11921,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Phân loại Giá trong HĐMBHHQT — Giá linh hoạt (Flexible Price)",
-    "title": "Câu 464: Điều khoản giá trong hợp đồng mua bán quy định:\n\"Đơn giá: 600 USD/tấn. Tổng giá trị: 600 USD/tấn × 500 tấn = 300.000 USD. Tại thời điểm giao hàng, nếu giá cà phê trên thị trường London chênh lệch 5% so với mức giá này thì giá thị trường sẽ được áp dụng.\"\nNhận định nào sau đây là ĐÚNG?",
+    "title": "Điều khoản giá trong hợp đồng mua bán quy định:\n\"Đơn giá: 600 USD/tấn. Tổng giá trị: 600 USD/tấn × 500 tấn = 300.000 USD. Tại thời điểm giao hàng, nếu giá cà phê trên thị trường London chênh lệch 5% so với mức giá này thì giá thị trường sẽ được áp dụng.\"\nNhận định nào sau đây là ĐÚNG?",
     "content": "Điều khoản giá trong hợp đồng mua bán quy định:\n\"Đơn giá: 600 USD/tấn. Tổng giá trị: 600 USD/tấn × 500 tấn = 300.000 USD. Tại thời điểm giao hàng, nếu giá cà phê trên thị trường London chênh lệch 5% so với mức giá này thì giá thị trường sẽ được áp dụng.\"\nNhận định nào sau đây là ĐÚNG?",
     "options": [
       "Giá nêu trên là giá cố định",
@@ -11942,7 +11947,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Nguồn luật điều chỉnh Hợp đồng Mua bán Hàng hóa Quốc tế",
-    "title": "Câu 465: HĐ mua bán hàng hóa quốc tế có thể chịu sự điều chỉnh của các nguồn luật:",
+    "title": "HĐ mua bán hàng hóa quốc tế có thể chịu sự điều chỉnh của các nguồn luật:",
     "content": "HĐ mua bán hàng hóa quốc tế có thể chịu sự điều chỉnh của các nguồn luật:",
     "options": [
       "Điều ước quốc tế về thương mại",
@@ -11968,7 +11973,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Điều kiện hiệu lực về nội dung của HĐMBHHQT",
-    "title": "Câu 466: Nội dung của HĐMBHHQT phải hợp pháp có nghĩa là HĐ phải có đủ:",
+    "title": "Nội dung của HĐMBHHQT phải hợp pháp có nghĩa là HĐ phải có đủ:",
     "content": "Nội dung của HĐMBHHQT phải hợp pháp có nghĩa là HĐ phải có đủ:",
     "options": [
       "Điều khoản thông thường",
@@ -11994,7 +11999,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Cơ sở pháp lý của Hợp đồng Thương mại Quốc tế",
-    "title": "Câu 467: Cơ sở pháp lý của Hợp đồng TMQT bao gồm:",
+    "title": "Cơ sở pháp lý của Hợp đồng TMQT bao gồm:",
     "content": "Cơ sở pháp lý của Hợp đồng TMQT bao gồm:",
     "options": [
       "Điều ước quốc tế",
@@ -12020,7 +12025,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Phạm vi Thương mại Quốc tế (Hàng hóa, Dịch vụ, Sở hữu trí tuệ)",
-    "title": "Câu 468: Hoạt động nào không phải là TMQT:",
+    "title": "Hoạt động nào không phải là TMQT:",
     "content": "Hoạt động nào không phải là TMQT:",
     "options": [
       "Việt Nam XK giày dép sang Myanmar",
@@ -12046,7 +12051,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ Chứng từ Vận tải Quốc tế",
-    "title": "Câu 469: B/L là viết tắt của từ nào sau đây?",
+    "title": "B/L là viết tắt của từ nào sau đây?",
     "content": "B/L là viết tắt của từ nào sau đây?",
     "options": [
       "Bill of loading",
@@ -12072,7 +12077,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Giáo trình GDTMQT — Xác định phẩm chất dựa vào hàng mẫu (By Sample)",
-    "title": "Câu 470: Phương pháp quy định phẩm chất dựa vào mẫu thích hợp cho các loại hàng hóa:",
+    "title": "Phương pháp quy định phẩm chất dựa vào mẫu thích hợp cho các loại hàng hóa:",
     "content": "Phương pháp quy định phẩm chất dựa vào mẫu thích hợp cho các loại hàng hóa:",
     "options": [
       "Khó tiêu chuẩn hóa",
@@ -12098,7 +12103,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Kỹ thuật soạn thảo Điều khoản Tên hàng & Phẩm chất",
-    "title": "Câu 471: Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.1): Cách ghi điều khoản Tên hàng nào sau đây đúng và đầy đủ nhất?",
+    "title": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.1): Cách ghi điều khoản Tên hàng nào sau đây đúng và đầy đủ nhất?",
     "content": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.1): Cách ghi điều khoản Tên hàng nào sau đây đúng và đầy đủ nhất?",
     "options": [
       "Tên hàng: Gạo từ Thái Bình",
@@ -12124,7 +12129,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Kỹ thuật soạn thảo Điều khoản Số lượng trên cương vị Nhà XK",
-    "title": "Câu 472: Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.2): Cách quy định điều khoản Số lượng nào đúng và có lợi cho nhà xuất khẩu?",
+    "title": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.2): Cách quy định điều khoản Số lượng nào đúng và có lợi cho nhà xuất khẩu?",
     "content": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.2): Cách quy định điều khoản Số lượng nào đúng và có lợi cho nhà xuất khẩu?",
     "options": [
       "Số lượng: 1.500 MT, hơn kém 10% theo quyền lựa chọn của người bán",
@@ -12150,7 +12155,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Kỹ thuật soạn thảo Điều khoản Giá cả (CFR + Cảng đến)",
-    "title": "Câu 473: Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.3): Cách ghi điều khoản Đơn giá nào đúng?",
+    "title": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.3): Cách ghi điều khoản Đơn giá nào đúng?",
     "content": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.3): Cách ghi điều khoản Đơn giá nào đúng?",
     "options": [
       "Đơn giá: 1.250 USD/MT, CFR Cảng Sài Gòn",
@@ -12176,7 +12181,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Kỹ thuật soạn thảo Điều khoản Thời hạn giao hàng (UCP 600 Điều 3)",
-    "title": "Câu 474: Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.4): Cách ghi điều khoản Giao hàng nào đúng?",
+    "title": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.4): Cách ghi điều khoản Giao hàng nào đúng?",
     "content": "Trên cương vị nhà xuất khẩu tại Việt Nam, hãy nhận xét các điều khoản sau trích từ hợp đồng xuất khẩu gạo (nhà xuất khẩu tại TP.HCM, nhà nhập khẩu tại Mỹ; xuất khẩu bằng đường biển qua cảng Sài Gòn, cảng đến là cảng Boston, Mỹ):\nTên hàng: Rice | Số lượng: 1.500 MT more or less 10% at the seller's option | Đơn giá: USD 1250/T, CFR Saigon port | Giao hàng: Immediately\n\nYêu cầu (19.4): Cách ghi điều khoản Giao hàng nào đúng?",
     "options": [
       "Giao hàng: Ngay lập tức",
@@ -12202,7 +12207,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Chứng từ hàng hóa — C/Q và C/W",
-    "title": "Câu 475: Giấy chứng nhận chất lượng, trọng lượng, khối lượng hàng hóa xuất khẩu được cấp bởi:",
+    "title": "Giấy chứng nhận chất lượng, trọng lượng, khối lượng hàng hóa xuất khẩu được cấp bởi:",
     "content": "Giấy chứng nhận chất lượng, trọng lượng, khối lượng hàng hóa xuất khẩu được cấp bởi:",
     "options": [
       "Cơ quan hải quan nước xuất khẩu",
@@ -12228,7 +12233,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Phẩm chất — Xác định theo Tiêu chuẩn",
-    "title": "Câu 476: Doanh nghiệp xuất khẩu cà phê nhân có ghi chất lượng như sau: TCVN 4193:2018, được hiểu là chất lượng cà phê nhân xuất khẩu được xác định dựa vào:",
+    "title": "Doanh nghiệp xuất khẩu cà phê nhân có ghi chất lượng như sau: TCVN 4193:2018, được hiểu là chất lượng cà phê nhân xuất khẩu được xác định dựa vào:",
     "content": "Doanh nghiệp xuất khẩu cà phê nhân có ghi chất lượng như sau: TCVN 4193:2018, được hiểu là chất lượng cà phê nhân xuất khẩu được xác định dựa vào:",
     "options": [
       "Tiêu chuẩn quốc tế",
@@ -12254,7 +12259,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Phẩm chất — Xác định theo hàm lượng chất chủ yếu",
-    "title": "Câu 477: Xác định phẩm chất dựa vào hàm lượng của một chất nào đó trong sản phẩm (thông dụng nhất ở các sản phẩm nông sản, phân bón,...), quy định hàm lượng (%) min là:",
+    "title": "Xác định phẩm chất dựa vào hàm lượng của một chất nào đó trong sản phẩm (thông dụng nhất ở các sản phẩm nông sản, phân bón,...), quy định hàm lượng (%) min là:",
     "content": "Xác định phẩm chất dựa vào hàm lượng của một chất nào đó trong sản phẩm (thông dụng nhất ở các sản phẩm nông sản, phân bón,...), quy định hàm lượng (%) min là:",
     "options": [
       "Hàm lượng tối đa cho phép",
@@ -12280,7 +12285,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Các điều khoản chủ yếu (Chủ thể, Tên hàng, Số lượng/Dung sai, Phẩm chất, Bao bì, Giá cả)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Bao bì & Ký mã hiệu (Marking)",
-    "title": "Câu 478: Mục đích của việc ký mã hiệu hàng xuất khẩu là:",
+    "title": "Mục đích của việc ký mã hiệu hàng xuất khẩu là:",
     "content": "Mục đích của việc ký mã hiệu hàng xuất khẩu là:",
     "options": [
       "Căn cứ tính cước phí khi vận chuyển",
@@ -12306,7 +12311,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Phương thức thanh toán Ghi sổ (Open Account)",
-    "title": "Câu 479: Đối với người bán, đâu là lợi ích của việc sử dụng phương thức Ghi sổ (Open Account):",
+    "title": "Đối với người bán, đâu là lợi ích của việc sử dụng phương thức Ghi sổ (Open Account):",
     "content": "Đối với người bán, đâu là lợi ích của việc sử dụng phương thức Ghi sổ (Open Account):",
     "options": [
       "Thiết lập và phát triển mối quan hệ lâu dài với người mua",
@@ -12332,7 +12337,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "URC 522 — Quy trình Nhờ thu kèm chứng từ (D/A)",
-    "title": "Câu 480: Đối với “D/A 30 ngày sau ngày B/L” trong hợp đồng mua bán, sau khi vận chuyển hàng hóa, người xuất khẩu sẽ gửi chứng từ đến bên nào?",
+    "title": "Đối với “D/A 30 ngày sau ngày B/L” trong hợp đồng mua bán, sau khi vận chuyển hàng hóa, người xuất khẩu sẽ gửi chứng từ đến bên nào?",
     "content": "Đối với “D/A 30 ngày sau ngày B/L” trong hợp đồng mua bán, sau khi vận chuyển hàng hóa, người xuất khẩu sẽ gửi chứng từ đến bên nào?",
     "options": [
       "Ngân hàng chuyển tiền (Ngân hàng nhờ thu)",
@@ -12358,7 +12363,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "URC 522 — Trách nhiệm của Ngân hàng trong Nhờ thu",
-    "title": "Câu 481: Trong phương thức nhờ thu, điều nào sau đây không chính xác về trách nhiệm của ngân hàng:",
+    "title": "Trong phương thức nhờ thu, điều nào sau đây không chính xác về trách nhiệm của ngân hàng:",
     "content": "Trong phương thức nhờ thu, điều nào sau đây không chính xác về trách nhiệm của ngân hàng:",
     "options": [
       "Thu hộ tiền cho người bán và phải chịu trách nhiệm nếu người mua từ chối thanh toán",
@@ -12384,7 +12389,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều khoản Bao bì — Giá bao bì tính vào giá hàng (Gross Weight for Net)",
-    "title": "Câu 482: Hợp đồng mua bán quy định: Giá bao bì tính vào giá hàng. Tổng tiền thanh toán là:",
+    "title": "Hợp đồng mua bán quy định: Giá bao bì tính vào giá hàng. Tổng tiền thanh toán là:",
     "content": "Hợp đồng mua bán quy định: Giá bao bì tính vào giá hàng. Tổng tiền thanh toán là:",
     "options": [
       "Trọng lượng tịnh × đơn giá",
@@ -12408,7 +12413,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 1 CISG 1980 & Luật Thương mại 2005",
-    "title": "Câu 483: Đặc trưng quan trọng nhất của hợp đồng mua bán hàng hóa quốc tế là:",
+    "title": "Đặc trưng quan trọng nhất của hợp đồng mua bán hàng hóa quốc tế là:",
     "content": "Đặc trưng quan trọng nhất của hợp đồng mua bán hàng hóa quốc tế là:",
     "options": [
       "Đồng tiền thanh toán là ngoại tệ",
@@ -12433,7 +12438,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 1 Khoản 1 Công ước Viên 1980 (CISG)",
-    "title": "Câu 484: Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước Viên 1980 là:",
+    "title": "Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước Viên 1980 là:",
     "content": "Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước Viên 1980 là:",
     "options": [
       "Trụ sở thương mại",
@@ -12459,7 +12464,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 485: Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại Việt Nam 2005 là:",
+    "title": "Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại Việt Nam 2005 là:",
     "content": "Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại Việt Nam 2005 là:",
     "options": [
       "Trụ sở thương mại",
@@ -12485,7 +12490,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Công ước La Haye 1964 (ULIS)",
-    "title": "Câu 486: Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước La Hague 1964 là:",
+    "title": "Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước La Hague 1964 là:",
     "content": "Yếu tố xác định tính quốc tế của HĐMBHH theo Công ước La Hague 1964 là:",
     "options": [
       "Trụ sở thương mại",
@@ -12511,7 +12516,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 2 & Điều 7 UCP 600 — Bản chất pháp lý của L/C",
-    "title": "Câu 487: L/C được coi là một hợp đồng giữa:",
+    "title": "L/C được coi là một hợp đồng giữa:",
     "content": "L/C được coi là một hợp đồng giữa:",
     "options": [
       "Người yêu cầu mở L/C — Ngân hàng phát hành",
@@ -12537,7 +12542,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 27 Luật Thương mại Việt Nam 2005",
-    "title": "Câu 488: Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại VN 2005 là:",
+    "title": "Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại VN 2005 là:",
     "content": "Yếu tố xác định tính quốc tế của HĐMBHH theo Luật Thương mại VN 2005 là:",
     "options": [
       "Trụ sở thương mại",
@@ -12563,7 +12568,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "true_false",
     "lawReference": "Điều 30 UCP 600 — Dung sai trong Thư tín dụng (L/C)",
-    "title": "Câu 489: Số tiền thanh toán trong L/C không được phép có dung sai.",
+    "title": "Số tiền thanh toán trong L/C không được phép có dung sai.",
     "content": "Số tiền thanh toán trong L/C không được phép có dung sai.",
     "correctBool": false,
     "legalGround": "Điều 30 UCP 600 — Dung sai trong Thư tín dụng (L/C)",
@@ -12582,7 +12587,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Điều 2(d) URC 522 (ICC) — Clean Collection",
-    "title": "Câu 490: Mô tả nào sau đây chính xác nhất về \"nhờ thu trơn\" (clean collection)?",
+    "title": "Mô tả nào sau đây chính xác nhất về \"nhờ thu trơn\" (clean collection)?",
     "content": "Mô tả nào sau đây chính xác nhất về \"nhờ thu trơn\" (clean collection)?",
     "options": [
       "Nhờ thu các chứng từ tài chính không kèm theo chứng từ thương mại",
@@ -12608,7 +12613,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Công ước Viên 1980 của Liên Hợp Quốc (CISG)",
-    "title": "Câu 491: Công ước Viên 1980 của LHQ (CISG) là công ước quốc tế về:",
+    "title": "Công ước Viên 1980 của LHQ (CISG) là công ước quốc tế về:",
     "content": "Công ước Viên 1980 của LHQ (CISG) là công ước quốc tế về:",
     "options": [
       "Thanh toán quốc tế",
@@ -12634,7 +12639,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Thuật ngữ Thanh toán Quốc tế — UCP 600",
-    "title": "Câu 492: L/C là viết tắt của:",
+    "title": "L/C là viết tắt của:",
     "content": "L/C là viết tắt của:",
     "options": [
       "Letter of credit",
@@ -12660,7 +12665,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Soạn thảo Hợp đồng Xuất khẩu Thủy sản — Số lượng",
-    "title": "Câu 493: Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.1): Điều khoản khối lượng là:",
+    "title": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.1): Điều khoản khối lượng là:",
     "content": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.1): Điều khoản khối lượng là:",
     "options": [
       "20 MT +/- 10% theo quyền lựa chọn của người bán",
@@ -12686,7 +12691,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Soạn thảo Hợp đồng — Điều khoản Phẩm chất",
-    "title": "Câu 494: Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.2): Chất lượng hàng hóa được quy định:",
+    "title": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.2): Chất lượng hàng hóa được quy định:",
     "content": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.2): Chất lượng hàng hóa được quy định:",
     "options": [
       "Xem hàng đồng ý (As it is)",
@@ -12712,7 +12717,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Soạn thảo Hợp đồng — Điều khoản Giá cả (CPT cho hàng container)",
-    "title": "Câu 495: Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.3): Giá là:",
+    "title": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.3): Giá là:",
     "content": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.3): Giá là:",
     "options": [
       "2.100 USD/MT FCA Hải Phòng, Việt Nam, Incoterms 2010",
@@ -12738,7 +12743,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Soạn thảo Hợp đồng — Thời hạn giao hàng",
-    "title": "Câu 496: Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.4): Thời gian giao hàng sẽ là:",
+    "title": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.4): Thời gian giao hàng sẽ là:",
     "content": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.4): Thời gian giao hàng sẽ là:",
     "options": [
       "Sớm nhất có thể",
@@ -12764,7 +12769,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Điều khoản Thanh toán quốc tế (T/T, Nhờ thu URC 522, Tín dụng chứng từ L/C — UCP 600)",
     "type": "multiple_choice",
     "lawReference": "Soạn thảo Hợp đồng — Cảng bốc & Cảng dỡ",
-    "title": "Câu 497: Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.5): Yêu cầu về vận chuyển:",
+    "title": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.5): Yêu cầu về vận chuyển:",
     "content": "Một công ty cung cấp đồ hải sản tại Việt Nam dự định ký kết 1 HĐMBHHQT với 1 khách hàng mới quen biết tại Nhật Bản, lô hàng 20 tấn tôm vào tháng 6/2019. Hàng hóa được đóng gói và chất lên container. Hai bên đồng ý đơn giá đã bao gồm cước phí và chi phí dỡ hàng tại nơi đến; người bán hoàn thành nghĩa vụ sau khi giao hàng cho người vận chuyển và chất lượng hàng giống như mẫu đã thỏa thuận.\n\nYêu cầu (20.5): Yêu cầu về vận chuyển:",
     "options": [
       "Cảng bốc hàng: Cảng Hải Phòng; Cảng dỡ hàng: Bất kỳ cảng nào tại Nhật Bản",
@@ -12790,7 +12795,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Điều khoản Luật áp dụng",
-    "title": "Câu 498: Điều khoản luật áp dụng trong hợp đồng mua bán như sau: “Tất cả các điều kiện khác, không được nêu trong hợp đồng, sẽ tham chiếu đến ICT 2020”. Điều khoản này không được khuyến khích vì:",
+    "title": "Điều khoản luật áp dụng trong hợp đồng mua bán như sau: “Tất cả các điều kiện khác, không được nêu trong hợp đồng, sẽ tham chiếu đến ICT 2020”. Điều khoản này không được khuyến khích vì:",
     "content": "Điều khoản luật áp dụng trong hợp đồng mua bán như sau: “Tất cả các điều kiện khác, không được nêu trong hợp đồng, sẽ tham chiếu đến ICT 2020”. Điều khoản này không được khuyến khích vì:",
     "options": [
       "ICT 2020 không được sử dụng rộng rãi",
@@ -12816,7 +12821,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "true_false",
     "lawReference": "Điều 1(1)(b) CISG 1980 — Áp dụng Luật của quốc gia thành viên CISG",
-    "title": "Câu 499: Nếu hợp đồng mua bán quốc tế quy định: áp dụng Luật Việt Nam. Vậy người bán và người mua sẽ không được áp dụng Công ước Viên 1980 để giải quyết tranh chấp.",
+    "title": "Nếu hợp đồng mua bán quốc tế quy định: áp dụng Luật Việt Nam. Vậy người bán và người mua sẽ không được áp dụng Công ước Viên 1980 để giải quyết tranh chấp.",
     "content": "Nếu hợp đồng mua bán quốc tế quy định: áp dụng Luật Việt Nam. Vậy người bán và người mua sẽ không được áp dụng Công ước Viên 1980 để giải quyết tranh chấp.",
     "correctBool": false,
     "legalGround": "Điều 1(1)(b) CISG 1980 — Áp dụng Luật của quốc gia thành viên CISG",
@@ -12835,7 +12840,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "Điều 294 Luật Thương mại Việt Nam 2005 — Miễn trách nhiệm do Bất khả kháng",
-    "title": "Câu 500: Nhận định nào sau đây ĐÚNG về sự kiện bất khả kháng theo Luật Thương mại Việt Nam?",
+    "title": "Nhận định nào sau đây ĐÚNG về sự kiện bất khả kháng theo Luật Thương mại Việt Nam?",
     "content": "Nhận định nào sau đây ĐÚNG về sự kiện bất khả kháng theo Luật Thương mại Việt Nam?",
     "options": [
       "Một bên trong hợp đồng có quyền đàm phán lại hợp đồng",
@@ -12861,7 +12866,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "ICC Force Majeure Clause 2020 — Paragraph 3 (Presumed Force Majeure Events)",
-    "title": "Câu 501: Theo Điều khoản Bất khả kháng ICC 2020, bệnh dịch (epidemic) và thiên tai chỉ được xem là sự kiện bất khả kháng nếu:",
+    "title": "Theo Điều khoản Bất khả kháng ICC 2020, bệnh dịch (epidemic) và thiên tai chỉ được xem là sự kiện bất khả kháng nếu:",
     "content": "Theo Điều khoản Bất khả kháng ICC 2020, bệnh dịch (epidemic) và thiên tai chỉ được xem là sự kiện bất khả kháng nếu:",
     "options": [
       "Bên bị ảnh hưởng phải chứng minh rằng (a) sự kiện nằm ngoài tầm kiểm soát của mình, (b) không thể lường trước được và (c) hậu quả của trở ngại không thể tránh khỏi hoặc khắc phục được một cách hợp lý",
@@ -12887,7 +12892,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "Điều 420 Bộ luật Dân sự 2015 — Thực hiện hợp đồng khi hoàn cảnh thay đổi cơ bản (Hardship)",
-    "title": "Câu 502: Nhận định nào sau đây ĐÚNG về hoàn cảnh thay đổi cơ bản (hardship) theo pháp luật Việt Nam?",
+    "title": "Nhận định nào sau đây ĐÚNG về hoàn cảnh thay đổi cơ bản (hardship) theo pháp luật Việt Nam?",
     "content": "Nhận định nào sau đây ĐÚNG về hoàn cảnh thay đổi cơ bản (hardship) theo pháp luật Việt Nam?",
     "options": [
       "Một bên trong hợp đồng có quyền yêu cầu đàm phán lại hợp đồng",
@@ -12913,7 +12918,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "Luật Trọng tài Thương mại 2010 — Đặc điểm của Trọng tài",
-    "title": "Câu 503: Đặc điểm nào sau đây KHÔNG phải là đặc trưng của phương thức giải quyết tranh chấp bằng trọng tài?",
+    "title": "Đặc điểm nào sau đây KHÔNG phải là đặc trưng của phương thức giải quyết tranh chấp bằng trọng tài?",
     "content": "Đặc điểm nào sau đây KHÔNG phải là đặc trưng của phương thức giải quyết tranh chấp bằng trọng tài?",
     "options": [
       "Tính bảo mật",
@@ -12939,7 +12944,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bất khả kháng (Force Majeure), Phạt vi phạm, Khiếu nại, Trọng tài & Luật áp dụng",
     "type": "multiple_choice",
     "lawReference": "Bộ luật Tố tụng Dân sự 2015 — Thẩm quyền của Tòa án Việt Nam",
-    "title": "Câu 504: Tòa án Việt Nam có thẩm quyền giải quyết tranh chấp KD TMQT nào?",
+    "title": "Tòa án Việt Nam có thẩm quyền giải quyết tranh chấp KD TMQT nào?",
     "content": "Tòa án Việt Nam có thẩm quyền giải quyết tranh chấp KD TMQT nào?",
     "options": [
       "Mọi tranh chấp trong TMQT",
@@ -12965,7 +12970,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (DAP), UCP 600, Kỹ thuật soạn thảo HĐMBHHQT",
-    "title": "Câu 505: Soạn thảo điều khoản tên hàng, số lượng, chất lượng, giá cả, thanh toán của một hợp đồng nhập khẩu 5.000 chiếc tủ lạnh Toshiba từ Nhật Bản về Việt Nam theo điều kiện DAP, thanh toán bằng L/C.",
+    "title": "Soạn thảo điều khoản tên hàng, số lượng, chất lượng, giá cả, thanh toán của một hợp đồng nhập khẩu 5.000 chiếc tủ lạnh Toshiba từ Nhật Bản về Việt Nam theo điều kiện DAP, thanh toán bằng L/C.",
     "content": "Soạn thảo điều khoản tên hàng, số lượng, chất lượng, giá cả, thanh toán của một hợp đồng nhập khẩu 5.000 chiếc tủ lạnh Toshiba từ Nhật Bản về Việt Nam theo điều kiện DAP, thanh toán bằng L/C.",
     "legalGround": "Incoterms® 2020 (DAP), UCP 600, Kỹ thuật soạn thảo HĐMBHHQT",
     "explanation": "Lưu ý đặc thù DAP: bộ chứng từ thanh toán L/C cần có chứng từ xác nhận giao hàng tại đích thay vì chỉ dựa vào B/L.",
@@ -12989,7 +12994,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (CFR), UCP 600 Điều 3 & 30",
-    "title": "Câu 506: Soạn thảo các điều khoản số lượng, giá cả, giao hàng của một hợp đồng nhập khẩu 10.000 tấn bột mì từ Thái Lan về Việt Nam theo điều kiện CFR.",
+    "title": "Soạn thảo các điều khoản số lượng, giá cả, giao hàng của một hợp đồng nhập khẩu 10.000 tấn bột mì từ Thái Lan về Việt Nam theo điều kiện CFR.",
     "content": "Soạn thảo các điều khoản số lượng, giá cả, giao hàng của một hợp đồng nhập khẩu 10.000 tấn bột mì từ Thái Lan về Việt Nam theo điều kiện CFR.",
     "legalGround": "Incoterms® 2020 (CFR), UCP 600 Điều 3 & 30",
     "explanation": "Trong CFR không được quy định ngày hàng đến cảng đích (chỉ quy định thời hạn xếp hàng lên tàu tại cảng đi).",
@@ -13013,7 +13018,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (FOB), UCP 600",
-    "title": "Câu 507: Soạn thảo điều khoản tên hàng, số lượng, thanh toán của một hợp đồng xuất khẩu 10.000 tấn gạo theo giá FOB, thanh toán bằng L/C, người bán là thương nhân Việt Nam, người mua là thương nhân Mỹ.",
+    "title": "Soạn thảo điều khoản tên hàng, số lượng, thanh toán của một hợp đồng xuất khẩu 10.000 tấn gạo theo giá FOB, thanh toán bằng L/C, người bán là thương nhân Việt Nam, người mua là thương nhân Mỹ.",
     "content": "Soạn thảo điều khoản tên hàng, số lượng, thanh toán của một hợp đồng xuất khẩu 10.000 tấn gạo theo giá FOB, thanh toán bằng L/C, người bán là thương nhân Việt Nam, người mua là thương nhân Mỹ.",
     "legalGround": "Incoterms® 2020 (FOB), UCP 600",
     "explanation": "Cần đảm bảo các mốc thời gian mở L/C và xuất trình chứng từ (21 ngày sau ngày B/L theo UCP 600) khớp với lịch tàu người mua chỉ định.",
@@ -13037,7 +13042,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Incoterms® 2020 (FCA — đặc biệt mục A2/B2/B6)",
-    "title": "Câu 508: Soạn thảo điều khoản số lượng, giá cả và giao hàng của một hợp đồng xuất khẩu 10.000 tấn cà phê Arabica theo giá FCA, người bán là thương nhân Việt Nam, người mua là thương nhân Trung Quốc.",
+    "title": "Soạn thảo điều khoản số lượng, giá cả và giao hàng của một hợp đồng xuất khẩu 10.000 tấn cà phê Arabica theo giá FCA, người bán là thương nhân Việt Nam, người mua là thương nhân Trung Quốc.",
     "content": "Soạn thảo điều khoản số lượng, giá cả và giao hàng của một hợp đồng xuất khẩu 10.000 tấn cà phê Arabica theo giá FCA, người bán là thương nhân Việt Nam, người mua là thương nhân Trung Quốc.",
     "legalGround": "Incoterms® 2020 (FCA — đặc biệt mục A2/B2/B6)",
     "explanation": "Nếu thanh toán L/C theo FCA Incoterms 2020, hai bên có thể thỏa thuận thêm cơ chế người mua chỉ thị hãng tàu cấp On-board B/L cho người bán (mục B6).",
@@ -13061,7 +13066,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Incoterms® 2010 & 2020 — Guidance Notes for FOB/CFR/CIF",
-    "title": "Câu 509: Các điều kiện thương mại quốc tế FOB, CFR, CIF Incoterms 2010 có phù hợp với chuyên chở hàng hóa bằng container hay không? Các điều kiện thay thế?",
+    "title": "Các điều kiện thương mại quốc tế FOB, CFR, CIF Incoterms 2010 có phù hợp với chuyên chở hàng hóa bằng container hay không? Các điều kiện thay thế?",
     "content": "Các điều kiện thương mại quốc tế FOB, CFR, CIF Incoterms 2010 có phù hợp với chuyên chở hàng hóa bằng container hay không? Các điều kiện thay thế?",
     "legalGround": "Incoterms® 2010 & 2020 — Guidance Notes for FOB/CFR/CIF",
     "explanation": "Chuyển sang FCA/CPT/CIP giúp chuyển rủi ro ngay khi bàn giao container cho người chuyên chở.",
@@ -13085,7 +13090,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 1 — Mua bán đối lưu",
-    "title": "Câu 510: Mua bán đối lưu là gì? Cho ví dụ?",
+    "title": "Mua bán đối lưu là gì? Cho ví dụ?",
     "content": "Mua bán đối lưu là gì? Cho ví dụ?",
     "legalGround": "Giáo trình GDTMQT Chương 1 — Mua bán đối lưu",
     "explanation": "Thường dùng L/C đối ứng (Reciprocal L/C) để ràng buộc thực hiện.",
@@ -13109,7 +13114,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Điều khoản Số lượng & Dung sai; Điều 52(2) CISG 1980",
-    "title": "Câu 511: Trong hợp đồng mua bán quy định số lượng 1.000 MT ± 10%: Giả sử đến thời điểm giao hàng, giá thị trường của hàng hóa giảm xuống còn 180 USD/MT và người bán quyết định giao 1.150 MT. Người bán có quyền giao 1.150 MT không? Giải thích.",
+    "title": "Trong hợp đồng mua bán quy định số lượng 1.000 MT ± 10%: Giả sử đến thời điểm giao hàng, giá thị trường của hàng hóa giảm xuống còn 180 USD/MT và người bán quyết định giao 1.150 MT. Người bán có quyền giao 1.150 MT không? Giải thích.",
     "content": "Trong hợp đồng mua bán quy định số lượng 1.000 MT ± 10%: Giả sử đến thời điểm giao hàng, giá thị trường của hàng hóa giảm xuống còn 180 USD/MT và người bán quyết định giao 1.150 MT. Người bán có quyền giao 1.150 MT không? Giải thích.",
     "legalGround": "Điều khoản Số lượng & Dung sai; Điều 52(2) CISG 1980",
     "explanation": "Người bán không được giao 1.150 MT; người mua có quyền từ chối nhận phần vượt 50 MT.",
@@ -13133,7 +13138,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Điều 14 & Điều 20 UCP 600; Điều khoản Shipment của Hợp đồng",
-    "title": "Câu 512: Nếu hợp đồng và L/C dẫn chiếu Điều 7 (Giao hàng) quy định không cho phép chuyển tải (\"Transshipment: Not allowed\"), nhưng người bán xuất trình cho ngân hàng một Vận đơn đường biển (Bill of Lading) thể hiện có cảng chuyển tải, người bán có nhận được tiền thanh toán từ ngân hàng không? Giải thích.",
+    "title": "Nếu hợp đồng và L/C dẫn chiếu Điều 7 (Giao hàng) quy định không cho phép chuyển tải (\"Transshipment: Not allowed\"), nhưng người bán xuất trình cho ngân hàng một Vận đơn đường biển (Bill of Lading) thể hiện có cảng chuyển tải, người bán có nhận được tiền thanh toán từ ngân hàng không? Giải thích.",
     "content": "Nếu hợp đồng và L/C dẫn chiếu Điều 7 (Giao hàng) quy định không cho phép chuyển tải (\"Transshipment: Not allowed\"), nhưng người bán xuất trình cho ngân hàng một Vận đơn đường biển (Bill of Lading) thể hiện có cảng chuyển tải, người bán có nhận được tiền thanh toán từ ngân hàng không? Giải thích.",
     "legalGround": "Điều 14 & Điều 20 UCP 600; Điều khoản Shipment của Hợp đồng",
     "explanation": "Ngân hàng từ chối thanh toán do xuất trình bất hợp lệ.",
@@ -13157,7 +13162,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Điều 20(a)(ii) UCP 600 — On-board Bill of Lading",
-    "title": "Câu 513: Nếu người bán xuất trình một Vận đơn \"đã nhận hàng để xếp\" (\"Received for shipment\" Bill of Lading), người bán có thể nhận được thanh toán theo L/C từ ngân hàng không? Giải thích.",
+    "title": "Nếu người bán xuất trình một Vận đơn \"đã nhận hàng để xếp\" (\"Received for shipment\" Bill of Lading), người bán có thể nhận được thanh toán theo L/C từ ngân hàng không? Giải thích.",
     "content": "Nếu người bán xuất trình một Vận đơn \"đã nhận hàng để xếp\" (\"Received for shipment\" Bill of Lading), người bán có thể nhận được thanh toán theo L/C từ ngân hàng không? Giải thích.",
     "legalGround": "Điều 20(a)(ii) UCP 600 — On-board Bill of Lading",
     "explanation": "Không được ngân hàng thanh toán nếu chưa bổ sung ghi chú \"Shipped on board\" kèm ngày xếp hàng.",
@@ -13181,7 +13186,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Điều 27 UCP 600 — Clean Transport Document",
-    "title": "Câu 514: Nếu người bán xuất trình một Vận đơn đường biển có ghi chú \"bao bì đã qua sử dụng\" (\"secondhand packing\"), vận đơn này có còn được coi là vận đơn sạch (Clean B/L) không? Giải thích.",
+    "title": "Nếu người bán xuất trình một Vận đơn đường biển có ghi chú \"bao bì đã qua sử dụng\" (\"secondhand packing\"), vận đơn này có còn được coi là vận đơn sạch (Clean B/L) không? Giải thích.",
     "content": "Nếu người bán xuất trình một Vận đơn đường biển có ghi chú \"bao bì đã qua sử dụng\" (\"secondhand packing\"), vận đơn này có còn được coi là vận đơn sạch (Clean B/L) không? Giải thích.",
     "legalGround": "Điều 27 UCP 600 — Clean Transport Document",
     "explanation": "Vận đơn vẫn là vận đơn sạch (Clean B/L).",
@@ -13205,7 +13210,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Nguyên tắc kiểm soát chứng từ thanh toán L/C (UCP 600) & Quản trị rủi ro xuất khẩu",
-    "title": "Câu 515: Khi điều khoản thanh toán trong hợp đồng ngoại thương yêu cầu người bán phải xuất trình biên lai nhận hàng tại cảng đến (Sài Gòn) để được thanh toán, hãy xác định và giải thích những rủi ro mà người bán có thể gặp phải từ điều khoản thanh toán này.",
+    "title": "Khi điều khoản thanh toán trong hợp đồng ngoại thương yêu cầu người bán phải xuất trình biên lai nhận hàng tại cảng đến (Sài Gòn) để được thanh toán, hãy xác định và giải thích những rủi ro mà người bán có thể gặp phải từ điều khoản thanh toán này.",
     "content": "Khi điều khoản thanh toán trong hợp đồng ngoại thương yêu cầu người bán phải xuất trình biên lai nhận hàng tại cảng đến (Sài Gòn) để được thanh toán, hãy xác định và giải thích những rủi ro mà người bán có thể gặp phải từ điều khoản thanh toán này.",
     "legalGround": "Nguyên tắc kiểm soát chứng từ thanh toán L/C (UCP 600) & Quản trị rủi ro xuất khẩu",
     "explanation": "Người bán không bao giờ nên chấp nhận chứng từ thanh toán do chính người mua kiểm soát/ký phát tại nước nhập khẩu.",
@@ -13229,7 +13234,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Bài tập soạn thảo hợp đồng, Câu hỏi ngắn & Case Study tổng hợp",
     "type": "essay",
     "lawReference": "Phạm vi điều chỉnh của Incoterms® 2020 & Luật áp dụng cho HĐMBHHQT",
-    "title": "Câu 516: Nếu hợp đồng mua bán hàng hóa quốc tế chỉ dẫn chiếu quy tắc Incoterms làm luật áp dụng của hợp đồng, hãy xác định và giải thích các rủi ro pháp lý phát sinh từ lựa chọn này.",
+    "title": "Nếu hợp đồng mua bán hàng hóa quốc tế chỉ dẫn chiếu quy tắc Incoterms làm luật áp dụng của hợp đồng, hãy xác định và giải thích các rủi ro pháp lý phát sinh từ lựa chọn này.",
     "content": "Nếu hợp đồng mua bán hàng hóa quốc tế chỉ dẫn chiếu quy tắc Incoterms làm luật áp dụng của hợp đồng, hãy xác định và giải thích các rủi ro pháp lý phát sinh từ lựa chọn này.",
     "legalGround": "Phạm vi điều chỉnh của Incoterms® 2020 & Luật áp dụng cho HĐMBHHQT",
     "explanation": "Hợp đồng bắt buộc phải có điều khoản Luật áp dụng riêng (ví dụ: CISG 1980 hoặc Luật Việt Nam) bên cạnh điều kiện Incoterms.",
@@ -13253,7 +13258,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 27–30 Luật Thương mại Việt Nam 2005 (Slide tr. 12)",
-    "title": "Câu 517: Yếu tố quốc tế của HĐMBHHQT: Căn cứ Điều 27 Luật Thương mại 2005 (xuất khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển khẩu), tính quốc tế của hợp đồng mua bán hàng hóa quốc tế được thể hiện như thế nào?",
+    "title": "Yếu tố quốc tế của HĐMBHHQT: Căn cứ Điều 27 Luật Thương mại 2005 (xuất khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển khẩu), tính quốc tế của hợp đồng mua bán hàng hóa quốc tế được thể hiện như thế nào?",
     "content": "**Yếu tố quốc tế của HĐMBHHQT:** Căn cứ Điều 27 Luật Thương mại 2005 (*xuất khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển khẩu*), tính quốc tế của hợp đồng mua bán hàng hóa quốc tế được thể hiện như thế nào?",
     "legalGround": "Điều 27–30 Luật Thương mại Việt Nam 2005 (Slide tr. 12)",
     "explanation": "Khác với CISG 1980 (căn cứ trụ sở thương mại ở quốc gia khác nhau), LTM 2005 căn cứ vào hình thức dịch chuyển hàng hóa.",
@@ -13277,7 +13282,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 1, Điều 2, Điều 6 & Điều 93 Công ước Viên 1980 (CISG) (Slide tr. 18, 22–24)",
-    "title": "Câu 518: Phạm vi áp dụng CISG 1980:\nHồng Kông và Ma Cao có được xem là \"quốc gia thành viên\" CISG 1980 đối với Trung Quốc không?\nCISG có phải là \"vòng kim cô pháp lý\" bắt buộc đối với doanh nghiệp thuộc quốc gia thành viên không? Giải thích cơ chế opt-out theo Điều 6 CISG.\nCISG có áp dụng cho việc mua bán mọi loại hàng hóa không? Nêu các ngoại lệ tại Điều 2 CISG (hàng tiêu dùng cá nhân/gia đình, bán đấu giá, thi hành án, cổ phiếu/chứng khoán, tàu thủy/máy bay, điện năng).",
+    "title": "Phạm vi áp dụng CISG 1980:\nHồng Kông và Ma Cao có được xem là \"quốc gia thành viên\" CISG 1980 đối với Trung Quốc không?\nCISG có phải là \"vòng kim cô pháp lý\" bắt buộc đối với doanh nghiệp thuộc quốc gia thành viên không? Giải thích cơ chế opt-out theo Điều 6 CISG.\nCISG có áp dụng cho việc mua bán mọi loại hàng hóa không? Nêu các ngoại lệ tại Điều 2 CISG (hàng tiêu dùng cá nhân/gia đình, bán đấu giá, thi hành án, cổ phiếu/chứng khoán, tàu thủy/máy bay, điện năng).",
     "content": "**Phạm vi áp dụng CISG 1980:**\n* Hồng Kông và Ma Cao có được xem là \"quốc gia thành viên\" CISG 1980 đối với Trung Quốc không?\n* CISG có phải là *\"vòng kim cô pháp lý\"* bắt buộc đối với doanh nghiệp thuộc quốc gia thành viên không? Giải thích cơ chế *opt-out* theo Điều 6 CISG.\n* CISG có áp dụng cho việc mua bán mọi loại hàng hóa không? Nêu các ngoại lệ tại Điều 2 CISG (hàng tiêu dùng cá nhân/gia đình, bán đấu giá, thi hành án, cổ phiếu/chứng khoán, tàu thủy/máy bay, điện năng).",
     "legalGround": "Điều 1, Điều 2, Điều 6 & Điều 93 Công ước Viên 1980 (CISG) (Slide tr. 18, 22–24)",
     "explanation": "Thương nhân cần chủ động cân nhắc áp dụng hoặc loại trừ rõ ràng CISG trong điều khoản luật áp dụng.",
@@ -13301,7 +13306,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 143 BLDS 2015; Khoản 15 Điều 3 LTM 2005 (Slide tr. 31, 35, 45)",
-    "title": "Câu 519: Chủ thể & Hình thức hợp đồng:\nXử lý thế nào khi người đại diện ký kết hợp đồng vượt quá phạm vi ủy quyền nhưng người có thẩm quyền biết mà không phản đối?\nKý hợp đồng qua fax hoặc trao đổi qua phương tiện điện tử (email, website) có được công nhận là hình thức văn bản theo Khoản 15 Điều 3 Luật Thương mại Việt Nam 2005 không?\nTại sao phải kiểm tra tư cách chủ thể của đối tác nước ngoài, cần kiểm tra những nội dung gì và kiểm tra bằng cách nào?",
+    "title": "Chủ thể & Hình thức hợp đồng:\nXử lý thế nào khi người đại diện ký kết hợp đồng vượt quá phạm vi ủy quyền nhưng người có thẩm quyền biết mà không phản đối?\nKý hợp đồng qua fax hoặc trao đổi qua phương tiện điện tử (email, website) có được công nhận là hình thức văn bản theo Khoản 15 Điều 3 Luật Thương mại Việt Nam 2005 không?\nTại sao phải kiểm tra tư cách chủ thể của đối tác nước ngoài, cần kiểm tra những nội dung gì và kiểm tra bằng cách nào?",
     "content": "**Chủ thể & Hình thức hợp đồng:**\n* Xử lý thế nào khi người đại diện ký kết hợp đồng vượt quá phạm vi ủy quyền nhưng người có thẩm quyền biết mà không phản đối?\n* Ký hợp đồng qua fax hoặc trao đổi qua phương tiện điện tử (email, website) có được công nhận là hình thức văn bản theo Khoản 15 Điều 3 Luật Thương mại Việt Nam 2005 không?\n* Tại sao phải kiểm tra tư cách chủ thể của đối tác nước ngoài, cần kiểm tra những nội dung gì và kiểm tra bằng cách nào?",
     "legalGround": "Điều 143 BLDS 2015; Khoản 15 Điều 3 LTM 2005 (Slide tr. 31, 35, 45)",
     "explanation": "Thẩm định chủ thể và thẩm quyền ký kết là hàng rào phòng ngừa rủi ro pháp lý đầu tiên trong ngoại thương.",
@@ -13325,7 +13330,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 3 — Điều khoản Tên hàng (Slide tr. 47, 49, 53)",
-    "title": "Câu 520: Điều khoản Tên hàng (Commodity): Khi nào nên sử dụng cách ghi \"Tên thương mại + Tên khoa học\" (hóa chất, dược phẩm, cây con giống), \"Tên hàng + Tên địa phương sản xuất\" (kẹo dừa Bến Tre, rượu vang Bordeaux), và \"Tên hàng + Công dụng\"?",
+    "title": "Điều khoản Tên hàng (Commodity): Khi nào nên sử dụng cách ghi \"Tên thương mại + Tên khoa học\" (hóa chất, dược phẩm, cây con giống), \"Tên hàng + Tên địa phương sản xuất\" (kẹo dừa Bến Tre, rượu vang Bordeaux), và \"Tên hàng + Công dụng\"?",
     "content": "**Điều khoản Tên hàng (Commodity):** Khi nào nên sử dụng cách ghi *\"Tên thương mại + Tên khoa học\"* (hóa chất, dược phẩm, cây con giống), *\"Tên hàng + Tên địa phương sản xuất\"* (kẹo dừa Bến Tre, rượu vang Bordeaux), và *\"Tên hàng + Công dụng\"*?",
     "legalGround": "Giáo trình GDTMQT Chương 3 — Điều khoản Tên hàng (Slide tr. 47, 49, 53)",
     "explanation": "Tên hàng càng cụ thể và kết hợp nhiều phương pháp thì càng tránh tranh chấp phẩm chất và áp mã hải quan.",
@@ -13349,7 +13354,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Công thức Khối lượng thương mại — Slide Chương 3 tr. 65",
-    "title": "Câu 521: Bài tập tính Khối lượng thương mại (Commercial Weight): Tính khối lượng thương mại ($G_{tm} = G_{tt} \\times \\frac{100 + W_{tc}}{100 + W_{tt}}$) cho lô hàng 120 MT bông có độ ẩm tiêu chuẩn quy định trong hợp đồng $W_{tc} = 10\\%$ và độ ẩm thực tế khi giao hàng $W_{tt} = 15\\%$.",
+    "title": "Bài tập tính Khối lượng thương mại (Commercial Weight): Tính khối lượng thương mại ($G_{tm} = G_{tt} \\times \\frac{100 + W_{tc}}{100 + W_{tt}}$) cho lô hàng 120 MT bông có độ ẩm tiêu chuẩn quy định trong hợp đồng $W_{tc} = 10\\%$ và độ ẩm thực tế khi giao hàng $W_{tt} = 15\\%$.",
     "content": "**Bài tập tính Khối lượng thương mại (Commercial Weight):** Tính khối lượng thương mại ($G_{tm} = G_{tt} \\times \\frac{100 + W_{tc}}{100 + W_{tt}}$) cho lô hàng 120 MT bông có độ ẩm tiêu chuẩn quy định trong hợp đồng $W_{tc} = 10\\%$ và độ ẩm thực tế khi giao hàng $W_{tt} = 15\\%$.",
     "legalGround": "Công thức Khối lượng thương mại — Slide Chương 3 tr. 65",
     "explanation": "Độ ẩm thực tế cao hơn độ ẩm chuẩn -> 1 tấn hàng thực chứa nhiều nước hơn -> khối lượng thương mại thấp hơn khối lượng thực.",
@@ -13373,7 +13378,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Giáo trình GDTMQT Chương 3 — Điều khoản Phẩm chất (Slide tr. 69–70, 82)",
-    "title": "Câu 522: Điều khoản Phẩm chất (Quality):\nKhi nào áp dụng phương pháp xác định phẩm chất dựa vào mẫu hàng? Nêu các yêu cầu đối với mẫu hàng và nên dùng mẫu của bên nào.\nPhương pháp xác định phẩm chất dựa vào mô tả hàng hóa (by description) được áp dụng khi nào?",
+    "title": "Điều khoản Phẩm chất (Quality):\nKhi nào áp dụng phương pháp xác định phẩm chất dựa vào mẫu hàng? Nêu các yêu cầu đối với mẫu hàng và nên dùng mẫu của bên nào.\nPhương pháp xác định phẩm chất dựa vào mô tả hàng hóa (by description) được áp dụng khi nào?",
     "content": "**Điều khoản Phẩm chất (Quality):**\n* Khi nào áp dụng phương pháp xác định phẩm chất dựa vào mẫu hàng? Nêu các yêu cầu đối với mẫu hàng và nên dùng mẫu của bên nào.\n* Phương pháp xác định phẩm chất dựa vào mô tả hàng hóa (*by description*) được áp dụng khi nào?",
     "legalGround": "Giáo trình GDTMQT Chương 3 — Điều khoản Phẩm chất (Slide tr. 69–70, 82)",
     "explanation": "Ghi rõ mức độ tương thích (\"tương tự mẫu\" vs \"giống hệt mẫu\") để hạn chế tranh chấp khắt khe.",
@@ -13397,7 +13402,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 35(2)(d) CISG 1980 & Giáo trình GDTMQT (Slide tr. 98)",
-    "title": "Câu 523: Điều khoản Bao bì (Packing): Nếu hợp đồng chỉ quy định chung chung \"chất lượng bao bì phải phù hợp với phương thức vận tải\" thì cơ sở áp dụng và nhược điểm của cách quy định này là gì?",
+    "title": "Điều khoản Bao bì (Packing): Nếu hợp đồng chỉ quy định chung chung \"chất lượng bao bì phải phù hợp với phương thức vận tải\" thì cơ sở áp dụng và nhược điểm của cách quy định này là gì?",
     "content": "**Điều khoản Bao bì (Packing):** Nếu hợp đồng chỉ quy định chung chung *\"chất lượng bao bì phải phù hợp với phương thức vận tải\"* thì cơ sở áp dụng và nhược điểm của cách quy định này là gì?",
     "legalGround": "Điều 35(2)(d) CISG 1980 & Giáo trình GDTMQT (Slide tr. 98)",
     "explanation": "Khuyến nghị quy định cụ thể vật liệu, kích thước, số lớp, trọng lượng tịnh/cả bì và ký mã hiệu.",
@@ -13421,7 +13426,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 2, Điều 4, Điều 5 & Điều 7 Quy tắc UCP 600 (ICC) (Slide tr. 151)",
-    "title": "Câu 524: Tín dụng chứng từ (Documentary Credit — UCP 600): Thế nào là tín dụng chứng từ theo Điều 2 UCP 600? Phân tích tính chất không hủy ngang và cam kết độc lập của ngân hàng phát hành.",
+    "title": "Tín dụng chứng từ (Documentary Credit — UCP 600): Thế nào là tín dụng chứng từ theo Điều 2 UCP 600? Phân tích tính chất không hủy ngang và cam kết độc lập của ngân hàng phát hành.",
     "content": "**Tín dụng chứng từ (Documentary Credit — UCP 600):** Thế nào là tín dụng chứng từ theo Điều 2 UCP 600? Phân tích tính chất không hủy ngang và cam kết độc lập của ngân hàng phát hành.",
     "legalGround": "Điều 2, Điều 4, Điều 5 & Điều 7 Quy tắc UCP 600 (ICC) (Slide tr. 151)",
     "explanation": "Chứng minh vai trò cân bằng lợi ích và bảo đảm an toàn cao nhất cho cả nhà XK và nhà NK của phương thức L/C.",
@@ -13445,7 +13450,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Điều 294–296 Luật Thương mại 2005; Điều 79 CISG 1980; ICC Force Majeure 2020 (Slide tr. 172)",
-    "title": "Câu 525: Điều khoản Bất khả kháng (Force Majeure): Nêu quyền và nghĩa vụ của các bên khi xảy ra sự kiện bất khả kháng. Cơ quan nào có thẩm quyền cấp giấy xác nhận sự kiện bất khả kháng tại Việt Nam?",
+    "title": "Điều khoản Bất khả kháng (Force Majeure): Nêu quyền và nghĩa vụ của các bên khi xảy ra sự kiện bất khả kháng. Cơ quan nào có thẩm quyền cấp giấy xác nhận sự kiện bất khả kháng tại Việt Nam?",
     "content": "**Điều khoản Bất khả kháng (Force Majeure):** Nêu quyền và nghĩa vụ của các bên khi xảy ra sự kiện bất khả kháng. Cơ quan nào có thẩm quyền cấp giấy xác nhận sự kiện bất khả kháng tại Việt Nam?",
     "legalGround": "Điều 294–296 Luật Thương mại 2005; Điều 79 CISG 1980; ICC Force Majeure 2020 (Slide tr. 172)",
     "explanation": "Nếu không thông báo kịp thời theo Điều 295 LTM 2005, bên gặp BKK vẫn phải bồi thường thiệt hại phát sinh do chậm thông báo.",
@@ -13469,7 +13474,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 3)",
     "type": "essay",
     "lawReference": "Luật Trọng tài Thương mại 2010; Công ước New York 1958 (Slide tr. 179)",
-    "title": "Câu 526: Giải quyết tranh chấp — Tòa án hay Trọng tài? So sánh ưu, nhược điểm giữa giải quyết tranh chấp bằng Tòa án và Trọng tài thương mại theo các tiêu chí: tính chung thẩm, năng lực chuyên môn về TMQT, tính bảo mật, thời gian, chi phí và khả năng công nhận/thi hành phán quyết tại nước ngoài.",
+    "title": "Giải quyết tranh chấp — Tòa án hay Trọng tài? So sánh ưu, nhược điểm giữa giải quyết tranh chấp bằng Tòa án và Trọng tài thương mại theo các tiêu chí: tính chung thẩm, năng lực chuyên môn về TMQT, tính bảo mật, thời gian, chi phí và khả năng công nhận/thi hành phán quyết tại nước ngoài.",
     "content": "**Giải quyết tranh chấp — Tòa án hay Trọng tài?** So sánh ưu, nhược điểm giữa giải quyết tranh chấp bằng Tòa án và Trọng tài thương mại theo các tiêu chí: tính chung thẩm, năng lực chuyên môn về TMQT, tính bảo mật, thời gian, chi phí và khả năng công nhận/thi hành phán quyết tại nước ngoài.",
     "legalGround": "Luật Trọng tài Thương mại 2010; Công ước New York 1958 (Slide tr. 179)",
     "explanation": "Trong giao dịch TMQT, Trọng tài thương mại (như VIAC, SIAC, ICC) là lựa chọn ưu tiên vượt trội nhờ Công ước New York 1958.",
@@ -13493,7 +13498,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Bảo hiểm Hàng hóa Vận chuyển bằng Đường biển",
-    "title": "Câu 527: Những điều nào sau đây có thể làm tăng chi phí bảo hiểm cho hàng hóa đường biển:",
+    "title": "Những điều nào sau đây có thể làm tăng chi phí bảo hiểm cho hàng hóa đường biển:",
     "content": "Những điều nào sau đây có thể làm tăng chi phí bảo hiểm cho hàng hóa đường biển:",
     "options": [
       "Tàu trên 15 tuổi",
@@ -13519,7 +13524,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Điều 13 Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 528: Công ty X làm thủ tục nhập khẩu mặt hàng A vào Việt Nam và chờ xuất cho đối tác ở Trung Quốc. Theo quy định (Nghị định 69/2018/NĐ-CP), lô hàng này được lưu tại Việt Nam tối đa bao nhiêu ngày?",
+    "title": "Công ty X làm thủ tục nhập khẩu mặt hàng A vào Việt Nam và chờ xuất cho đối tác ở Trung Quốc. Theo quy định (Nghị định 69/2018/NĐ-CP), lô hàng này được lưu tại Việt Nam tối đa bao nhiêu ngày?",
     "content": "Công ty X làm thủ tục nhập khẩu mặt hàng A vào Việt Nam và chờ xuất cho đối tác ở Trung Quốc. Theo quy định (Nghị định 69/2018/NĐ-CP), lô hàng này được lưu tại Việt Nam tối đa bao nhiêu ngày?",
     "options": [
       "120 ngày, kể từ ngày hoàn thành thủ tục hải quan tạm nhập",
@@ -13545,7 +13550,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Tổ chức Thương mại Quốc tế — ICC",
-    "title": "Câu 529: Tổ chức quốc tế nào sau đây là ICC?",
+    "title": "Tổ chức quốc tế nào sau đây là ICC?",
     "content": "Tổ chức quốc tế nào sau đây là ICC?",
     "options": [
       "Ủy ban Thương mại Quốc tế",
@@ -13571,7 +13576,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Hải quan 2014 & Thông tư 38/2015/TT-BTC — Phân luồng Hải quan",
-    "title": "Câu 530: Khi kết quả phân luồng kiểm tra hải quan là Luồng Vàng (Yellow Lane), điều này có nghĩa là gì?",
+    "title": "Khi kết quả phân luồng kiểm tra hải quan là Luồng Vàng (Yellow Lane), điều này có nghĩa là gì?",
     "content": "Khi kết quả phân luồng kiểm tra hải quan là Luồng Vàng (Yellow Lane), điều này có nghĩa là gì?",
     "options": [
       "Hồ sơ chứng từ phải được cơ quan Hải quan kiểm tra chi tiết",
@@ -13597,7 +13602,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Hải quan 2014 — Hệ thống phân luồng VNACCS/VCIS",
-    "title": "Câu 531: Khi làm thủ tục thông quan xuất nhập khẩu, sau khi tiếp nhận và xử lý hồ sơ của doanh nghiệp, cơ quan hải quan phân luồng vàng, điều này có nghĩa là:",
+    "title": "Khi làm thủ tục thông quan xuất nhập khẩu, sau khi tiếp nhận và xử lý hồ sơ của doanh nghiệp, cơ quan hải quan phân luồng vàng, điều này có nghĩa là:",
     "content": "Khi làm thủ tục thông quan xuất nhập khẩu, sau khi tiếp nhận và xử lý hồ sơ của doanh nghiệp, cơ quan hải quan phân luồng vàng, điều này có nghĩa là:",
     "options": [
       "Kiểm tra chi tiết hồ sơ, kiểm tra thực tế hàng hóa",
@@ -13623,7 +13628,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
-    "title": "Câu 532: Người lao động Việt Nam đi làm việc ở nước ngoài phải nộp các khoản tiền và các khoản phí nào?",
+    "title": "Người lao động Việt Nam đi làm việc ở nước ngoài phải nộp các khoản tiền và các khoản phí nào?",
     "content": "Người lao động Việt Nam đi làm việc ở nước ngoài phải nộp các khoản tiền và các khoản phí nào?",
     "options": [
       "Ký quỹ, phí dịch vụ, quỹ hỗ trợ việc làm ngoài nước, toàn bộ các khoản chi phí trực tiếp liên quan đến người lao động.",
@@ -13649,7 +13654,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Quản lý Ngoại thương 2017 & Nghị định 69/2018/NĐ-CP",
-    "title": "Câu 533: Xin giấy phép xuất khẩu hàng hóa:",
+    "title": "Xin giấy phép xuất khẩu hàng hóa:",
     "content": "Xin giấy phép xuất khẩu hàng hóa:",
     "options": [
       "Tùy theo sự thỏa thuận trong hợp đồng mua bán hàng hóa quốc tế",
@@ -13675,7 +13680,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Bảo vệ và Kiểm dịch Thực vật 2013",
-    "title": "Câu 534: Kiểm dịch thực vật đối với hàng hóa xuất khẩu, nhập khẩu:",
+    "title": "Kiểm dịch thực vật đối với hàng hóa xuất khẩu, nhập khẩu:",
     "content": "Kiểm dịch thực vật đối với hàng hóa xuất khẩu, nhập khẩu:",
     "options": [
       "Là việc làm bắt buộc đối với hàng hóa xuất khẩu, nhập khẩu có nguồn gốc từ thực vật và sản phẩm thực vật",
@@ -13701,7 +13706,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Tổ chức thực hiện hợp đồng Xuất/Nhập khẩu, Thuê tàu, Bảo hiểm & Thủ tục hải quan",
     "type": "multiple_choice",
     "lawReference": "Luật Hải quan Việt Nam 2014",
-    "title": "Câu 535: Thủ tục hải quan xuất khẩu hoặc nhập khẩu hàng hóa:",
+    "title": "Thủ tục hải quan xuất khẩu hoặc nhập khẩu hàng hóa:",
     "content": "Thủ tục hải quan xuất khẩu hoặc nhập khẩu hàng hóa:",
     "options": [
       "Là việc làm bắt buộc đối với bất kỳ lô hàng xuất khẩu hoặc nhập khẩu hàng hóa nào",
@@ -13727,7 +13732,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Quy tắc CPT",
-    "title": "Câu 536: (...) có nghĩa là người bán có nghĩa vụ ký hợp đồng vận chuyển để đưa hàng hóa đến đích đã nêu và người bán không cung cấp chứng từ bảo hiểm. Mọi rủi ro được chuyển từ người bán sang người mua sau khi người bán giao hàng cho người vận chuyển đầu tiên tại địa điểm giao hàng.",
+    "title": "(...) có nghĩa là người bán có nghĩa vụ ký hợp đồng vận chuyển để đưa hàng hóa đến đích đã nêu và người bán không cung cấp chứng từ bảo hiểm. Mọi rủi ro được chuyển từ người bán sang người mua sau khi người bán giao hàng cho người vận chuyển đầu tiên tại địa điểm giao hàng.",
     "content": "(...) có nghĩa là người bán có nghĩa vụ ký hợp đồng vận chuyển để đưa hàng hóa đến đích đã nêu và người bán không cung cấp chứng từ bảo hiểm. Mọi rủi ro được chuyển từ người bán sang người mua sau khi người bán giao hàng cho người vận chuyển đầu tiên tại địa điểm giao hàng.",
     "options": [
       "CIP",
@@ -13753,7 +13758,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Bộ luật Hàng hải 2015 — 3 Chức năng của Vận đơn đường biển (Marine B/L)",
-    "title": "Câu 537: Vận đơn hàng hải có vai trò: (i) Xác nhận việc người vận chuyển đã nhận hàng; (ii) Bằng chứng của hợp đồng vận chuyển; (iii) Chứng từ sở hữu hàng hóa; (iv) Bằng chứng của hợp đồng giữa người bán và đại lý giao nhận?",
+    "title": "Vận đơn hàng hải có vai trò: (i) Xác nhận việc người vận chuyển đã nhận hàng; (ii) Bằng chứng của hợp đồng vận chuyển; (iii) Chứng từ sở hữu hàng hóa; (iv) Bằng chứng của hợp đồng giữa người bán và đại lý giao nhận?",
     "content": "Vận đơn hàng hải có vai trò: (i) Xác nhận việc người vận chuyển đã nhận hàng; (ii) Bằng chứng của hợp đồng vận chuyển; (iii) Chứng từ sở hữu hàng hóa; (iv) Bằng chứng của hợp đồng giữa người bán và đại lý giao nhận?",
     "options": [
       "Chỉ ý (i)",
@@ -13779,7 +13784,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "UCP 600 Điều 19–25 — Phân biệt Chứng từ vận tải & FCR",
-    "title": "Câu 538: Cái nào sau đây không phải là chứng từ vận tải?",
+    "title": "Cái nào sau đây không phải là chứng từ vận tải?",
     "content": "Cái nào sau đây không phải là chứng từ vận tải?",
     "options": [
       "Vận đơn đã nhận hàng để xếp (Received for shipment B/L)",
@@ -13805,7 +13810,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "UCP 600 Điều 27 — Vận đơn không hoàn hảo (Unclean/Foul B/L)",
-    "title": "Câu 539: Điều khoản hoặc ghi chú nào sau đây xuất hiện trên mặt trước của chứng từ vận tải sẽ ngăn cản ngân hàng phát hành chấp nhận chứng từ theo thư tín dụng?",
+    "title": "Điều khoản hoặc ghi chú nào sau đây xuất hiện trên mặt trước của chứng từ vận tải sẽ ngăn cản ngân hàng phát hành chấp nhận chứng từ theo thư tín dụng?",
     "content": "Điều khoản hoặc ghi chú nào sau đây xuất hiện trên mặt trước của chứng từ vận tải sẽ ngăn cản ngân hàng phát hành chấp nhận chứng từ theo thư tín dụng?",
     "options": [
       "Vật liệu dễ cháy hoặc có khả năng gây nổ",
@@ -13831,7 +13836,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "cloze",
     "lawReference": "Công ước Montreal 1999 & UCP 600 Điều 23 — Vận đơn Hàng không (AWB)",
-    "title": "Câu 540: Trong các chứng từ vận tải sau đây, chứng từ nào KHÔNG phải là chứng từ sở hữu hàng hóa?",
+    "title": "Trong các chứng từ vận tải sau đây, chứng từ nào KHÔNG phải là chứng từ sở hữu hàng hóa?",
     "content": "Trong các chứng từ vận tải sau đây, chứng từ nào KHÔNG phải là chứng từ sở hữu hàng hóa?",
     "clozeTemplate": "Trong các chứng từ vận tải chính (giữa Vận đơn đường biển và Vận đơn hàng không), chứng từ KHÔNG phải là chứng từ sở hữu hàng hóa là {{1}}.",
     "clozeBlanks": [
@@ -13864,7 +13869,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Trường hợp KHÔNG nên dùng EXW",
-    "title": "Câu 541: EXW có thể KHÔNG hữu ích cho loại hình hoạt động quốc tế nào?",
+    "title": "EXW có thể KHÔNG hữu ích cho loại hình hoạt động quốc tế nào?",
     "content": "EXW có thể KHÔNG hữu ích cho loại hình hoạt động quốc tế nào?",
     "options": [
       "Nhập khẩu/xuất khẩu lần đầu của các công ty có rất ít kinh nghiệm và kiến thức về thương mại quốc tế.",
@@ -13890,7 +13895,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "URC 522 — Nhờ thu Trả tiền trao chứng từ (D/P)",
-    "title": "Câu 542: Nhờ thu D/P có nghĩa là:",
+    "title": "Nhờ thu D/P có nghĩa là:",
     "content": "Nhờ thu D/P có nghĩa là:",
     "options": [
       "Để được nhận bộ chứng từ nhận hàng, buyer phải ký chấp nhận hối phiếu do seller ký phát",
@@ -13916,7 +13921,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Incoterms® 2020 — Giới hạn của EXW",
-    "title": "Câu 543: Điều kiện EXW không nên sử dụng trong trường hợp:",
+    "title": "Điều kiện EXW không nên sử dụng trong trường hợp:",
     "content": "Điều kiện EXW không nên sử dụng trong trường hợp:",
     "options": [
       "Người bán thiếu kinh nghiệm và kỹ năng trong giao thương quốc tế",
@@ -13942,7 +13947,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "UCP 600 & Luật Các công cụ chuyển nhượng — Hối phiếu trong L/C",
-    "title": "Câu 544: Trong phương thức thanh toán bằng L/C:",
+    "title": "Trong phương thức thanh toán bằng L/C:",
     "content": "Trong phương thức thanh toán bằng L/C:",
     "options": [
       "Hối phiếu được ký phát đòi tiền người xuất khẩu",
@@ -13968,7 +13973,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "UCP 600 Điều 27 — Phê chú làm mất tính hoàn hảo của Vận đơn",
-    "title": "Câu 545: Phê chú nào của thuyền trưởng làm mất đi tính hoàn hảo của vận đơn?",
+    "title": "Phê chú nào của thuyền trưởng làm mất đi tính hoàn hảo của vận đơn?",
     "content": "Phê chú nào của thuyền trưởng làm mất đi tính hoàn hảo của vận đơn?",
     "options": [
       "Không biết số lượng hàng trong bao bì",
@@ -13994,7 +13999,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "URC 522 — Hối phiếu trong Nhờ thu kèm chứng từ",
-    "title": "Câu 546: Trong phương thức thanh toán nhờ thu kèm chứng từ:",
+    "title": "Trong phương thức thanh toán nhờ thu kèm chứng từ:",
     "content": "Trong phương thức thanh toán nhờ thu kèm chứng từ:",
     "options": [
       "Hối phiếu được ký phát đòi tiền người XK",
@@ -14020,7 +14025,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "UCP 600 Điều 26(b) & Điều 27 — Phê chú không làm mất tính hoàn hảo B/L",
-    "title": "Câu 547: Phê chú nào của thuyền trưởng không làm mất đi tính hoàn hảo của vận đơn?",
+    "title": "Phê chú nào của thuyền trưởng không làm mất đi tính hoàn hảo của vận đơn?",
     "content": "Phê chú nào của thuyền trưởng không làm mất đi tính hoàn hảo của vận đơn?",
     "options": [
       "Không biết số lượng hàng trong bao bì",
@@ -14046,7 +14051,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Nghiệp vụ Kinh doanh Tái xuất / Chuyển khẩu",
-    "title": "Câu 548: Khi tiến hành kinh doanh chuyển khẩu công khai, người tái xuất bắt buộc phải thay thế:",
+    "title": "Khi tiến hành kinh doanh chuyển khẩu công khai, người tái xuất bắt buộc phải thay thế:",
     "content": "Khi tiến hành kinh doanh chuyển khẩu công khai, người tái xuất bắt buộc phải thay thế:",
     "options": [
       "Hóa đơn thương mại (commercial invoice)",
@@ -14071,7 +14076,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Bộ luật Hàng hải 2015 — Chức năng đặc thù của Vận đơn đường biển",
-    "title": "Câu 549: Chức năng quan trọng nhất của vận đơn đường biển (B/L):",
+    "title": "Chức năng quan trọng nhất của vận đơn đường biển (B/L):",
     "content": "Chức năng quan trọng nhất của vận đơn đường biển (B/L):",
     "options": [
       "Là biên lai nhận hàng của người chuyên chở",
@@ -14097,7 +14102,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "true_false",
     "lawReference": "UCP 600 — Người bị ký phát (Drawee) trên Hối phiếu L/C",
-    "title": "Câu 550: Hối phiếu trong phương thức tín dụng chứng từ ký phát đòi tiền người nhập khẩu.",
+    "title": "Hối phiếu trong phương thức tín dụng chứng từ ký phát đòi tiền người nhập khẩu.",
     "content": "Hối phiếu trong phương thức tín dụng chứng từ ký phát đòi tiền người nhập khẩu.",
     "correctBool": false,
     "legalGround": "UCP 600 — Người bị ký phát (Drawee) trên Hối phiếu L/C",
@@ -14116,7 +14121,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "So sánh Vận đơn đường biển (B/L) và các chứng từ vận tải khác (AWB, CMR, RWB)",
-    "title": "Câu 551: Chức năng khác biệt của vận đơn đường biển (B/L) so với các phương thức vận tải khác:",
+    "title": "Chức năng khác biệt của vận đơn đường biển (B/L) so với các phương thức vận tải khác:",
     "content": "Chức năng khác biệt của vận đơn đường biển (B/L) so với các phương thức vận tải khác:",
     "options": [
       "Là biên lai nhận hàng của người chuyên chở",
@@ -14142,7 +14147,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "true_false",
     "lawReference": "URC 522 — Hối phiếu trong Nhờ thu kèm chứng từ",
-    "title": "Câu 552: Hối phiếu trong phương thức nhờ thu kèm chứng từ ký phát đòi tiền người nhập khẩu.",
+    "title": "Hối phiếu trong phương thức nhờ thu kèm chứng từ ký phát đòi tiền người nhập khẩu.",
     "content": "Hối phiếu trong phương thức nhờ thu kèm chứng từ ký phát đòi tiền người nhập khẩu.",
     "correctBool": true,
     "legalGround": "URC 522 — Hối phiếu trong Nhờ thu kèm chứng từ",
@@ -14161,7 +14166,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "URC 522 Điều 2 — Phân biệt Chứng từ Tài chính & Chứng từ Thương mại",
-    "title": "Câu 553: Chứng từ nào sau đây là chứng từ tài chính (financial document)?",
+    "title": "Chứng từ nào sau đây là chứng từ tài chính (financial document)?",
     "content": "Chứng từ nào sau đây là chứng từ tài chính (financial document)?",
     "options": [
       "Hóa đơn thương mại (Commercial invoice)",
@@ -14187,7 +14192,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Luật Các công cụ chuyển nhượng & UCP 600 — Hối phiếu trả ngay",
-    "title": "Câu 554: Hối phiếu trả ngay (\"At sight Bill of Exchange\") có nghĩa là gì?",
+    "title": "Hối phiếu trả ngay (\"At sight Bill of Exchange\") có nghĩa là gì?",
     "content": "Hối phiếu trả ngay (\"At sight Bill of Exchange\") có nghĩa là gì?",
     "options": [
       "Người bị ký phát không có quyền từ chối thanh toán",
@@ -14213,7 +14218,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Công ước Montreal 1999 & UCP 600 Điều 23 — Đặc điểm của AWB",
-    "title": "Câu 555: Nhận định nào sau đây KHÔNG ĐÚNG về Vận đơn hàng không (Air Waybill — AWB)?",
+    "title": "Nhận định nào sau đây KHÔNG ĐÚNG về Vận đơn hàng không (Air Waybill — AWB)?",
     "content": "Nhận định nào sau đây KHÔNG ĐÚNG về Vận đơn hàng không (Air Waybill — AWB)?",
     "options": [
       "AWB là biên lai xác nhận hãng hàng không đã nhận hàng.",
@@ -14239,7 +14244,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Chứng từ ngoại thương & Vận đơn (B/L, AWB, C/O, Invoice, Packing List, Hối phiếu)",
     "type": "multiple_choice",
     "lawReference": "Nghị định 31/2018/NĐ-CP — Cơ quan cấp C/O tại Việt Nam",
-    "title": "Câu 556: Giấy chứng nhận xuất xứ hàng hóa (C/O) được cấp bởi:",
+    "title": "Giấy chứng nhận xuất xứ hàng hóa (C/O) được cấp bởi:",
     "content": "Giấy chứng nhận xuất xứ hàng hóa (C/O) được cấp bởi:",
     "options": [
       "Ban quản lý khu chế xuất",
@@ -14265,7 +14270,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Điều 308–314 Luật Thương mại Việt Nam 2005 (Slide tr. 4)",
-    "title": "Câu 557: Chế tài vi phạm hợp đồng: Khi nào một bên được quyền áp dụng chế tài tạm ngừng, đình chỉ hoặc hủy bỏ hợp đồng ngoại thương?",
+    "title": "Chế tài vi phạm hợp đồng: Khi nào một bên được quyền áp dụng chế tài tạm ngừng, đình chỉ hoặc hủy bỏ hợp đồng ngoại thương?",
     "content": "**Chế tài vi phạm hợp đồng:** Khi nào một bên được quyền áp dụng chế tài tạm ngừng, đình chỉ hoặc hủy bỏ hợp đồng ngoại thương?",
     "legalGround": "Điều 308–314 Luật Thương mại Việt Nam 2005 (Slide tr. 4)",
     "explanation": "Bên áp dụng chế tài phải thông báo ngay cho bên kia biết; nếu không thông báo gây thiệt hại thì phải bồi thường.",
@@ -14289,7 +14294,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "UCP 600 & Quy trình thực hiện HĐ xuất khẩu thanh toán L/C (Slide tr. 7, 10, 48)",
-    "title": "Câu 558: Kiểm tra L/C & Chuẩn bị thanh toán (Xuất khẩu / Nhập khẩu):\nTrong trường hợp thanh toán bằng L/C, người xuất khẩu cần kiểm tra những nội dung gì ngay khi nhận L/C?\nBài tập tính thời hạn mở L/C: Một công ty Việt Nam xuất khẩu hàng đi Pháp, ngày giao hàng quy định là 31/12/2020 (biết cần 48 giờ cho ngân hàng mở và chuyển L/C, 24 giờ cho ngân hàng thông báo chuyển L/C cho nhà XK, cộng thời gian kiểm tra và chuẩn bị hàng). Xác định mốc ngày mở L/C phù hợp.\nTrong thanh toán bằng L/C, nếu người xuất khẩu không thể chuẩn bị được bộ chứng từ đúng như quy định của L/C thì nên xử lý như thế nào?",
+    "title": "Kiểm tra L/C & Chuẩn bị thanh toán (Xuất khẩu / Nhập khẩu):\nTrong trường hợp thanh toán bằng L/C, người xuất khẩu cần kiểm tra những nội dung gì ngay khi nhận L/C?\nBài tập tính thời hạn mở L/C: Một công ty Việt Nam xuất khẩu hàng đi Pháp, ngày giao hàng quy định là 31/12/2020 (biết cần 48 giờ cho ngân hàng mở và chuyển L/C, 24 giờ cho ngân hàng thông báo chuyển L/C cho nhà XK, cộng thời gian kiểm tra và chuẩn bị hàng). Xác định mốc ngày mở L/C phù hợp.\nTrong thanh toán bằng L/C, nếu người xuất khẩu không thể chuẩn bị được bộ chứng từ đúng như quy định của L/C thì nên xử lý như thế nào?",
     "content": "**Kiểm tra L/C & Chuẩn bị thanh toán (Xuất khẩu / Nhập khẩu):**\n* Trong trường hợp thanh toán bằng L/C, người xuất khẩu cần kiểm tra những nội dung gì ngay khi nhận L/C?\n* *Bài tập tính thời hạn mở L/C:* Một công ty Việt Nam xuất khẩu hàng đi Pháp, ngày giao hàng quy định là 31/12/2020 (biết cần 48 giờ cho ngân hàng mở và chuyển L/C, 24 giờ cho ngân hàng thông báo chuyển L/C cho nhà XK, cộng thời gian kiểm tra và chuẩn bị hàng). Xác định mốc ngày mở L/C phù hợp.\n* Trong thanh toán bằng L/C, nếu người xuất khẩu không thể chuẩn bị được bộ chứng từ đúng như quy định của L/C thì nên xử lý như thế nào?",
     "legalGround": "UCP 600 & Quy trình thực hiện HĐ xuất khẩu thanh toán L/C (Slide tr. 7, 10, 48)",
     "explanation": "Kiểm tra L/C kỹ ngay khi nhận và tu chỉnh trước khi giao hàng là nguyên tắc vàng tránh bị từ chối thanh toán.",
@@ -14313,7 +14318,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Quy trình tổ chức thực hiện HĐ ngoại thương — Chương 4 (Slide tr. 16–17, 19, 63)",
-    "title": "Câu 559: Đóng gói, Ký mã hiệu & Giám định hàng hóa:\nNhững nhân tố nào cần quan tâm khi tiến hành đóng gói bao bì hàng xuất khẩu? Mục đích của việc kẻ ký mã hiệu (marking) là gì?\nTại sao phải kiểm tra, giám định hàng hóa xuất/nhập khẩu? Ai yêu cầu và ai thực hiện việc kiểm tra, giám định?",
+    "title": "Đóng gói, Ký mã hiệu & Giám định hàng hóa:\nNhững nhân tố nào cần quan tâm khi tiến hành đóng gói bao bì hàng xuất khẩu? Mục đích của việc kẻ ký mã hiệu (marking) là gì?\nTại sao phải kiểm tra, giám định hàng hóa xuất/nhập khẩu? Ai yêu cầu và ai thực hiện việc kiểm tra, giám định?",
     "content": "**Đóng gói, Ký mã hiệu & Giám định hàng hóa:**\n* Những nhân tố nào cần quan tâm khi tiến hành đóng gói bao bì hàng xuất khẩu? Mục đích của việc kẻ ký mã hiệu (*marking*) là gì?\n* Tại sao phải kiểm tra, giám định hàng hóa xuất/nhập khẩu? Ai yêu cầu và ai thực hiện việc kiểm tra, giám định?",
     "legalGround": "Quy trình tổ chức thực hiện HĐ ngoại thương — Chương 4 (Slide tr. 16–17, 19, 63)",
     "explanation": "Đóng gói và giám định chuẩn xác giúp giảm thiểu tổn thất vận tải và tạo chứng cứ vững chắc khi tranh chấp.",
@@ -14337,7 +14342,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Incoterms® 2020 & Nghiệp vụ Thuê tàu biển (Slide tr. 25, 27–28)",
-    "title": "Câu 560: Thuê tàu & Mua bảo hiểm:\nKhi nào người bán phải thuê phương tiện vận tải và khi nào người bán phải mua bảo hiểm? Phân biệt thuê tàu chợ (Liner) và thuê tàu chuyến (Voyage Charter).",
+    "title": "Thuê tàu & Mua bảo hiểm:\nKhi nào người bán phải thuê phương tiện vận tải và khi nào người bán phải mua bảo hiểm? Phân biệt thuê tàu chợ (Liner) và thuê tàu chuyến (Voyage Charter).",
     "content": "**Thuê tàu & Mua bảo hiểm:**\n* Khi nào người bán phải thuê phương tiện vận tải và khi nào người bán phải mua bảo hiểm? Phân biệt thuê tàu chợ (*Liner*) và thuê tàu chuyến (*Voyage Charter*).",
     "legalGround": "Incoterms® 2020 & Nghiệp vụ Thuê tàu biển (Slide tr. 25, 27–28)",
     "explanation": "Chọn sai hình thức thuê tàu sẽ làm đội chi phí logistics và phát sinh rủi ro phạt lưu tàu (Demurrage).",
@@ -14361,7 +14366,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Luật Hải quan 2014; Thông tư 38/2015/TT-BTC & TT 39/2018/TT-BTC (Slide tr. 35)",
-    "title": "Câu 561: Thủ tục hải quan: Khi làm thủ tục hải quan xuất/nhập khẩu, nhân viên cần chuẩn bị và nộp những loại giấy tờ, chứng từ gì?",
+    "title": "Thủ tục hải quan: Khi làm thủ tục hải quan xuất/nhập khẩu, nhân viên cần chuẩn bị và nộp những loại giấy tờ, chứng từ gì?",
     "content": "**Thủ tục hải quan:** Khi làm thủ tục hải quan xuất/nhập khẩu, nhân viên cần chuẩn bị và nộp những loại giấy tờ, chứng từ gì?",
     "legalGround": "Luật Hải quan 2014; Thông tư 38/2015/TT-BTC & TT 39/2018/TT-BTC (Slide tr. 35)",
     "explanation": "Chuẩn bị đồng bộ bộ chứng từ trước khi tàu cập cảng giúp tránh phí lưu container/lưu bãi (DEM/DET).",
@@ -14385,7 +14390,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Nghiệp vụ Nhận hàng & Khiếu nại Nhập khẩu — Chương 4 (Slide tr. 60, 64)",
-    "title": "Câu 562: Nhận hàng & Khiếu nại nhập khẩu:\nKhi mở hầm hàng hoặc mở container tại cảng đến cần có sự chứng kiến của những bên nào?\nKhi phát hiện tổn thất hàng hóa nhập khẩu nhưng không chắc chắn về đối tượng chịu trách nhiệm khiếu nại, doanh nghiệp nên làm gì?",
+    "title": "Nhận hàng & Khiếu nại nhập khẩu:\nKhi mở hầm hàng hoặc mở container tại cảng đến cần có sự chứng kiến của những bên nào?\nKhi phát hiện tổn thất hàng hóa nhập khẩu nhưng không chắc chắn về đối tượng chịu trách nhiệm khiếu nại, doanh nghiệp nên làm gì?",
     "content": "**Nhận hàng & Khiếu nại nhập khẩu:**\n* Khi mở hầm hàng hoặc mở container tại cảng đến cần có sự chứng kiến của những bên nào?\n* Khi phát hiện tổn thất hàng hóa nhập khẩu nhưng không chắc chắn về đối tượng chịu trách nhiệm khiếu nại, doanh nghiệp nên làm gì?",
     "legalGround": "Nghiệp vụ Nhận hàng & Khiếu nại Nhập khẩu — Chương 4 (Slide tr. 60, 64)",
     "explanation": "Gửi thư dự kháng kịp thời và thu thập biên bản giám định khách quan là điều kiện tiên quyết để đòi bồi thường thành công.",
@@ -14409,7 +14414,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Chương 5 — Hệ thống Chứng từ trong TMQT (Slide tr. 65, 68, 71, 73–75)",
-    "title": "Câu 563: Hệ thống chứng từ hàng hóa: Nêu mục đích sử dụng, trường hợp cần dùng và người lập của từng chứng từ sau: (a) Hóa đơn thương mại (Commercial Invoice); (b) Phiếu đóng gói (Packing List); (c) Giấy chứng nhận phẩm chất (C/Q); (d) Giấy chứng nhận số lượng/trọng lượng (C/W); (e) Giấy chứng nhận xuất xứ (C/O — tổ chức cấp và các Form C/O).",
+    "title": "Hệ thống chứng từ hàng hóa: Nêu mục đích sử dụng, trường hợp cần dùng và người lập của từng chứng từ sau: (a) Hóa đơn thương mại (Commercial Invoice); (b) Phiếu đóng gói (Packing List); (c) Giấy chứng nhận phẩm chất (C/Q); (d) Giấy chứng nhận số lượng/trọng lượng (C/W); (e) Giấy chứng nhận xuất xứ (C/O — tổ chức cấp và các Form C/O).",
     "content": "**Hệ thống chứng từ hàng hóa:** Nêu mục đích sử dụng, trường hợp cần dùng và người lập của từng chứng từ sau: (a) Hóa đơn thương mại (*Commercial Invoice*); (b) Phiếu đóng gói (*Packing List*); (c) Giấy chứng nhận phẩm chất (*C/Q*); (d) Giấy chứng nhận số lượng/trọng lượng (*C/W*); (e) Giấy chứng nhận xuất xứ (*C/O* — tổ chức cấp và các Form C/O).",
     "legalGround": "Chương 5 — Hệ thống Chứng từ trong TMQT (Slide tr. 65, 68, 71, 73–75)",
     "explanation": "Mọi chứng từ trong bộ chứng từ thanh toán L/C phải thống nhất dữ liệu với nhau theo Điều 14(d) UCP 600.",
@@ -14433,7 +14438,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Điều 27 UCP 600 & ISBP 745 — Clean Transport Document (Slide tr. 81)",
-    "title": "Câu 564: Bài tập nhận diện Vận đơn sạch (Clean B/L) hay Vận đơn không sạch (Unclean B/L): Xác định các ghi chú sau trên vận đơn đường biển làm vận đơn trở thành Sạch (Clean) hay Không sạch (Unclean):\n\"Some bags torn\" (Một số bao bị rách)\n\"Case No. 12 missing\" (Thiếu kiện số 12)\n\"Five boxes broken\" (Năm thùng bị vỡ)\n\"Secondhand cases\" (Thùng đã qua sử dụng)\n\"Packing may not be sufficient for the sea journey\" (Bao bì có thể không đủ tiêu chuẩn đi biển)\n\"Packing is not sufficient for the sea journey\" (Bao bì không đủ tiêu chuẩn đi biển)",
+    "title": "Bài tập nhận diện Vận đơn sạch (Clean B/L) hay Vận đơn không sạch (Unclean B/L): Xác định các ghi chú sau trên vận đơn đường biển làm vận đơn trở thành Sạch (Clean) hay Không sạch (Unclean):\n\"Some bags torn\" (Một số bao bị rách)\n\"Case No. 12 missing\" (Thiếu kiện số 12)\n\"Five boxes broken\" (Năm thùng bị vỡ)\n\"Secondhand cases\" (Thùng đã qua sử dụng)\n\"Packing may not be sufficient for the sea journey\" (Bao bì có thể không đủ tiêu chuẩn đi biển)\n\"Packing is not sufficient for the sea journey\" (Bao bì không đủ tiêu chuẩn đi biển)",
     "content": "**Bài tập nhận diện Vận đơn sạch (Clean B/L) hay Vận đơn không sạch (Unclean B/L):** Xác định các ghi chú sau trên vận đơn đường biển làm vận đơn trở thành *Sạch (Clean)* hay *Không sạch (Unclean)*:\n* *\"Some bags torn\" (Một số bao bị rách)*\n* *\"Case No. 12 missing\" (Thiếu kiện số 12)*\n* *\"Five boxes broken\" (Năm thùng bị vỡ)*\n* *\"Secondhand cases\" (Thùng đã qua sử dụng)*\n* *\"Packing may not be sufficient for the sea journey\" (Bao bì có thể không đủ tiêu chuẩn đi biển)*\n* *\"Packing is not sufficient for the sea journey\" (Bao bì không đủ tiêu chuẩn đi biển)*",
     "legalGround": "Điều 27 UCP 600 & ISBP 745 — Clean Transport Document (Slide tr. 81)",
     "explanation": "Chỉ các phê chú khẳng định dứt khoát tình trạng hư hỏng/khuyết tật mới biến B/L thành Unclean B/L.",
@@ -14457,7 +14462,7 @@ export const GDTMQT_QUESTIONS: Question[] = [
     "topic": "Câu hỏi ôn tập & thảo luận từ Slide bài giảng (Chương 4 & 5)",
     "type": "essay",
     "lawReference": "Điều 20, Điều 23 & Điều 28 UCP 600 (Slide tr. 83, 88)",
-    "title": "Câu 565: Chứng từ vận tải & Bảo hiểm:\nPhân biệt sự khác nhau cơ bản giữa Vận đơn đường biển (Marine B/L) và Vận đơn hàng không (Air Waybill — AWB).\nPhân biệt sự khác nhau giữa Đơn bảo hiểm (Insurance Policy) và Giấy chứng nhận bảo hiểm (Insurance Certificate).",
+    "title": "Chứng từ vận tải & Bảo hiểm:\nPhân biệt sự khác nhau cơ bản giữa Vận đơn đường biển (Marine B/L) và Vận đơn hàng không (Air Waybill — AWB).\nPhân biệt sự khác nhau giữa Đơn bảo hiểm (Insurance Policy) và Giấy chứng nhận bảo hiểm (Insurance Certificate).",
     "content": "**Chứng từ vận tải & Bảo hiểm:**\n* Phân biệt sự khác nhau cơ bản giữa Vận đơn đường biển (*Marine B/L*) và Vận đơn hàng không (*Air Waybill — AWB*).\n* Phân biệt sự khác nhau giữa Đơn bảo hiểm (*Insurance Policy*) và Giấy chứng nhận bảo hiểm (*Insurance Certificate*).",
     "legalGround": "Điều 20, Điều 23 & Điều 28 UCP 600 (Slide tr. 83, 88)",
     "explanation": "Nắm chắc quy tắc Điều 28(d) UCP 600 giúp tránh bất hợp lệ khi xuất trình chứng từ bảo hiểm.",

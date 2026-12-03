@@ -1306,7 +1306,7 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
             {/* Active Question Workspace */}
             <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-6 sm:p-9 space-y-6">
               <h2 className="type-heading text-[var(--ink-primary)] whitespace-pre-line">
-                {currentQ.title}
+                {stripQuestionNumberPrefix(currentQ.title)}
               </h2>
 
               {currentQ.content && !isContentDuplicatedInTitle(currentQ.title, currentQ.content) && (

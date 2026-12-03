@@ -20,7 +20,7 @@ import { TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
 import { GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
 import { Question, QuestionType, ChapterId, GeminiEvaluation, SubjectId } from '../../types';
 import { UserStudyData, SavedQuestionState } from '../../utils/storage';
-import { randomizeQuestions, isContentDuplicatedInTitle } from '../../utils/questionUtils';
+import { randomizeQuestions, isContentDuplicatedInTitle, stripQuestionNumberPrefix } from '../../utils/questionUtils';
 import { AppSettings, DEFAULT_APP_SETTINGS } from '../../utils/settingsStorage';
 import {
   DEFAULT_SHORTCUT_CONFIG,
@@ -596,7 +596,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          questionTitle: activeQuestion.title,
+          questionTitle: stripQuestionNumberPrefix(activeQuestion.title),
           questionPrompt: activeQuestion.content,
           modelAnswer: activeQuestion.modelAnswer || '',
           legalGround: activeQuestion.legalGround || '',
@@ -1435,7 +1435,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                                 }`}
                               >
                                 <div className="min-w-0">
-                                  <div className="type-sm truncate leading-snug">{q.title}</div>
+                                  <div className="type-sm truncate leading-snug">{stripQuestionNumberPrefix(q.title)}</div>
                                   <div className="type-sm text-[var(--ink-muted)] font-normal truncate opacity-85">
                                     {typeLabels[q.type]}
                                   </div>
@@ -1554,7 +1554,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                   <header className="flex items-start justify-between gap-4 pb-5 border-b border-[var(--border-hairline)]">
                     <div className="space-y-2 min-w-0 max-w-[65ch]">
                       <h1 className="type-page-title text-[var(--ink-primary)] whitespace-pre-line">
-                        {activeQuestion.title}
+                        {stripQuestionNumberPrefix(activeQuestion.title)}
                       </h1>
                       <p className="type-sm text-[var(--ink-muted)]">
                         {activeQuestion.lawReference}
@@ -2053,7 +2053,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                         <div className="space-y-1 min-w-0 max-w-[65ch]">
                           <h2 className="type-heading text-[var(--ink-primary)] whitespace-pre-line">
                             <span className="text-[var(--ink-muted)] tabular-nums mr-2">{vIdx + 1}.</span>
-                            {q.title}
+                            {stripQuestionNumberPrefix(q.title)}
                           </h2>
                           <p className="type-sm text-[var(--ink-muted)]">
                             {typeLabels[q.type]} · {q.lawReference}
