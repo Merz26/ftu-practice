@@ -22,14 +22,20 @@ import {
   XCircle,
 } from 'lucide-react';
 import { GameRoom, Player, RoomConfig, PlayerAnswer, QuestionType, ChapterId, SubjectId } from '../../types';
-import { CHAPTERS, QUESTIONS } from '../../data/ipLawData';
-import { IMK_CHAPTERS, IMK_QUESTIONS } from '../../data/imkData';
-import { TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
-import { GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
 import { UserStudyData, AVATAR_OPTIONS } from '../../utils/storage';
 import { isContentDuplicatedInTitle, stripQuestionNumberPrefix } from '../../utils/questionUtils';
 import { getApiUrl, getWebSocketUrl, isStaticPagesWithoutBackend } from '../../utils/backendConfig';
-import confetti from 'canvas-confetti';
+import { SubjectDataset } from '../../utils/subjectDataLoader';
+
+const fireConfetti = () => {
+  void import('canvas-confetti').then(({ default: launch }) => {
+    launch({
+      particleCount: 100,
+      spread: 70,
+      origin: { y: 0.6 },
+    });
+  });
+};
 
 const MIN_ROOM_PLAYERS = 2;
 const MAX_ROOM_PLAYERS = 10;
@@ -94,6 +100,7 @@ interface MultiplayerProps {
   initialRoomCode?: string | null;
   onClearRoomCode?: () => void;
   activeSubject?: SubjectId;
+  dataset: SubjectDataset;
 }
 
 export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
@@ -101,23 +108,10 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
   initialRoomCode,
   onClearRoomCode,
   activeSubject = 'shtt',
+  dataset,
 }) => {
-  const currentChapters =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_CHAPTERS
-      : activeSubject === 'tma301'
-      ? TMA301_CHAPTERS
-      : activeSubject === 'imk'
-      ? IMK_CHAPTERS
-      : CHAPTERS;
-  const currentQuestions =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_QUESTIONS
-      : activeSubject === 'tma301'
-      ? TMA301_QUESTIONS
-      : activeSubject === 'imk'
-      ? IMK_QUESTIONS
-      : QUESTIONS;
+  const currentChapters = dataset.chapters;
+  const currentQuestions = dataset.questions;
 
   const [activeView, setActiveView] = useState<'lobby' | 'room_waiting' | 'in_exam' | 'grading' | 'review'>('lobby');
   const [currentRoom, setCurrentRoom] = useState<GameRoom | null>(null);
@@ -189,17 +183,9 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
   >('all');
 
   useEffect(() => {
-    const chaps =
-      activeSubject === 'gdtmqt'
-        ? GDTMQT_CHAPTERS
-        : activeSubject === 'tma301'
-        ? TMA301_CHAPTERS
-        : activeSubject === 'imk'
-        ? IMK_CHAPTERS
-        : CHAPTERS;
-    setRoomSelectedChapters(chaps.map((c) => c.id));
+    setRoomSelectedChapters(dataset.chapters.map((c) => c.id));
     setRoomQuestionSource('all');
-  }, [activeSubject]);
+  }, [activeSubject, dataset]);
 
   const totalRoomQuestions = roomSelectedTypes.reduce(
     (acc, t) => acc + (roomPerTypeCounts[t] || 0),
@@ -275,11 +261,7 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
     } else if (room.status === 'review') {
       setActiveView('review');
       if (triggerConfetti) {
-        confetti({
-          particleCount: 100,
-          spread: 70,
-          origin: { y: 0.6 },
-        });
+        fireConfetti();
       }
     }
   };
@@ -498,11 +480,7 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
               submitFallbackTimerRef.current = null;
             }
             setActiveView('review');
-            confetti({
-              particleCount: 100,
-              spread: 70,
-              origin: { y: 0.6 },
-            });
+            fireConfetti();
           } else if (msg.type === 'room_restart_initiated') {
             setCurrentRoom(msg.room);
             setActiveView('room_waiting');
@@ -984,7 +962,7 @@ export const MultiplayerLobby: React.FC<MultiplayerProps> = ({
           { id: 'bookmarked', label: 'Câu đã lưu' },
         ]
       : [
-          { id: 'all', label: `Tất cả ngân hàng (${QUESTIONS.length} câu)` },
+          { id: 'all', label: `Tất cả ngân hàng (${currentQuestions.length} câu)` },
           { id: 'bank_b', label: 'Trắc nghiệm B (107 câu)' },
           { id: 'google_docs', label: 'Đề thi Google Docs (113 câu)' },
           { id: 'core', label: '57 câu trọng tâm' },

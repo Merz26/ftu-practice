@@ -1,12 +1,34 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, Suspense, lazy } from 'react';
+import { Loader2 } from 'lucide-react';
 import { Header } from './components/Header';
-import { StudyWorkspace } from './components/ModuleStudy/StudyWorkspace';
-import { ExamEngine } from './components/ModuleExam/ExamEngine';
-import { MultiplayerLobby } from './components/ModuleMultiplayer/MultiplayerLobby';
-import { ReviewCenter } from './components/ModuleReview/ReviewCenter';
 import { SubjectId } from './types';
 import { getInitialStudyData, saveStudyData, UserStudyData, getActiveSubject, saveActiveSubject } from './utils/storage';
 import { AppSettings, getAppSettings, saveAppSettings } from './utils/settingsStorage';
+import { useSubjectDataset } from './utils/subjectDataLoader';
+
+const StudyWorkspace = lazy(() =>
+  import('./components/ModuleStudy/StudyWorkspace').then((m) => ({ default: m.StudyWorkspace }))
+);
+const ExamEngine = lazy(() =>
+  import('./components/ModuleExam/ExamEngine').then((m) => ({ default: m.ExamEngine }))
+);
+const MultiplayerLobby = lazy(() =>
+  import('./components/ModuleMultiplayer/MultiplayerLobby').then((m) => ({ default: m.MultiplayerLobby }))
+);
+const ReviewCenter = lazy(() =>
+  import('./components/ModuleReview/ReviewCenter').then((m) => ({ default: m.ReviewCenter }))
+);
+
+const WorkspaceLoadingFallback: React.FC<{ label?: string }> = ({
+  label = 'Đang tải nội dung...',
+}) => (
+  <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center px-4">
+    <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[var(--surface-primary)] border border-[var(--border-hairline)] text-[var(--ink-secondary)] type-sm font-medium">
+      <Loader2 className="w-4 h-4 animate-spin text-[var(--accent-primary)]" />
+      <span>{label}</span>
+    </div>
+  </div>
+);
 import {
   ExamPhase,
   PAGE_LABELS,
@@ -79,6 +101,8 @@ export default function App() {
   const [showSettingsModal, setShowSettingsModal] = useState(false);
   const [showProfileModal, setShowProfileModal] = useState(false);
   const [examStatus, setExamStatus] = useState<ExamPhase>('config');
+
+  const { dataset, error: datasetError } = useSubjectDataset(activeSubject);
 
   const isAnyModalOpen = showShortcutsModal || showSettingsModal || showProfileModal;
 
@@ -233,52 +257,75 @@ export default function App() {
       />
 
       <main className="flex-1">
-        {activeTab === 'study' && (
-          <StudyWorkspace
-            studyData={studyData}
-            onUpdateStudyData={setStudyData}
-            activeSubject={activeSubject}
-            settings={settings}
-            onUpdateSettings={handleUpdateSettings}
-            shortcutConfig={shortcutConfig}
-            isModalOpen={isAnyModalOpen}
-            onOpenStudyBook={() => {
-              setReviewSubTab('studybook');
-              handleTabChange('review');
-            }}
-          />
-        )}
+        {datasetError ? (
+          <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center px-4">
+            <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-6 max-w-md text-center space-y-3">
+              <p className="type-body font-semibold text-[var(--ink-primary)]">{datasetError}</p>
+              <button
+                type="button"
+                onClick={() => window.location.reload()}
+                className="px-4 py-2 rounded-xl bg-[var(--accent-primary)] text-white type-sm font-semibold hover:bg-[var(--accent-hover)] transition-colors duration-150"
+              >
+                Tải lại trang
+              </button>
+            </div>
+          </div>
+        ) : !dataset ? (
+          <WorkspaceLoadingFallback label="Đang tải dữ liệu môn học..." />
+        ) : (
+          <Suspense fallback={<WorkspaceLoadingFallback />}>
+            {activeTab === 'study' && (
+              <StudyWorkspace
+                studyData={studyData}
+                onUpdateStudyData={setStudyData}
+                activeSubject={activeSubject}
+                dataset={dataset}
+                settings={settings}
+                onUpdateSettings={handleUpdateSettings}
+                shortcutConfig={shortcutConfig}
+                isModalOpen={isAnyModalOpen}
+                onOpenStudyBook={() => {
+                  setReviewSubTab('studybook');
+                  handleTabChange('review');
+                }}
+              />
+            )}
 
-        {activeTab === 'exam' && (
-          <ExamEngine
-            studyData={studyData}
-            onUpdateStudyData={setStudyData}
-            activeSubject={activeSubject}
-            shortcutConfig={shortcutConfig}
-            isModalOpen={isAnyModalOpen}
-            onExamStatusChange={setExamStatus}
-          />
-        )}
+            {activeTab === 'exam' && (
+              <ExamEngine
+                studyData={studyData}
+                onUpdateStudyData={setStudyData}
+                activeSubject={activeSubject}
+                dataset={dataset}
+                shortcutConfig={shortcutConfig}
+                isModalOpen={isAnyModalOpen}
+                onExamStatusChange={setExamStatus}
+              />
+            )}
 
-        {activeTab === 'multiplayer' && (
-          <MultiplayerLobby
-            studyData={studyData}
-            onUpdateStudyData={setStudyData}
-            initialRoomCode={initialRoomCode}
-            onClearRoomCode={() => setInitialRoomCode(null)}
-            activeSubject={activeSubject}
-          />
-        )}
+            {activeTab === 'multiplayer' && (
+              <MultiplayerLobby
+                studyData={studyData}
+                onUpdateStudyData={setStudyData}
+                initialRoomCode={initialRoomCode}
+                onClearRoomCode={() => setInitialRoomCode(null)}
+                activeSubject={activeSubject}
+                dataset={dataset}
+              />
+            )}
 
-        {activeTab === 'review' && (
-          <ReviewCenter
-            studyData={studyData}
-            onUpdateStudyData={setStudyData}
-            subTab={reviewSubTab}
-            setSubTab={setReviewSubTab}
-            activeSubject={activeSubject}
-            isModalOpen={isAnyModalOpen}
-          />
+            {activeTab === 'review' && (
+              <ReviewCenter
+                studyData={studyData}
+                onUpdateStudyData={setStudyData}
+                subTab={reviewSubTab}
+                setSubTab={setReviewSubTab}
+                activeSubject={activeSubject}
+                dataset={dataset}
+                isModalOpen={isAnyModalOpen}
+              />
+            )}
+          </Suspense>
         )}
       </main>
     </div>

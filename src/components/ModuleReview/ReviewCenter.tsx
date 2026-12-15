@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useRef, useCallback } from 'react';
+import React, { useState, useMemo, useRef, useCallback, Suspense, lazy } from 'react';
 import {
   Search,
   RotateCw,
@@ -8,11 +8,8 @@ import {
   BookmarkCheck,
   CheckCircle2,
   RotateCcw,
+  Loader2,
 } from 'lucide-react';
-import { DURATION_TABLE, DISPUTE_CASES, FLASHCARDS, CHAPTERS, QUESTIONS } from '../../data/ipLawData';
-import { IMK_SUMMARY_TABLE, IMK_CASES, IMK_FLASHCARDS, IMK_CHAPTERS, IMK_QUESTIONS } from '../../data/imkData';
-import { TMA301_SUMMARY_TABLE, TMA301_CASES, TMA301_FLASHCARDS, TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
-import { GDTMQT_SUMMARY_TABLE, GDTMQT_CASES, GDTMQT_FLASHCARDS, GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
 import { SubjectId } from '../../types';
 import {
   UserStudyData,
@@ -21,10 +18,8 @@ import {
   getInitialStudyData,
   saveStudyData,
 } from '../../utils/storage';
-import { LearningHeatmap, TrackableItem } from './LearningHeatmap';
-import { StudyBook3D } from './StudyBook3D';
-import { OralFlashcardDeck } from '../ModuleStudy/OralFlashcardDeck';
-import { GDTMQT_ORAL_QA, getOralQAChapterId } from '../../data/gdtmqtOralQA';
+import type { TrackableItem } from './LearningHeatmap';
+import { SubjectDataset, getOralQAChapterId } from '../../utils/subjectDataLoader';
 import {
   getLastVisitedTermFlashcard,
   saveLastVisitedTermFlashcard,
@@ -33,12 +28,32 @@ import {
 import { ScrubProgressBar } from '../ScrubProgressBar';
 import { FloatingResumeButton } from '../FloatingResumeButton';
 
+const LazyLearningHeatmap = lazy(() =>
+  import('./LearningHeatmap').then((m) => ({ default: m.LearningHeatmap }))
+);
+const LazyStudyBook3D = lazy(() =>
+  import('./StudyBook3D').then((m) => ({ default: m.StudyBook3D }))
+);
+const LazyOralFlashcardDeck = lazy(() =>
+  import('../ModuleStudy/OralFlashcardDeck').then((m) => ({ default: m.OralFlashcardDeck }))
+);
+
+const SubViewFallback: React.FC<{ label: string }> = ({ label }) => (
+  <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-10 flex justify-center">
+    <div className="inline-flex items-center gap-2 text-[var(--ink-muted)] type-sm">
+      <Loader2 className="w-4 h-4 animate-spin text-[var(--accent-primary)]" />
+      <span>{label}</span>
+    </div>
+  </div>
+);
+
 interface ReviewCenterProps {
   studyData: UserStudyData;
   onUpdateStudyData: (newData: UserStudyData) => void;
   subTab: 'duration' | 'cases' | 'flashcards' | 'studybook' | 'progress';
   setSubTab: (subTab: 'duration' | 'cases' | 'flashcards' | 'studybook' | 'progress') => void;
   activeSubject?: SubjectId;
+  dataset: SubjectDataset;
   isModalOpen?: boolean;
 }
 
@@ -48,54 +63,21 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
   subTab,
   setSubTab,
   activeSubject = 'shtt',
+  dataset,
   isModalOpen = false,
 }) => {
-  const currentDurationTable =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_SUMMARY_TABLE
-      : activeSubject === 'tma301'
-      ? TMA301_SUMMARY_TABLE
-      : activeSubject === 'imk'
-      ? IMK_SUMMARY_TABLE
-      : DURATION_TABLE;
-  const currentDisputeCases =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_CASES
-      : activeSubject === 'tma301'
-      ? TMA301_CASES
-      : activeSubject === 'imk'
-      ? IMK_CASES
-      : DISPUTE_CASES;
-  const currentFlashcards =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_FLASHCARDS
-      : activeSubject === 'tma301'
-      ? TMA301_FLASHCARDS
-      : activeSubject === 'imk'
-      ? IMK_FLASHCARDS
-      : FLASHCARDS;
-  const currentChapters =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_CHAPTERS
-      : activeSubject === 'tma301'
-      ? TMA301_CHAPTERS
-      : activeSubject === 'imk'
-      ? IMK_CHAPTERS
-      : CHAPTERS;
-  const currentQuestions =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_QUESTIONS
-      : activeSubject === 'tma301'
-      ? TMA301_QUESTIONS
-      : activeSubject === 'imk'
-      ? IMK_QUESTIONS
-      : QUESTIONS;
+  const currentDurationTable = dataset.durationTable;
+  const currentDisputeCases = dataset.disputeCases;
+  const currentFlashcards = dataset.flashcards;
+  const currentChapters = dataset.chapters;
+  const currentQuestions = dataset.questions;
+  const currentOralItems = dataset.oralQA;
 
   const [durationSearch, setDurationSearch] = useState('');
   const [selectedDurationCategory, setSelectedDurationCategory] = useState<string>('all');
 
   const [caseSearch, setCaseSearch] = useState('');
-  const [selectedCaseId, setSelectedCaseId] = useState<string>(() => currentDisputeCases[0].id);
+  const [selectedCaseId, setSelectedCaseId] = useState<string>(() => currentDisputeCases[0]?.id || '');
 
   const [currentCardIdx, setCurrentCardIdx] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -161,7 +143,7 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
     } else {
       setResumeTermTarget(null);
     }
-  }, [activeSubject]);
+  }, [activeSubject, dataset]);
 
   const filteredDurations = currentDurationTable.filter((d) => {
     const matchCat = selectedDurationCategory === 'all' || d.category === selectedDurationCategory;
@@ -243,11 +225,7 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
     setCurrentCardIdx(idx >= 0 ? idx : Math.min(resumeTermTarget.index, currentFlashcards.length - 1));
   };
 
-  const hasOralItems = activeSubject === 'gdtmqt';
-  const currentOralItems = useMemo(
-    () => (hasOralItems ? GDTMQT_ORAL_QA : []),
-    [hasOralItems]
-  );
+  const hasOralItems = activeSubject === 'gdtmqt' && currentOralItems.length > 0;
 
   // Unified trackable items: Question Bank + Book / Oral Flashcards + Term Flashcards
   const allTrackableItems = useMemo<TrackableItem[]>(() => {
@@ -607,7 +585,7 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
                         : 'text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
                     }`}
                   >
-                    Câu hỏi vấn đáp ({GDTMQT_ORAL_QA.length})
+                    Câu hỏi vấn đáp ({currentOralItems.length})
                   </button>
                   <button
                     type="button"
@@ -627,17 +605,19 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
             )}
 
             {activeSubject === 'gdtmqt' && gdtmqtFlashcardSource === 'oral' ? (
-              <OralFlashcardDeck
-                items={GDTMQT_ORAL_QA}
-                isActive={subTab === 'flashcards' && gdtmqtFlashcardSource === 'oral' && !isModalOpen}
-                bookmarks={studyData.bookmarks}
-                onToggleBookmark={handleToggleBookmark}
-                onOpenStudyBook={() => setSubTab('studybook')}
-                completedQuestions={studyData.completedQuestions}
-                onRecordProgress={(itemId, status) =>
-                  handleRecordItemProgress(itemId, status, 'flashcard')
-                }
-              />
+              <Suspense fallback={<SubViewFallback label="Đang tải bộ thẻ vấn đáp..." />}>
+                <LazyOralFlashcardDeck
+                  items={currentOralItems}
+                  isActive={subTab === 'flashcards' && gdtmqtFlashcardSource === 'oral' && !isModalOpen}
+                  bookmarks={studyData.bookmarks}
+                  onToggleBookmark={handleToggleBookmark}
+                  onOpenStudyBook={() => setSubTab('studybook')}
+                  completedQuestions={studyData.completedQuestions}
+                  onRecordProgress={(itemId, status) =>
+                    handleRecordItemProgress(itemId, status, 'flashcard')
+                  }
+                />
+              </Suspense>
             ) : (
             <div className="max-w-2xl mx-auto space-y-6">
               {/* Segmented Filter */}
@@ -893,16 +873,18 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
 
         {/* ================= 3B. 3D STUDY BOOK ================= */}
         {subTab === 'studybook' && (
-          <StudyBook3D
-            items={GDTMQT_ORAL_QA}
-            isActive={subTab === 'studybook' && !isModalOpen}
-            bookmarks={studyData.bookmarks}
-            onToggleBookmark={handleToggleBookmark}
-            completedQuestions={studyData.completedQuestions}
-            onRecordProgress={(itemId, status) =>
-              handleRecordItemProgress(itemId, status, 'book')
-            }
-          />
+          <Suspense fallback={<SubViewFallback label="Đang tải sách ôn tập 3D..." />}>
+            <LazyStudyBook3D
+              items={currentOralItems.length > 0 ? currentOralItems : undefined}
+              isActive={subTab === 'studybook' && !isModalOpen}
+              bookmarks={studyData.bookmarks}
+              onToggleBookmark={handleToggleBookmark}
+              completedQuestions={studyData.completedQuestions}
+              onRecordProgress={(itemId, status) =>
+                handleRecordItemProgress(itemId, status, 'book')
+              }
+            />
+          </Suspense>
         )}
 
         {/* ================= 4. LEARNING PROGRESS ================= */}
@@ -1043,12 +1025,14 @@ export const ReviewCenter: React.FC<ReviewCenterProps> = ({
               </div>
             </div>
 
-            <LearningHeatmap
-              chapters={currentChapters}
-              items={allTrackableItems}
-              studyData={studyData}
-              hasOralItems={hasOralItems}
-            />
+            <Suspense fallback={<SubViewFallback label="Đang tải biểu đồ tiến độ..." />}>
+              <LazyLearningHeatmap
+                chapters={currentChapters}
+                items={allTrackableItems}
+                studyData={studyData}
+                hasOralItems={hasOralItems}
+              />
+            </Suspense>
 
             {/* Mastery by Chapter */}
             <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-6 sm:p-8 space-y-5">

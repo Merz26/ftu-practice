@@ -1,4 +1,5 @@
 import express from 'express';
+import compression from 'compression';
 import http from 'http';
 import { WebSocketServer, WebSocket } from 'ws';
 import path from 'path';
@@ -22,6 +23,7 @@ const app = express();
 const port = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
 const server = http.createServer(app);
 
+app.use(compression());
 app.use(express.json({ limit: '100kb' }));
 
 // Allowed browser origins for cross-origin REST API & WebSocket connections (e.g. GitHub Pages)
@@ -1063,6 +1065,13 @@ async function setupServer() {
       });
     });
   } else if (isProduction) {
+    app.use(
+      '/assets',
+      express.static(path.resolve(distDir, 'assets'), {
+        maxAge: '1y',
+        immutable: true,
+      })
+    );
     app.use(express.static(distDir));
     app.get('*', (_req, res) => {
       res.sendFile(path.resolve(distDir, 'index.html'));

@@ -14,14 +14,9 @@ import {
   XCircle,
   Loader2,
 } from 'lucide-react';
-import { CHAPTERS, QUESTIONS } from '../../data/ipLawData';
-import { IMK_CHAPTERS, IMK_QUESTIONS } from '../../data/imkData';
-import { TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
-import { GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
 import { Question, QuestionType, ChapterId, PlayerAnswer, SubjectId } from '../../types';
 import { UserStudyData } from '../../utils/storage';
 import { randomizeQuestions, isContentDuplicatedInTitle, stripQuestionNumberPrefix } from '../../utils/questionUtils';
-import confetti from 'canvas-confetti';
 import {
   DEFAULT_SHORTCUT_CONFIG,
   ExamPhase,
@@ -29,11 +24,13 @@ import {
   resolveActionForEvent,
 } from '../../utils/shortcutManager';
 import { getApiUrl } from '../../utils/backendConfig';
+import { SubjectDataset } from '../../utils/subjectDataLoader';
 
 interface ExamEngineProps {
   studyData: UserStudyData;
   onUpdateStudyData: (newData: UserStudyData) => void;
   activeSubject?: SubjectId;
+  dataset: SubjectDataset;
   shortcutConfig?: ShortcutConfig;
   isModalOpen?: boolean;
   onExamStatusChange?: (status: ExamPhase) => void;
@@ -50,26 +47,13 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
   studyData,
   onUpdateStudyData,
   activeSubject = 'shtt',
+  dataset,
   shortcutConfig = DEFAULT_SHORTCUT_CONFIG,
   isModalOpen = false,
   onExamStatusChange,
 }) => {
-  const currentChapters =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_CHAPTERS
-      : activeSubject === 'tma301'
-      ? TMA301_CHAPTERS
-      : activeSubject === 'imk'
-      ? IMK_CHAPTERS
-      : CHAPTERS;
-  const currentQuestions =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_QUESTIONS
-      : activeSubject === 'tma301'
-      ? TMA301_QUESTIONS
-      : activeSubject === 'imk'
-      ? IMK_QUESTIONS
-      : QUESTIONS;
+  const currentChapters = dataset.chapters;
+  const currentQuestions = dataset.questions;
 
   const [examStatus, setExamStatus] = useState<ExamPhase>('config');
 
@@ -99,17 +83,9 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
   const [timeLimitMinutes, setTimeLimitMinutes] = useState<number>(15);
 
   useEffect(() => {
-    const chaps =
-      activeSubject === 'gdtmqt'
-        ? GDTMQT_CHAPTERS
-        : activeSubject === 'tma301'
-        ? TMA301_CHAPTERS
-        : activeSubject === 'imk'
-        ? IMK_CHAPTERS
-        : CHAPTERS;
-    setSelectedChapters(chaps.map((c) => c.id));
+    setSelectedChapters(dataset.chapters.map((c) => c.id));
     setQuestionSource('all');
-  }, [activeSubject]);
+  }, [activeSubject, dataset]);
 
   // Active Exam State
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
@@ -469,10 +445,12 @@ export const ExamEngine: React.FC<ExamEngineProps> = ({
     setExamStatus('result');
 
     if (finalScore >= 7.0) {
-      confetti({
-        particleCount: 100,
-        spread: 70,
-        origin: { y: 0.6 },
+      void import('canvas-confetti').then(({ default: fireConfetti }) => {
+        fireConfetti({
+          particleCount: 100,
+          spread: 70,
+          origin: { y: 0.6 },
+        });
       });
     }
 

@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useMemo, useEffect, useRef, useCallback, Suspense, lazy } from 'react';
 import {
   ChevronRight,
   ChevronLeft,
@@ -15,12 +15,6 @@ import {
   Loader2,
   BookOpen,
 } from 'lucide-react';
-import { CHAPTERS, QUESTIONS } from '../../data/ipLawData';
-import { IMK_CHAPTERS, IMK_QUESTIONS } from '../../data/imkData';
-import { TMA301_CHAPTERS, TMA301_QUESTIONS } from '../../data/tma301Data';
-import { GDTMQT_CHAPTERS, GDTMQT_QUESTIONS } from '../../data/gdtmqtData';
-import { GDTMQT_THEORY_LIST } from '../../data/gdtmqtTheory';
-import { TheoryView } from './TheoryView';
 import { Question, QuestionType, ChapterId, GeminiEvaluation, SubjectId } from '../../types';
 import { UserStudyData, SavedQuestionState, recordStudyItemProgress } from '../../utils/storage';
 import { randomizeQuestions, isContentDuplicatedInTitle, stripQuestionNumberPrefix } from '../../utils/questionUtils';
@@ -33,8 +27,7 @@ import {
   resolveActionForEvent,
 } from '../../utils/shortcutManager';
 import { getApiUrl } from '../../utils/backendConfig';
-import { OralFlashcardDeck } from './OralFlashcardDeck';
-import { GDTMQT_ORAL_QA } from '../../data/gdtmqtOralQA';
+import { SubjectDataset } from '../../utils/subjectDataLoader';
 import {
   getLastVisitedQuestion,
   saveLastVisitedQuestion,
@@ -42,10 +35,16 @@ import {
 } from '../../utils/lastVisited';
 import { FloatingResumeButton } from '../FloatingResumeButton';
 
+const LazyOralFlashcardDeck = lazy(() =>
+  import('./OralFlashcardDeck').then((m) => ({ default: m.OralFlashcardDeck }))
+);
+const LazyGdtmqtTheoryPanel = lazy(() => import('./GdtmqtTheoryPanel'));
+
 interface StudyWorkspaceProps {
   studyData: UserStudyData;
   onUpdateStudyData: (newData: UserStudyData) => void;
   activeSubject?: SubjectId;
+  dataset: SubjectDataset;
   settings?: AppSettings;
   onUpdateSettings?: (newSettings: AppSettings) => void;
   shortcutConfig?: ShortcutConfig;
@@ -57,6 +56,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   studyData,
   onUpdateStudyData,
   activeSubject = 'shtt',
+  dataset,
   settings = DEFAULT_APP_SETTINGS,
   onUpdateSettings,
   shortcutConfig = DEFAULT_SHORTCUT_CONFIG,
@@ -64,22 +64,9 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   onOpenStudyBook,
 }) => {
   const [gdtmqtStudyView, setGdtmqtStudyView] = useState<'questions' | 'oral_flashcards'>('questions');
-  const currentChapters =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_CHAPTERS
-      : activeSubject === 'tma301'
-      ? TMA301_CHAPTERS
-      : activeSubject === 'imk'
-      ? IMK_CHAPTERS
-      : CHAPTERS;
-  const currentQuestions =
-    activeSubject === 'gdtmqt'
-      ? GDTMQT_QUESTIONS
-      : activeSubject === 'tma301'
-      ? TMA301_QUESTIONS
-      : activeSubject === 'imk'
-      ? IMK_QUESTIONS
-      : QUESTIONS;
+  const currentChapters = dataset.chapters;
+  const currentQuestions = dataset.questions;
+  const currentOralQA = dataset.oralQA;
 
   const [selectedChapter, setSelectedChapter] = useState<ChapterId | 'all'>('all');
   const [workspaceTab, setWorkspaceTab] = useState<'practice' | 'theory'>('practice');
@@ -162,22 +149,8 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   });
 
   useEffect(() => {
-    const chaptersList =
-      activeSubject === 'gdtmqt'
-        ? GDTMQT_CHAPTERS
-        : activeSubject === 'tma301'
-        ? TMA301_CHAPTERS
-        : activeSubject === 'imk'
-        ? IMK_CHAPTERS
-        : CHAPTERS;
-    const questionsList =
-      activeSubject === 'gdtmqt'
-        ? GDTMQT_QUESTIONS
-        : activeSubject === 'tma301'
-        ? TMA301_QUESTIONS
-        : activeSubject === 'imk'
-        ? IMK_QUESTIONS
-        : QUESTIONS;
+    const chaptersList = dataset.chapters;
+    const questionsList = dataset.questions;
 
     setSelectedChapters(chaptersList.map((c) => c.id));
     const exp: Record<string, boolean> = {};
@@ -225,7 +198,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
       setResumeQuestionTarget(null);
     }
     hasUserNavigatedQuestionRef.current = false;
-  }, [activeSubject]);
+  }, [activeSubject, dataset]);
 
   const filteredQuestions = useMemo(() => {
     let list = currentQuestions.map((q) => randomizedQuestionsMap[q.id] || q).filter((q) => {
@@ -1497,7 +1470,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     : 'text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
                 }`}
               >
-                Câu hỏi vấn đáp ({GDTMQT_ORAL_QA.length})
+                Câu hỏi vấn đáp ({currentOralQA.length})
               </button>
             </div>
           </div>
@@ -1505,20 +1478,31 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
         {activeSubject === 'gdtmqt' && gdtmqtStudyView === 'oral_flashcards' ? (
           <div className="py-6 sm:py-8">
-            <OralFlashcardDeck
-              items={GDTMQT_ORAL_QA}
-              isActive={activeSubject === 'gdtmqt' && gdtmqtStudyView === 'oral_flashcards' && !isModalOpen}
-              bookmarks={studyData.bookmarks}
-              onToggleBookmark={toggleBookmark}
-              onOpenStudyBook={onOpenStudyBook}
-              completedQuestions={studyData.completedQuestions}
-              onRecordProgress={(itemId, status) => {
-                const next = recordStudyItemProgress(studyData, itemId, status, 'flashcard');
-                if (next !== studyData) {
-                  onUpdateStudyData(next);
-                }
-              }}
-            />
+            <Suspense
+              fallback={
+                <div className="flex justify-center py-12">
+                  <div className="inline-flex items-center gap-2 text-[var(--ink-muted)] type-sm">
+                    <Loader2 className="w-4 h-4 animate-spin text-[var(--accent-primary)]" />
+                    <span>Đang tải bộ câu hỏi vấn đáp...</span>
+                  </div>
+                </div>
+              }
+            >
+              <LazyOralFlashcardDeck
+                items={currentOralQA}
+                isActive={activeSubject === 'gdtmqt' && gdtmqtStudyView === 'oral_flashcards' && !isModalOpen}
+                bookmarks={studyData.bookmarks}
+                onToggleBookmark={toggleBookmark}
+                onOpenStudyBook={onOpenStudyBook}
+                completedQuestions={studyData.completedQuestions}
+                onRecordProgress={(itemId, status) => {
+                  const next = recordStudyItemProgress(studyData, itemId, status, 'flashcard');
+                  if (next !== studyData) {
+                    onUpdateStudyData(next);
+                  }
+                }}
+              />
+            </Suspense>
           </div>
         ) : (
         <div className="flex flex-col lg:flex-row gap-6 lg:items-stretch min-h-[calc(100dvh-4rem)]">
@@ -1963,14 +1947,24 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
             {/* ================= THEORY OR PRACTICE WORKSPACE ================= */}
             {activeSubject === 'gdtmqt' && workspaceTab === 'theory' ? (
-              <TheoryView
-                chapters={GDTMQT_THEORY_LIST}
-                onJumpToChapterPractice={(chapterId) => {
-                  setSelectedChapters([chapterId as ChapterId]);
-                  setSelectedChapter(chapterId as ChapterId);
-                  setWorkspaceTab('practice');
-                }}
-              />
+              <Suspense
+                fallback={
+                  <div className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-10 flex justify-center">
+                    <div className="inline-flex items-center gap-2 text-[var(--ink-muted)] type-sm">
+                      <Loader2 className="w-4 h-4 animate-spin text-[var(--accent-primary)]" />
+                      <span>Đang tải nội dung lý thuyết...</span>
+                    </div>
+                  </div>
+                }
+              >
+                <LazyGdtmqtTheoryPanel
+                  onJumpToChapterPractice={(chapterId) => {
+                    setSelectedChapters([chapterId as ChapterId]);
+                    setSelectedChapter(chapterId as ChapterId);
+                    setWorkspaceTab('practice');
+                  }}
+                />
+              </Suspense>
             ) : settings.displayMode === 'single' ? (
               <>
                 <article className="bg-[var(--surface-primary)] border border-[var(--border-hairline)] rounded-2xl p-6 sm:p-9 space-y-6">
